@@ -11,16 +11,19 @@ left alone, so the command can be repeated after an interruption.
 
 Positions, weights and vertex order do not change. Each upper garment still
 gets its cloth links rebuilt from the converted file, the same way Refit does.
+Run Outward.py first: it turns round the panels the tailor wound facing in.
 """
 import os
 # One maths thread per process. The tools run several processes side by side.
 os.environ.setdefault('OPENBLAS_NUM_THREADS', '1')
 os.environ.setdefault('OMP_NUM_THREADS', '1')
+import base64
 import hashlib
 import json
 import subprocess
 import sys
 import tempfile
+import zlib
 from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
 from pathlib import Path
 
@@ -67,6 +70,15 @@ def divine(source, target):
     raise RuntimeError(f'Divine could not convert {Path(source).name}: ' + done.stdout.decode(errors='replace')[-400:])
 
 
+def links(mappings):
+    """Cloth links of each level without regard to the order of their rows."""
+    out = []
+    for level in mappings:
+        rows = np.frombuffer(zlib.decompress(base64.b64decode(level['data'])), '<i2').reshape(-1, 3)
+        out.append((level['count'], level['particles'], rows[np.lexsort(rows.T[::-1])].tobytes()))
+    return out
+
+
 def convert(job):
     title, piece, code = job
     path = Layout.source(title, piece, code)
@@ -82,8 +94,10 @@ def convert(job):
         before = json.loads((OUT / 'game' / (path.stem + '.json')).read_text(encoding='utf-8'))
         export(target)
         after = json.loads((OUT / 'game' / (path.stem + '.json')).read_text(encoding='utf-8'))
-        # The simulation surface and vertex order are untouched, so the links must be too.
-        assert after['mappings'] == before['mappings'] and after['triangles'] == before['triangles'], path.name
+        # The simulation surface is untouched, so every vertex keeps its links.
+        # Outward renumbers the vertices of a turned panel in the game file,
+        # which moves their rows and nothing else.
+        assert links(after['mappings']) == links(before['mappings']) and after['triangles'] == before['triangles'], path.name
         assert after['sha256'] == hashlib.sha256(target.read_bytes()).hexdigest()
     return job
 
