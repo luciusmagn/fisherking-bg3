@@ -37,17 +37,18 @@ def check(file):
     assert mesh.doc['accessors'][m['primitives'][0]['indices']]['count']==expected['faces']*3,file
     assert np.allclose(mesh.pos.max(axis=0),expected['high'],atol=.001),file
     assert np.allclose(mesh.pos.min(axis=0),expected['low'],atol=.001),file
-    # Check the per-triangle swatch in the converted asset. Comparing counts
-    # tolerates vertex reordering and half-precision UV coordinates in GR2.
-    def swatches(rig):
-        tile=rig.uv*4
-        assert np.isfinite(tile).all() and tile.min()>0 and tile.max()<4,file
-        assert (tile%1).min()>.03 and (tile%1).max()<.97,file
-        materials=(tile.astype(int) @ [1,4])[rig.faces]
-        assert np.all(materials==materials[:,:1]),file
-        return np.bincount(materials[:,0],minlength=16)
-    swatch_counts=swatches(mesh)
-    assert np.array_equal(swatch_counts,swatches(Rig(cache/(file.stem+'.glb')))),file
+    # Check where the triangles sit on the outfit's sheet in the converted
+    # asset. Counting them per sixteenth of the sheet tolerates vertex
+    # reordering. Half-precision UV coordinates in GR2 can carry a triangle
+    # that straddles a boundary into the neighbouring count.
+    def regions(rig):
+        assert np.isfinite(rig.uv).all() and rig.uv.min()>=0 and rig.uv.max()<=1,file
+        centre=np.minimum((rig.uv[rig.faces].mean(axis=1)*4).astype(int),3)
+        return np.bincount(centre@[1,4],minlength=16)
+    def agree(a,b):
+        return a.sum()==b.sum() and np.abs(a-b).sum()<=max(8,a.sum()//250)
+    region_counts=regions(mesh)
+    assert agree(region_counts,regions(Rig(cache/(file.stem+'.glb')))),file
     # Check the distance meshes too. Every level has different topology,
     # so compare each one with its own pre-conversion source.
     for level,(rig,index) in enumerate(zip(visuals,order)):
@@ -74,7 +75,7 @@ def check(file):
             assert .55*knee < rig.pos[rig.colors[:,1]==20,1].max() < .76*knee,(file,level)
             assert .49*knee < rig.pos[rig.colors[:,1]==0,1].min() < .76*knee,(file,level)
         assert rig.j.max()<len(rig.names) and np.allclose(rig.w.sum(axis=1),1,atol=.01),(file,level)
-        assert np.array_equal(swatches(rig),swatches(source)),(file,level)
+        assert agree(regions(rig),regions(source)),(file,level)
         for bound in (np.min,np.max):
             assert np.allclose(bound(rig.pos,axis=0),bound(source.pos,axis=0),atol=.001),(file,level)
     body=Rig(refs/(code+'.glb'))
@@ -82,7 +83,7 @@ def check(file):
         assert bone in body.bones and np.linalg.norm(body.bones[bone]-location)<.001,(file,bone)
     return {'mesh':file.name,'path':path,'part':part,'body':code,
             'triangles':expected['faces'],'vertices':len(mesh.pos),'bones':len(mesh.names),
-            'trianglesPerSwatch':swatch_counts.tolist(),
+            'trianglesPerSheetRegion':region_counts.tolist(),
             'trianglesByLOD':simulation['triangles'],
             'physicsParticles':[k['particles'] for k in simulation['mappings']],
             'mappedVertices':[k['count']//3 for k in simulation['mappings']],
@@ -92,7 +93,7 @@ def checked(file):
     # Cache only identical GR2s, matched to the conversion inputs and validator.
     h=hashlib.sha256(file.read_bytes())
     stamp=cache/'imports'/(file.stem+'.json')
-    for lib in ('CheckModels','Cloth','Distance','model','Tailor'):
+    for lib in ('CheckModels','Cloth','Distance','model','Tailor','Layout'):
         h.update(Path('Wardrobe',lib+'.py').read_bytes())
     name,code=file.stem[3:].split('_',1)
     equipment=name.endswith(('Legs','Head','Boots'))
@@ -141,7 +142,7 @@ if __name__=='__main__':
     report={'packageSha256':fingerprint.hex(),
             'checks':['GR2 import','model and mesh names','bone positions within 1 mm of the reference',
                       'index count','mesh bounds within 1 mm of the design','normalised skin weights',
-                      'UV gutters, triangle counts per swatch, bounds and skin weights at all five levels',
+                      'sheet coordinates, triangle counts per sheet region, bounds and skin weights at all five levels',
                       'three cloth mappings regenerated from each upper garment',
                       'rigid head binding, independent left and right boots, boot cut height and no mixed-mask triangles at any distance'],
             'models':models}
