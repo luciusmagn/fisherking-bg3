@@ -288,7 +288,8 @@ def dress(field, spec, title, panel):
     kind = spec['kind']
     thread = spec.get('thread', 'c8b48a')
     base = Fabric.rgb(spec['colour'])
-    mask = (Fabric.rgb(Looks.CHANNEL[panel['swatch']]) * 255).astype(np.uint8)
+    own = (Fabric.rgb(Looks.CHANNEL[panel['swatch']]) * 255).astype(np.uint8)
+    mask = (Fabric.rgb(spec['dye']) * 255).astype(np.uint8) if 'dye' in spec else own
     p = Fabric.Paint(f, base, mask)
     design, window = printed(title, panel)
     plan = Looks.PRINTS.get(design, {})
@@ -395,6 +396,16 @@ def dress(field, spec, title, panel):
         Fabric.cloth(f, p, pitch=1.4, tooth=.08, streak=.1, relief=.2)
     else:
         raise ValueError(f'No recipe for {kind}')
+    if 'stripes' in spec:
+        # Bands woven in along the length of the cloth, in the swatch's own dye.
+        bands = spec['stripes']
+        for at in bands['at']:
+            band = Fabric.ramp(bands['wide'] / 2 - np.abs(f.u - at), -.004, .004)
+            weave = p.tone.copy()
+            p.flat()
+            p.blend(Fabric.rgb(bands['colour']), .92 * band)
+            p.tone *= 1 + (weave - 1) * band
+            p.mask[band > .5] = own
     # Free edges are finished; a panel sewn round into a tube has a seam instead.
     size = min(panel['size']) / panel.get('weight', 1.) * 10
     names = [e for e in ('v0', 'v1', 'u0', 'u1', 'rim') if f.has(e)]

@@ -163,9 +163,11 @@ def leather(f, p, grain=1.5, creases=.6, scuff=.5, gloss=.50, soft=False):
     p.height += .13 * (1 - cells) + .08 * fine
     p.rough[:] = gloss + .10 * broad + .09 * cells
     if soft:
+        # Buckskin and suede: an even nap that shows which way it was last
+        # stroked, without the stains and scuffs of dressed hide.
         nap = f.noise(.9)
         stroked = f.noise((14., 30.))
-        p.tone *= 1 + .06 * nap + .07 * ramp(stroked, .2, 1.6) - .06 * ramp(-stroked, .3, 1.6)
+        p.tone[:] = 1 + .05 * broad + .025 * stain + .05 * nap + .05 * ramp(stroked, .2, 1.6) - .04 * ramp(-stroked, .3, 1.6)
         p.rough[:] = .90 + .03 * nap
         p.height += .06 * nap
         return
