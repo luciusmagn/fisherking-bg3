@@ -142,23 +142,26 @@ for row in c:
     path=row['Name'][3:]
     assert row['ClassEquipment']=='EQP_CC_FK_'+outfits.get(path,outfits['Wayfarer'])[0]
 resources=rows(root.parent/'wardrobeCheck.lsx','Resource')
-assert len(resources)==1191 and len({r['ID'] for r in resources})==1191
+# 1,176 fitted models, and for each of the 21 outfits one material with four maps.
+assert len(resources)==1281 and len({r['ID'] for r in resources})==1281
 textures=rows(root.parent/'wardrobeCheck.lsx','Texture2DParameters')
 assert {t['ParameterName'] for t in textures}=={'basecolor','normalmap','physicalmap','MSKColor'}
 assert {t['ID'] for t in textures}=={r['ID'] for r in resources if r['SourceFile'].lower().endswith('.dds')}
 for r in resources:
     if r['SourceFile'].lower().endswith('.dds'):
         texture=Image.open(root/r['SourceFile'])
-        assert texture.size==(4096,4096)
+        assert texture.size==((2048,2048) if r['Name'].endswith('_PM') else (4096,4096)),(r['Name'],texture.size)
+        assert (int(r['Width']),int(r['Height']))==texture.size,r['Name']
         if r['Name'].endswith('_BM'):
             # A NaN in the embroidery crest used to become black vertical
             # bars in the compressed material. Test the decoded game texture.
             black=texture.convert('L').histogram()[0]
             assert black<.001*4096*4096,(r['Name'],black)
         if r['Name'].endswith('_MSK'):
-            assert len({texture.getpixel((x,y)) for x in range(512,4096,1024) for y in range(512,4096,1024)})>=8
+            # The corner of each sheet keeps a small copy of all sixteen shared swatches.
+            assert len({texture.getpixel((x,y)) for x in range(128,1024,256) for y in range(128,1024,256)})>=8
 vectors=rows(root.parent/'wardrobeCheck.lsx','Vector3Parameters')
-assert len(vectors)==36 and all(t['Enabled']=='True' for t in vectors)
+assert len(vectors)==12*21 and all(t['Enabled']=='True' for t in vectors)
 mapping=rows(root.parent/'outfitsCheck.lsx','MapValue')
 assert len(mapping)==len({r['Object'] for r in mapping})==1176
 visualnames={r['ID']:r['Name'] for r in resources}

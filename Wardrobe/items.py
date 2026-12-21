@@ -1,8 +1,9 @@
 """Build five armour sets with interchangeable footwear and headwear."""
-import json,re,shutil,hashlib
+import json,re,shutil,hashlib,struct
 import xml.etree.ElementTree as ET
 from pathlib import Path
 from .Heirlooms import records,sites,treasure
+from . import Layout
 art=Path('tools/armour/out')
 # Prefixes of body-type keys in the installed ARM_Leather_Body template.
 bodies=dict(zip('e39505 b4a34c c491d0 8f00cf 5640e7 7d73f5 9a8bbe 71180b 47c031 abf674 6d38f2 06aaae f07faa a933e2'.split(),
@@ -85,26 +86,36 @@ def make(root,pub,cl,gear,doc,region,nodeadd,attr,uid,tr,xml,write,I):
  vb=region(bank,'VisualBank','VisualBank')
  directory=Path('Generated/Public')/pub.name/'Assets'/'Court'
  (root/directory).mkdir(parents=True,exist_ok=True)
- for loom in ('Court','Regalia','Noble'):
-  matid=uid(loom+'Material')
-  mat=nodeadd(mb,'Resource',ID=fs(matid),Name='FK_'+loom+'_Textiles',MaterialType=(48,'uint8'),DiffusionProfileUUID=fs(''),
+ # Every outfit has its own sheet: the four items of a set share one material
+ # and four maps. Wardrobe/Layout.py lays the panels out, Wardrobe/Reweave.py
+ # moves the fitted models onto the sheet and Wardrobe/Sheet.py paints it.
+ for title,_ in all_designs.values():
+  probe=next(Layout.Model(Layout.source(title,'',Layout.titles()[title])).meshes())
+  assert not Layout.fresh(probe),f'{title} still points at the shared swatches. Run Wardrobe/Reweave.py first.'
+  matid=uid(title+'Material')
+  mat=nodeadd(mb,'Resource',ID=fs(matid),Name='FK_'+title+'_Textiles',MaterialType=(48,'uint8'),DiffusionProfileUUID=fs(''),
               SourceFile='Public/Shared/Assets/Materials/Characters/CHAR_BASE_VertCut.lsf')
   params=children(mat)
   for key,field in dict(BM='basecolor',NM='normalmap',PM='physicalmap',MSK='MSKColor').items():
-     name='FK_'+loom+'_'+key
+     name='FK_'+title+'_'+key
      texid=uid(name)
      file=directory/(name+'.dds')
-     shutil.copyfile(art/file.name,root/file)
-     nodeadd(tb,'Resource',ID=fs(texid),Name=name,SourceFile=file.as_posix(),Template=fs(name),Streaming=yes(True),Type=(1,'uint8'),SRGB=yes(key=='BM'),Width=(4096,'int32'),Height=(4096,'int32'),Depth=(1,'int32'))
+     source=art/'sheets'/file.name
+     shutil.copyfile(source,root/file)
+     with source.open('rb') as header:height,width=struct.unpack_from('<II',header.read(20),12)
+     nodeadd(tb,'Resource',ID=fs(texid),Name=name,SourceFile=file.as_posix(),Template=fs(name),Streaming=yes(True),Type=(1,'uint8'),SRGB=yes(key=='BM'),Width=(width,'int32'),Height=(height,'int32'),Depth=(1,'int32'))
      nodeadd(params,'Texture2DParameters',Enabled=yes(True),ExportAsPreset=yes(True),GroupName=fs('01 Texture Map'),ID=fs(texid),ParameterName=fs(field),UniformName=fs('Texture2DParameter_'+field+'_DefaultWrapSampler'))
-  # CHAR_BASE applies the dye tint in linear space. A white multiplier
-  # washes out even the darkest leather in character creation.
-  tints=dict(Cloth_Primary=(.117,.124,.119),Cloth_Secondary=(.218,.177,.153),
-             Cloth_Tertiary=(.32,.276,.238),Accent_Color=(.36,.183,.118),
-             Leather_Primary=(.216,.164,.123),Leather_Secondary=(.122,.094,.076),
-             Leather_Tertiary=(.298,.229,.157),Custom_1=(.53,.47,.406),
-             Metal_Primary=(.76,.49,.21),Metal_Secondary=(.31,.284,.26),
-             Metal_Tertiary=(.41,.36,.33),Custom_2=(.21,.21,.21))
+  # CHAR_BASE multiplies the colour map by the dye tint of each mask channel
+  # in linear light. Wardrobe/Press.py stores the colour map as sRGB, so a
+  # white tint shows every sheet exactly as painted and as the previews
+  # render it. A dye still replaces these values per channel.
+  # The shared swatches used to be compressed as if their PNGs held linear
+  # light. That lifted the darks and halved the contrast of the painted
+  # shading, and the tints were dark greys to pull the brightness back down.
+  # To darken or warm one class of material in game, lower its tint here.
+  tints={channel:(1.,1.,1.) for channel in ('Cloth_Primary','Cloth_Secondary','Cloth_Tertiary','Accent_Color',
+             'Leather_Primary','Leather_Secondary','Leather_Tertiary','Custom_1',
+             'Metal_Primary','Metal_Secondary','Metal_Tertiary','Custom_2')}
   for field,tint in tints.items():
      nodeadd(params,'Vector3Parameters',Enabled=yes(True),ExportAsPreset=yes(True),GroupName=fs('02 Colour'),IsColor=yes(True),ParameterName=fs(field),BaseValue=vector(tint),Value=vector(tint))
  # Use the same body keys as native light armour for the three equipment slots.
@@ -159,7 +170,7 @@ def make(root,pub,cl,gear,doc,region,nodeadd,attr,uid,tr,xml,write,I):
     else:fields.update(Rarity='Uncommon')
     items.append(f'new entry "{stat}"\ntype "Armor"\nusing "{using}"\n'+''.join(f'data "{k}" "{v}"\n' for k,v in fields.items()))
  for path,(title,desc) in all_designs.items():
-    matid=uid('NobleMaterial' if title=='TatteredNoble' else 'RegaliaMaterial' if title in sites else 'CourtMaterial')
+    matid=uid(title+'Material')
     stat='ARM_FK_'+title;item=uid(stat);icon=I('Kit_'+title)
     item_stats(title,'ARM_Leather_Body')
     kit='EQP_CC_FK_'+title
