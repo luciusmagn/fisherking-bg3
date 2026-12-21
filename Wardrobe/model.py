@@ -320,7 +320,7 @@ class Garment:
     return at
  def line(self,mat,path,r=.002):
     self.tube([self.b.point(*p) for p in path],r,mat)
- def sleeve(self,side,begin,end,mat,puff,trim,fold=0):
+ def sleeve(self,side,begin,end,mat,puff,trim,fold=0,seam=None):
     cut=self.b.pattern.sleeve(side)
     long=end-begin>.45
     def at(u,v):
@@ -411,7 +411,7 @@ class Garment:
         if self.full:self.stitch(rolled,.195,59,cord,r=.00081)
     if end-begin>.48 and not self.lod:
         for u in (.16,.64):
-            self.tube([at(u,j/42) for j in range(5,40)],.00215,brown if mat==ink else cord)
+            self.tube([at(u,j/42) for j in range(5,40)],.00215,seam if seam is not None else brown if mat==ink else cord)
     if end>.88 and begin<0:
         band=wine if self.path=='Enthraller' else belt
         for v in (.931,.99):
@@ -731,6 +731,10 @@ class Garment:
     for arr in (T,N):
         bad=np.linalg.norm(arr,axis=1)<.9;arr[bad]=[0,0,-1] if arr is N else [1,0,0]
     T=np.column_stack([T,-np.ones(len(T))])
+    if getattr(self,'own_cut',False):
+        # LSLib cannot read back a model with two vertices alike in every stream.
+        from Drape import apart
+        U=apart(P,N,U).astype(np.float32)
     J,W=self.skin(P) if hasattr(self,'skin') else self.b.skin(P)
     if hasattr(self,'pin'):
         lo,hi=self.pin
