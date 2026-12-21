@@ -14,6 +14,7 @@ cloth bindings hold.
 
     python Wardrobe/Layout.py Ferryman        lay out one outfit
     python Wardrobe/Layout.py                 lay out all of them
+    python Wardrobe/Layout.py --mend Ferryman fit panels that Outward turned into the sheet as laid out
 """
 import os
 # One maths thread per process. The tools run several processes side by side.
@@ -86,9 +87,10 @@ class Model:
                 continue
             part = mesh['primitives'][0]
             a = part['attributes']
+            corners = self.view(part['indices'])
             yield Mesh(index, mesh['name'], flags.get('LOD', 0),
                        self.view(a['POSITION']), self.view(a['NORMAL']), self.view(a['TANGENT']),
-                       self.view(a['TEXCOORD_0']), self.view(part['indices']).reshape(-1, 3))
+                       self.view(a['TEXCOORD_0']), corners.reshape(-1, 3))
 
     def save(self, path=None):
         Path(path or self.path).write_bytes(bytes(self.raw))
@@ -98,6 +100,8 @@ class Mesh:
     def __init__(self, index, name, level, position, normal, tangent, uv, faces):
         self.index, self.name, self.level = index, name, level
         self.position, self.normal, self.tangent, self.uv = position, normal, tangent, uv
+        # The stored triangles, writable in place, and a working copy of them.
+        self.corners = faces
         self.faces = faces.astype(np.int64)
 
 
@@ -142,6 +146,16 @@ class Patch:
                 if np.allclose(u, u[0], atol=2e-6) and (np.diff(u[0]) > 0).all():
                     self.n, self.m = row - 1, size // row - 1
         self.grid = self.n > 0
+
+    @property
+    def cells(self):
+        """Which way the cells of a grid run: True where the tailor asked for the reverse. None for a free cut."""
+        if not self.grid:
+            return None
+        for corner in self.faces.tolist():
+            if self.start in corner:
+                return corner[(corner.index(self.start) + 1) % 3] == self.start + 1
+        return None
 
     @property
     def trim(self):
@@ -529,12 +543,19 @@ def compose(title, code=None, sheet=(SHEET, SHEET)):
         model = Model(source(title, piece, code))
         mesh = next(model.meshes())
         seen = sky[piece or 'Body'] / 255. if sky is not None else None
-        for patch in patches(mesh):
-            if patch.trim:
-                continue
+        cut = [patch for patch in patches(mesh) if not patch.trim]
+        lights = {patch.order: float(seen[patch.vertices].mean()) if seen is not None else 1. for patch in cut}
+        # Small panels of one kind, such as the scales of a pauldron, keep one
+        # size between them: that of the one seen best.
+        kinds = {}
+        for patch in cut:
+            if patch.grid and patch.area < .04:
+                kinds.setdefault((patch.swatch, patch.n, patch.m, patch.cells, tuple(round(x, 2) for x in patch.rect)), []).append(patch.order)
+        best = {order: max(lights[o] for o in orders) for orders in kinds.values() if len(orders) > 2 for order in orders}
+        for patch in cut:
             ident = f'{piece or "Body"}{patch.order}'
-            light = float(seen[patch.vertices].mean()) if seen is not None else 1.
-            weight = hidden(light)
+            light = lights[patch.order]
+            weight = hidden(best.get(patch.order, light))
             P = patch.welded(mesh.position[patch.vertices].astype(np.float64))
             flat, solved = flatten(P, patch.weld[patch.local_faces()], patch.welded(patch.param()),
                                    (patch.m + 1, patch.n + 1) if patch.grid else None)
@@ -578,6 +599,103 @@ def load(title):
     with np.load(SHEETS / (title + '.npz')) as data:
         flats = {key: data[key] for key in data.files}
     return meta, flats
+
+
+def mend(title):
+    """Fit panels that Outward turned round into a sheet that is already laid out.
+
+    A turned panel lies mirrored in its place, and one that was taken for a
+    lining was given less room than it needs. Each is mirrored back and, where
+    the sheet has free places for all panels of its kind, moved there at its
+    proper size. Nothing else moves, so only the models that hold such panels
+    change.
+    """
+    from Outward import listed
+    meta, flats = load(title)
+    width, height = meta['sheet']
+    scale = meta['scale']
+    sky = np.load(SHEETS / (title + '.sky.npz'))
+    named = {(name, row['order']) for name, rows in listed().get(title, {}).items() for row in rows}
+    turned = []
+    for piece in PIECES:
+        mesh = next(Model(source(title, piece, meta['code'])).meshes())
+        seen = sky[piece or 'Body'] / 255.
+        mine = [p for p in meta['panels'] if p['piece'] == piece]
+        inside = np.full(len(mesh.position), -1)
+        for k, panel in enumerate(mine):
+            inside[flats[panel['id'] + '.v']] = k
+        owner = inside[mesh.faces[:, 0]]
+        for k, panel in enumerate(mine):
+            if (piece or 'Body', panel['order']) not in named:
+                continue
+            members = flats[panel['id'] + '.v']
+            local = np.searchsorted(members, mesh.faces[owner == k])
+            flat = flats[panel['id']].astype(np.float64)
+            e1, e2 = flat[local[:, 1]] - flat[local[:, 0]], flat[local[:, 2]] - flat[local[:, 0]]
+            # Flattened panels run the same way round as their faces. One that does not has been turned since.
+            if (e1[:, 0] * e2[:, 1] - e1[:, 1] * e2[:, 0]).sum() < 0:
+                flat[:, 0] = flat[:, 0].max() - flat[:, 0]
+                flats[panel['id']] = flat.astype(np.float32)
+                flats[panel['id'] + '.f'] = local.astype(np.int32)
+                panel['sky'] = round(float(seen[members].mean()), 3)
+                turned.append(panel)
+    taken = np.zeros((height, width), bool)
+    lx, ly, lw, lh = meta['legacy']
+    taken[ly:ly + lh, lx:lx + lw] = True
+    for p in meta['panels']:
+        x, y, w, h = p['box']
+        taken[y:y + h, x:x + w] = True
+
+    def seat(room, w, h):
+        """The first free place for a box with a gutter all round, or None."""
+        total = np.zeros((height + 1, width + 1), np.int32)
+        total[1:, 1:] = room.cumsum(0, dtype=np.int32).cumsum(1, dtype=np.int32)
+        a, b = h + 2 * GUTTER, w + 2 * GUTTER
+        if a > height or b > width:
+            return None
+        window = total[a:, b:] - total[:-a, b:] - total[a:, :-b] + total[:-a, :-b]
+        free = np.flatnonzero(window.ravel() == 0)
+        if not len(free):
+            return None
+        y, x = divmod(int(free[0]), window.shape[1])
+        return x + GUTTER, y + GUTTER
+
+    # Panels of one kind, such as the scales of a pauldron, keep one size between them.
+    kinds = {}
+    for panel in turned:
+        kinds.setdefault((panel['piece'], panel['swatch'], panel['n'], panel['m']) if panel['n'] else panel['id'], []).append(panel)
+    moved = 0
+    for members in sorted(kinds.values(), key=lambda group: -sum(p['area'] for p in group)):
+        now = members[0]['weight']
+        wanted = max(hidden(p['sky']) for p in members)
+        for weight in (wanted, .8, .6):
+            if weight <= now or weight > wanted:
+                continue
+            room = taken.copy()
+            for p in members:
+                x, y, w, h = p['box']
+                room[y:y + h, x:x + w] = False
+            spots = []
+            for p in sorted(members, key=lambda p: -p['size'][0] * p['size'][1]):
+                grow = weight / p['weight']
+                w, h = int(np.ceil(p['size'][0] * grow * scale)), int(np.ceil(p['size'][1] * grow * scale))
+                spot = seat(room, w, h)
+                if spot is None:
+                    break
+                room[spot[1]:spot[1] + h, spot[0]:spot[0] + w] = True
+                spots.append((p, spot[0], spot[1], w, h))
+            if len(spots) == len(members):
+                taken = room
+                for p, x, y, w, h in spots:
+                    grow = weight / p['weight']
+                    flats[p['id']] = (flats[p['id']].astype(np.float64) * grow).astype(np.float32)
+                    p['weight'] = weight
+                    p['size'] = [round(p['size'][0] * grow, 3), round(p['size'][1] * grow, 3)]
+                    p['box'] = [x, y, w, h]
+                moved += len(members)
+                break
+    save(meta, flats)
+    return len(turned), moved
 
 
 def place(panel, flat, scale, sheet):
@@ -773,6 +891,11 @@ def dress(model, meta, flats, piece):
 
 if __name__ == '__main__':
     wanted = [a for a in sys.argv[1:] if not a.startswith('-')] or list(titles())
+    if '--mend' in sys.argv:
+        for title in wanted:
+            turned, moved = mend(title)
+            print(f'{title}: {turned} turned panels mirrored back' + (f', {moved} of them given more room' if moved else ''), flush=True)
+        sys.exit()
     for title in wanted:
         assert fresh(next(Model(source(title, '', titles()[title])).meshes())), f'{title} is already on its sheet. Lay out from freshly tailored models.'
         meta, flats = compose(title)
