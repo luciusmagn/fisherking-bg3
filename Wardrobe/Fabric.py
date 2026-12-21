@@ -263,6 +263,194 @@ def wood(f, p, rough=.7):
     p.rough[:] = rough + .08 * pores
 
 
+def wicker(f, p, tones, gap='20150d', rod=10.5, stake=31.):
+    """Withies woven over and under upright stakes, seen close.
+
+    Each rod is a rounded strip a centimetre wide that wanders a little,
+    rides up over one stake and dives behind the next. Neighbouring rods
+    alternate, so the dark gaps fall in a brick pattern."""
+    sway = 5. * f.noise((30., 90.)) + 2.2 * f.noise((9., 40.))
+    row = (f.sv + sway) / rod
+    band = np.floor(row)
+    across = row - band - .5                                  # -.5 to .5 across one rod
+    pick = np.mod(np.abs(np.sin(band * 12.9898) * 43758.5453), 1.)
+    over = np.cos(np.pi * (f.su / stake + band))               # +1 on top of a stake, -1 behind one
+    round_ = np.sqrt(np.clip(1 - (across / .47) ** 2, 0, 1))
+    high = round_ * (2.6 + 1.5 * over)
+    post = np.sqrt(np.clip(1 - ((np.mod(f.su / stake + .5, 1.) - .5) * stake / 4.6) ** 2, 0, 1)) * 2.9
+    shown = post > high + .15                                  # the stake shows where the rod goes behind
+    shades = [rgb(c) for c in tones]
+    index = np.minimum((pick * len(shades)).astype(int), len(shades) - 1)
+    colour = np.stack(shades)[index]
+    colour = np.where(shown[:, :, None], shades[0] * .82, colour)
+    p.colour[:] = colour
+    grain = f.noise((.7, 14.))
+    knot = np.maximum(0, f.noise((3., 9.)) - 1.6)
+    edge = np.where(shown, post / 2.9, round_)
+    p.tone *= (.50 + .50 * edge ** .7) * (1 + .07 * grain + .10 * over * ~shown - .25 * knot + .06 * f.noise(22.))
+    p.blend(rgb(gap), np.clip(1.15 - 3.2 * edge, 0, 1))
+    p.height += np.maximum(high, post * shown) + .10 * grain
+    p.shade *= .30 + .70 * np.clip(edge * 1.4, 0, 1)
+    p.rough[:] = .62 + .10 * np.abs(grain) + .2 * (1 - edge)
+
+
+def vine(f, p, edge, colour, reach=17., swing=5.5, step=74., curl=8.5):
+    """A fern worked along an edge in satin stitch: a wavy stem, a fiddlehead every hand's breadth, leaflets between.
+
+    The needlework follows a smoothed run of the edge, so a torn hem does
+    not shake the line. It is drawn as strokes and laid on as thread."""
+    from PIL import Image, ImageDraw
+    from scipy.ndimage import gaussian_filter1d
+    rows, cols, arc = f.seeds[edge]
+    if len(arc) < 8 or float(arc.max() - arc.min()) < step * .8:
+        return
+    order = np.argsort(arc, kind='stable')
+    arc, line = arc[order], np.column_stack([cols[order], rows[order]]).astype(np.float64)
+    keep = np.concatenate([[True], np.diff(arc) > 1e-6])
+    arc, line = arc[keep], line[keep]
+    length = float(arc[-1] - arc[0])
+    count = max(8, int(length / 2.))
+    s = np.linspace(arc[0], arc[-1], count)
+    guide = np.column_stack([np.interp(s, arc, line[:, k]) for k in (0, 1)])
+    guide = gaussian_filter1d(guide, 7., axis=0, mode='nearest')
+    tangent = np.gradient(guide, axis=0)
+    tangent /= np.maximum(np.linalg.norm(tangent, axis=1, keepdims=True), 1e-9)
+    inward = np.column_stack([-tangent[:, 1], tangent[:, 0]])
+    probe = np.rint(guide + inward * 8. / f.mm).astype(int)
+    ok = (probe[:, 0] >= 0) & (probe[:, 0] < f.shape[1]) & (probe[:, 1] >= 0) & (probe[:, 1] < f.shape[0])
+    if f.inside[probe[ok, 1], probe[ok, 0]].mean() < .5 if ok.any() else True:
+        inward = -inward
+    s = s - s[0]
+
+    def at(along, off):
+        along = np.clip(along, 0, length)
+        spot = np.column_stack([np.interp(along, s, guide[:, k]) for k in (0, 1)])
+        lean = np.column_stack([np.interp(along, s, inward[:, k]) for k in (0, 1)])
+        return spot + lean * (np.asarray(off) / f.mm)[:, None]
+    fine = 3
+    canvas = Image.new('L', (f.shape[1] * fine, f.shape[0] * fine), 0)
+    draw = ImageDraw.Draw(canvas)
+
+    def stroke(along, off, wide):
+        pts = (at(np.asarray(along, float), np.asarray(off, float)) + .5) * fine
+        draw.line([tuple(q) for q in pts], fill=255, width=max(1, int(round(wide / f.mm * fine))), joint='curve')
+    margin = min(step * .5, length * .1)
+    run = np.arange(margin, length - margin, 1.5)
+    if len(run) < 4:
+        return
+
+    def stem(a):
+        return reach + swing * np.sin(2 * np.pi * a / step)
+    stroke(run, stem(run), 1.7)
+    for k in range(int((length - 2 * margin) // step) + 1):
+        root = margin + (k + .25) * step
+        if root + curl * 2 > length - margin:
+            break
+        # The crozier stands off the crest of the wave and winds inward.
+        turn = np.linspace(0, 2.6 * 2 * np.pi, 60)
+        reach_ = curl * (1 - turn / turn[-1] * .86)
+        stroke(root + curl * .9 + reach_ * np.cos(turn + np.pi), stem(root) + curl * 1.05 + reach_ * np.sin(turn + np.pi) * .95, 1.5)
+        for j, a in enumerate(np.arange(root + step * .42, min(root + step * .98, length - margin), 8.)):
+            side = 1 if j % 2 else -1
+            stroke([a, a + 3.6], [stem(a), stem(a) + side * 5.2], 1.5)
+    work = np.asarray(canvas.resize((f.shape[1], f.shape[0]), Image.BOX), np.float32) / 255 * f.inside
+    d, along = f.edge(edge)
+    ply = .5 + .5 * np.cos(2 * np.pi * (along * .7 + d) / 1.2)
+    p.shade *= 1 - .22 * np.clip(gaussian_filter(work, 1.6 / f.mm) - work, 0, 1)
+    p.height += .34 * work * (.8 + .2 * ply)
+    p.flat()
+    p.blend(rgb(colour) * (.84 + .24 * ply[:, :, None]), work * .96)
+    p.rough += (.62 - p.rough) * work
+    p.mask[work > .5] = (0, 255, 128)
+
+
+def foliage(f, p, tones, vein='b9b05a', gap='1f2a12', long=46., wide=30.):
+    """Leaves lying over one another like the scales of a cone, tips down.
+
+    Two staggered layers are drawn. Each texel shows the upper leaf that
+    covers it, else the lower one, else the dark between them."""
+    shades = [rgb(c) for c in tones]
+    colour = np.broadcast_to(rgb(gap), (*f.shape, 3)).astype(np.float32).copy()
+    height = np.zeros(f.shape, np.float32)
+    cover = np.zeros(f.shape, np.float32)
+    lines = np.zeros(f.shape, np.float32)
+    wander = 4. * f.noise(60.)
+    for layer, (ox, oy) in enumerate(((0., 0.), (wide * .5, long * .5))):
+        row = np.floor((f.sv + oy) / long)
+        x = f.su + ox + wander + row * wide * .37
+        column = np.floor(x / wide)
+        cx = x - (column + .5) * wide
+        cy = (f.sv + oy) / long - row                           # 0 at the stalk, 1 at the tip
+        half = wide * .5 * .96 * np.sin(np.pi * np.clip(cy, 0, 1)) ** .55 * (1 - .28 * cy) * (1 + .05 * np.cos(34 * cy))
+        blade = ramp(half - np.abs(cx), -.4, .5)
+        pick = np.mod(np.abs(np.sin(column * 12.9898 + row * 78.233 + layer * 3.7) * 43758.5453), 1.)
+        tone = np.stack(shades)[np.minimum((pick * len(shades)).astype(int), len(shades) - 1)] * (.86 + .28 * pick[:, :, None])
+        rib = ridge(cx, .8) + .6 * ridge(np.mod(cy * 6. - np.abs(cx) / wide * 3.2, 1.) - .5, .09) * (np.abs(cx) > .8)
+        dome = (1 - np.clip(np.abs(cx) / np.maximum(half, 1e-3), 0, 1) ** 2) * (1.1 + .5 * cy)
+        colour += (tone - colour) * blade[:, :, None]
+        height = np.where(blade > .5, dome + 1.3 * layer + .25 * rib, height)
+        lines = np.where(blade > .5, rib, lines)
+        cover = np.maximum(cover, blade)
+    p.colour[:] = colour
+    p.blend(rgb(vein), .42 * np.clip(lines, 0, 1) * cover)
+    p.tone *= (.55 + .45 * cover) * (1 + .08 * f.noise(7.) + .05 * f.noise(1.3))
+    p.height += height + .08 * f.noise(3.)
+    p.shade *= .35 + .65 * cover
+    p.rough[:] = .60 + .10 * f.noise(6.) + .2 * (1 - cover)
+
+
+def ferns(f, p, colour, pitch=170., size=62., metal=0., seed=0):
+    """Fern scrolls worked here and there over a cloth: a curved stem, a fiddlehead and a few leaflets each."""
+    from PIL import Image, ImageDraw
+    if not f.inside.any():
+        return
+    fine = 2
+    canvas = Image.new('L', (f.shape[1] * fine, f.shape[0] * fine), 0)
+    draw = ImageDraw.Draw(canvas)
+    step = pitch / f.mm
+    rng = np.random.default_rng(seed + int(f.inside.sum()) % 9973)
+    count = 0
+    for row in range(int(f.shape[0] / step) + 2):
+        for col in range(int(f.shape[1] / step) + 2):
+            cx = (col + .5 * (row % 2) + rng.uniform(.25, .75) - .5) * step
+            cy = (row + rng.uniform(.25, .75) - .25) * step
+            if not (0 <= int(cy) < f.shape[0] and 0 <= int(cx) < f.shape[1]) or not f.inside[int(cy), int(cx)]:
+                continue
+            mirror = 1 if (row + col) % 2 else -1
+            lean = rng.uniform(-.45, .45)
+            big = size * rng.uniform(.8, 1.15) / f.mm
+            ca, sa = np.cos(lean), np.sin(lean)
+
+            def place(x, y):
+                x = x * mirror
+                return ((cx + (x * ca - y * sa) * big + .5) * fine, (cy - (x * sa + y * ca) * big + .5) * fine)
+            t = np.linspace(0, 1, 26)
+            stem = [place(.16 * np.sin(2.4 * v) - .05, -.5 + .78 * v) for v in t]
+            draw.line(stem, fill=255, width=max(1, int(round(1.9 / f.mm * fine))), joint='curve')
+            turn = np.linspace(0, 2.4 * 2 * np.pi, 44)
+            reach = .21 * (1 - turn / turn[-1] * .86)
+            ex, ey = .16 * np.sin(2.4) - .05, .28
+            draw.line([place(ex + .21 + reach * np.cos(a + np.pi), ey + reach * np.sin(a + np.pi) * .95 + .0) for a, reach in zip(turn, reach)],
+                      fill=255, width=max(1, int(round(1.7 / f.mm * fine))), joint='curve')
+            for k in range(5):
+                v = .12 + .14 * k
+                sx, sy = .16 * np.sin(2.4 * v) - .05, -.5 + .78 * v
+                for way in (-1, 1):
+                    draw.line([place(sx, sy), place(sx + way * .13, sy + .09)], fill=255, width=max(1, int(round(1.6 / f.mm * fine))))
+            count += 1
+    if not count:
+        return
+    work = np.asarray(canvas.resize((f.shape[1], f.shape[0]), Image.BOX), np.float32) / 255 * f.inside
+    ply = .5 + .5 * np.cos(2 * np.pi * (f.x + f.y) / 1.3)
+    p.shade *= 1 - .20 * np.clip(gaussian_filter(work, 1.6 / f.mm) - work, 0, 1)
+    p.height += .32 * work * (.8 + .2 * ply)
+    p.flat()
+    p.blend(rgb(colour) * (.84 + .24 * ply[:, :, None]), work * .95)
+    p.rough += ((.42 if metal else .62) - p.rough) * work
+    p.metal += (metal - p.metal) * work
+    p.mask[work > .5] = (0, 255, 128)
+
+
 def rope(f, p, strands=3, pitch=4.2, rough=.86):
     """Laid cord around a tube: strands climb as they go round."""
     girth = max(float(f.su[f.inside].max()), 1e-3) if f.inside.any() else 1.

@@ -369,6 +369,12 @@ def dress(field, spec, title, panel):
         Fabric.pleats(f, p, pitch=spec.get('pleat', 15.))
     elif kind == 'bark':
         Fabric.bark(f, p)
+    elif kind == 'wicker':
+        Fabric.wicker(f, p, spec.get('tones', (spec['colour'],)), spec.get('gap', '20150d'))
+        return p
+    elif kind == 'foliage':
+        Fabric.foliage(f, p, spec.get('tones', (spec['colour'],)), gap=spec.get('gap', '1f2a12'))
+        return p
     elif kind == 'leaf':
         Fabric.leaf(f, p)
         return p
@@ -402,6 +408,8 @@ def dress(field, spec, title, panel):
         Fabric.cloth(f, p, pitch=1.4, tooth=.08, streak=.1, relief=.2)
     else:
         raise ValueError(f'No recipe for {kind}')
+    if 'ferns' in spec and min(panel['size']) / panel.get('weight', 1.) * 10 > 110:
+        Fabric.ferns(f, p, seed=panel['order'], **spec['ferns'])
     if 'stripes' in spec:
         # Bands woven in along the length of the cloth, in the swatch's own dye.
         bands = spec['stripes']
@@ -442,6 +450,10 @@ def dress(field, spec, title, panel):
             Fabric.fray(f, p, name)
     if sides:
         Fabric.seam(f, p, sides, thread if kind in CLOTH and size > 60 else None, felled=kind == 'canvas')
+    if 'vine' in spec and size > 55:
+        for name in names:
+            if name not in sides:
+                Fabric.vine(f, p, name, spec['vine'])
     if window is not None:
         bands = plan.get('chevrons')
         if bands:
@@ -502,20 +514,37 @@ def paint(title, strength=1.):
             matter[at] = np.stack([np.clip(p.metal, 0, 1), np.clip(p.rough, .04, 1), np.clip(p.shade, 0, 1)], axis=2)[rows, cols]
             mask[at] = p.mask[rows, cols]
             filled[at] = True
-    # Beads, stitches and caps: a reduced copy of the shared swatches.
-    lx, ly, lw, lh = meta['legacy']
-    loom = Looks.collection(title)
-    old = {key: Image.open(OUT / f'FK_{loom}_{key}.png') for key in ('BM', 'NM', 'PM', 'MSK')}
-    small = {key: np.asarray(image.resize((lw, lh), Image.NEAREST if key == 'MSK' else Image.BOX)) for key, image in old.items()}
-    box = np.s_[ly:ly + lh, lx:lx + lw]
-    colour[box] = small['BM'][:, :, :3] / 255.
-    nm = small['NM'].astype(np.float32)
-    gx, gy = (128 - nm[:, :, 3]) / 127, (128 - nm[:, :, 1]) / 127
-    flat = np.sqrt(np.clip(1 - gx * gx - gy * gy, .05, 1))
-    slope[box] = np.stack([gx / flat, gy / flat], axis=2)
-    matter[box] = small['PM'][:, :, :3] / 255.
-    mask[box] = small['MSK'][:, :, :3]
-    filled[box] = True
+    if 'trims' in meta:
+        # Beads, stitches and caps take the plain colour of their own material,
+        # item by item. Nothing here is borrowed from another outfit.
+        gloss = dict(metal=(.88, .36), wood=(0, .68), wicker=(0, .68), leaf=(0, .62), bark=(0, .42), leather=(0, .52),
+                     softhide=(0, .66), suede=(0, .90), cord=(0, .86), satin=(0, .46), velvet=(0, .92))
+        for piece in PIECES:
+            x0, y0, w, h = Layout.trims(meta, piece)
+            for k, name in enumerate(SWATCHES):
+                spec = Looks.look(title, piece, name)
+                tile = np.s_[y0 + h * (k // 4) // 4:y0 + h * (k // 4 + 1) // 4, x0 + w * (k % 4) // 4:x0 + w * (k % 4 + 1) // 4]
+                metal, rough = gloss.get(spec['kind'], (0, .86))
+                colour[tile] = Fabric.rgb(spec['colour'])
+                slope[tile] = 0
+                matter[tile] = (metal, rough, 1.)
+                mask[tile] = (Fabric.rgb(spec.get('dye', Looks.CHANNEL[k])) * 255).astype(np.uint8)
+                filled[tile] = True
+    else:
+        # Beads, stitches and caps: a reduced copy of the shared swatches.
+        lx, ly, lw, lh = meta['legacy']
+        loom = Looks.collection(title)
+        old = {key: Image.open(OUT / f'FK_{loom}_{key}.png') for key in ('BM', 'NM', 'PM', 'MSK')}
+        small = {key: np.asarray(image.resize((lw, lh), Image.NEAREST if key == 'MSK' else Image.BOX)) for key, image in old.items()}
+        box = np.s_[ly:ly + lh, lx:lx + lw]
+        colour[box] = small['BM'][:, :, :3] / 255.
+        nm = small['NM'].astype(np.float32)
+        gx, gy = (128 - nm[:, :, 3]) / 127, (128 - nm[:, :, 1]) / 127
+        flat = np.sqrt(np.clip(1 - gx * gx - gy * gy, .05, 1))
+        slope[box] = np.stack([gx / flat, gy / flat], axis=2)
+        matter[box] = small['PM'][:, :, :3] / 255.
+        mask[box] = small['MSK'][:, :, :3]
+        filled[box] = True
     # Spread every map into the gutters so reduced mip levels stay clean.
     colour, slope, matter = (flood(m, filled) for m in (colour, slope, matter))
     mask = flood(mask, filled, pick=True)
