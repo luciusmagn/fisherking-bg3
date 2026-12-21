@@ -9,6 +9,10 @@ $dir="$PWD/tools/armour/out"
 if(!$ConvertOnly -and !$RenderOnly) {
     & $py Wardrobe/Equipment.py
     if($LASTEXITCODE){throw 'Fitting failed'}
+    & $py Wardrobe/Outward.py Ferryman Murmur Ranks Coppicer Watch
+    if($LASTEXITCODE){throw 'Turning panels failed'}
+    & $py Wardrobe/Reweave.py Ferryman Murmur Ranks Coppicer Watch --meshes
+    if($LASTEXITCODE){throw 'Sheet layout failed'}
 }
 if(!$RenderOnly) {
     $finished=Get-ChildItem "$dir/equipment/FK_*.glb" | ForEach-Object -Parallel {

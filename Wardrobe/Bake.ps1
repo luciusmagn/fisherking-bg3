@@ -9,6 +9,13 @@ if ($RebuildTextures) { & $py Wardrobe/textiles.py; if($LASTEXITCODE){throw 'DDS
 if(!$ConvertOnly) {
     & $py Wardrobe/model.py
     if($LASTEXITCODE){throw 'Fit error'}
+    # The tailor winds a few panels facing in and writes into the shared
+    # swatches. Turn those panels round and move the new fits onto their
+    # outfit sheets before anything renders or converts them.
+    & $py Wardrobe/Outward.py Ferryman Murmur Ranks Coppicer Watch
+    if($LASTEXITCODE){throw 'Turning panels failed'}
+    & $py Wardrobe/Reweave.py Ferryman Murmur Ranks Coppicer Watch --meshes
+    if($LASTEXITCODE){throw 'Sheet layout failed'}
 }
 if($Render) {
  foreach($flag in @('--rear','--front','--icons')){
