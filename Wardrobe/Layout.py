@@ -365,7 +365,7 @@ def level(P, shape):
     return np.stack([x, np.broadcast_to(y[:, None], x.shape)], axis=2).reshape(-1, 2)
 
 
-def flatten(P, faces, q, shape=None):
+def flatten(P, faces, q, shape=None, weld=None):
     """Lay one panel flat, in centimetres, with the tailor's upward direction up.
 
     Tries the low-distortion solve first. A panel that folds over itself or
@@ -384,6 +384,11 @@ def flatten(P, faces, q, shape=None):
             result = flat
     except Exception:
         result = None
+    if result is not None and shape is not None and (result.max(0) - result.min(0)).prod() > 2.2 * total:
+        # A ring, a cord or a ball unrolls into an arc or a star that leaves
+        # most of its place on the sheet empty. Straight rows keep each
+        # row's own length and pack as tightly as the cloth allows.
+        result = None
     if result is None:
         d1, d2 = q[faces[:, 1]] - q[faces[:, 0]], q[faces[:, 2]] - q[faces[:, 0]]
         e1, e2 = P[faces[:, 1]] - P[faces[:, 0]], P[faces[:, 2]] - P[faces[:, 0]]
@@ -391,7 +396,13 @@ def flatten(P, faces, q, shape=None):
         ok = np.abs(det) > 1e-12
         w = area[good][ok]
         if shape is not None:
-            result = level(P, shape)
+            # Rows are counted in the tailor's order. The points arrive in
+            # joined order, which sorts them by where they are.
+            if weld is None:
+                result = level(P, shape)
+            else:
+                result = np.zeros((len(P), 2))
+                result[weld] = level(P[weld], shape)
         else:
             du = (e1[ok] * d2[ok, 1:2] - e2[ok] * d1[ok, 1:2]) / det[ok, None]
             dv = (e2[ok] * d1[ok, 0:1] - e1[ok] * d2[ok, 0:1]) / det[ok, None]
@@ -534,6 +545,7 @@ def compose(title, code=None, sheet=(SHEET, SHEET)):
     With a sky measurement from Shade.py beside the layout, linings that are
     never seen give part of their share of the sheet to the cloth in front.
     """
+    import Looks
     code = code or titles()[title]
     width, height = sheet
     measured = SHEETS / (title + '.sky.npz')
@@ -555,10 +567,10 @@ def compose(title, code=None, sheet=(SHEET, SHEET)):
         for patch in cut:
             ident = f'{piece or "Body"}{patch.order}'
             light = lights[patch.order]
-            weight = hidden(best.get(patch.order, light))
+            weight = hidden(best.get(patch.order, light)) * Looks.look(title, piece, SWATCHES[patch.swatch]).get('share', 1.)
             P = patch.welded(mesh.position[patch.vertices].astype(np.float64))
             flat, solved = flatten(P, patch.weld[patch.local_faces()], patch.welded(patch.param()),
-                                   (patch.m + 1, patch.n + 1) if patch.grid else None)
+                                   (patch.m + 1, patch.n + 1) if patch.grid else None, patch.weld)
             flat = flat[patch.weld] * weight
             flat = flat - flat.min(0)
             span = flat.max(0)
@@ -585,6 +597,9 @@ def compose(title, code=None, sheet=(SHEET, SHEET)):
         panel['size'] = [round(size[0], 3), round(size[1], 3)]
         panel['box'] = [int(spot[0]), int(spot[1]), int(np.ceil(size[0] * scale)), int(np.ceil(size[1] * scale))]
     meta = dict(title=title, code=code, sheet=[width, height], scale=round(scale, 5), legacy=[0, 0, LEGACY, LEGACY], panels=panels)
+    if title in Looks.OWN:
+        half = LEGACY // 2
+        meta['trims'] = {piece or 'Body': [half * (k % 2), half * (k // 2), half, half] for k, piece in enumerate(PIECES)}
     return meta, flats
 
 
@@ -696,6 +711,14 @@ def mend(title):
                 break
     save(meta, flats)
     return len(turned), moved
+
+
+def trims(meta, piece):
+    """Where one item's beads, stitches and caps sit on the sheet.
+
+    Outfits with their own cut keep a quarter of the corner for each item, so
+    that a bead on a boot can take the boot's leather and not the coat's."""
+    return meta.get('trims', {}).get(piece or 'Body', meta['legacy'])
 
 
 def place(panel, flat, scale, sheet):
@@ -859,7 +882,7 @@ def dress(model, meta, flats, piece):
     """
     panels = [p for p in meta['panels'] if p['piece'] == piece]
     sheet = meta['sheet']
-    lx, ly, lw, lh = meta['legacy']
+    lx, ly, lw, lh = trims(meta, piece)
     reference = None
     summary = []
     for mesh in model.meshes():
