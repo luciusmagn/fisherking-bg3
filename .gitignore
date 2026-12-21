@@ -1,6 +1,7 @@
 # Private player data, duplicate attachment uploads and local build stages
 /.codex-attachments/
 /build/
+/release/*.partial.zip
 /backup/*
 !/backup/ExtraQA.lua
 !/backup/QA.lua
