@@ -45,3 +45,4 @@ id_rsa*
 id_ed25519*
 Thumbs.db
 Desktop.ini
+/tools/armour/out/sheets/*.seen.npz
