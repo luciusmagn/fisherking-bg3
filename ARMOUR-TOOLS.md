@@ -18,7 +18,8 @@ Each outfit has its own 4096 × 4096 texture sheet, shared by its coat, trousers
 
 | Step | Script | Writes under `tools/armour/out/sheets` |
 |---|---|---|
-| Measure how much open sky each vertex sees | [Shade.py](Wardrobe/Shade.py), run in Blender | `<Title>.sky.npz` |
+| Turn round the panels the tailor wound facing in | [Outward.py](Wardrobe/Outward.py) | the freshly tailored GLB files, in place |
+| Measure how much open sky each vertex sees, in front and behind | [Shade.py](Wardrobe/Shade.py), run in Blender | `<Title>.sky.npz` |
 | Flatten the panels and pack them | [Layout.py](Wardrobe/Layout.py) | `<Title>.json` and `<Title>.npz` |
 | Move every fitted model onto its sheet, convert it and rebuild the cloth links | [Reweave.py](Wardrobe/Reweave.py) | the GLB and GR2 files, in place |
 | Paint colour, relief, roughness, occlusion and the dye mask | [Sheet.py](Wardrobe/Sheet.py) | `FK_<Title>_BM.png` and three more |
@@ -26,9 +27,11 @@ Each outfit has its own 4096 × 4096 texture sheet, shared by its coat, trousers
 
 [Looks.py](Wardrobe/Looks.py) says what each swatch is made of on each outfit: the kind of cloth or hide, its colour, the thread and how its edges are finished. Change a material there, then run `Sheet.py <Title>` and `Press.py <Title>`. [Fabric.py](Wardrobe/Fabric.py) holds the recipes. They work in millimetres on the flattened panel, so a hem, a row of stitches or a seam follows the real edge of the cloth at a fixed distance.
 
-The tailor still writes texture coordinates into the sixteen shared swatches. Run `Wardrobe/Reweave.py` once after any refit and before `Build.ps1`. It skips models it has already moved, and `items.py` refuses to package one that it has not. Moving changes texture coordinates and tangents only. Positions, weights and vertex order stay as fitted, and Reweave checks that each rebuilt set of cloth links equals the previous one.
+The game draws one side of every face, and the tailor's own previews draw both. A panel wound facing in therefore looks right in the previews and is missing in the game. The brass scales and the horn of the First Call, the gilt shoulder plates of the War Cry, the crest plates of four crowns, the buds on the Thorn Guard's bough and the gold centres of the wreath flowers were lost this way. [Outward.json](Wardrobe/Outward.json) lists 584 such panels on 13 outfits, and `Outward.py` reverses them on every body and level of detail. It recognises a panel by its place in the tailor's output and by which way its cells run, so a second run changes nothing and a panel corrected in the tailor's code is left alone. The list came from looking at each reference fit along 26 directions and counting which side of every triangle is met first: `blender -b --factory-startup --python Wardrobe/Outward.py -- --watch`, then `python Wardrobe/Outward.py --decide`. Both need freshly tailored models and the sky measured by `Shade.py`. After `Outward.py` has turned panels on an outfit whose sheet is already laid out, `python Wardrobe/Layout.py --mend <Title>` mirrors them back in their places and gives each its full room.
 
-After a change to the cut of a garment, start from freshly tailored models and run all five steps for that outfit. `Layout.py` needs the tailor's coordinates and stops if the reference model has already been moved. Beads, single stitches and end caps keep their old coordinates inside a 1024-pixel copy of the shared swatches in the corner of each sheet, so `textiles.py` still supplies those PNG maps.
+The tailor still writes texture coordinates into the sixteen shared swatches. Run `Wardrobe/Outward.py` and then `Wardrobe/Reweave.py` once after any refit and before `Build.ps1`. It skips models it has already moved, and `items.py` refuses to package one that it has not. Moving changes texture coordinates and tangents only. Positions, weights and vertex order stay as fitted, and Reweave checks that each rebuilt set of cloth links equals the previous one.
+
+After a change to the cut of a garment, start from freshly tailored models and run all six steps for that outfit. `Layout.py` needs the tailor's coordinates and stops if the reference model has already been moved. Beads, single stitches and end caps keep their old coordinates inside a 1024-pixel copy of the shared swatches in the corner of each sheet, so `textiles.py` still supplies those PNG maps.
 
 The colour map is stored as sRGB and every dye tint in `items.py` is white, so the game shows a sheet as painted and as the previews render it. The shared swatches were compressed as if their PNG files held linear light. That lifted the darks and about halved the contrast of the painted shading, and the tints were dark greys chosen to bring the brightness back down. Check the first build in character creation. To darken or warm one class of material, lower its tint.
 
@@ -88,6 +91,7 @@ $python = "$HOME/.cache/codex-runtimes/codex-primary-runtime/dependencies/python
 & $python Wardrobe/PoseAudit.py --all
 & $python Wardrobe/CheckPins.py
 & $python Wardrobe/FitAudit.py build/c6f8bb21-0722-4795-a133-010d3cea0821/check
+& $python Wardrobe/Outward.py
 & $python Wardrobe/Reweave.py
 & $python Wardrobe/Sheet.py
 & $python Wardrobe/Press.py
@@ -118,6 +122,7 @@ $python = "$HOME/.cache/codex-runtimes/codex-primary-runtime/dependencies/python
 & $python Wardrobe/Refit.py
 ./Wardrobe/Equip.ps1 -Render
 & $python Wardrobe/MakeRegalia.py --accessories --all --force
+& $python Wardrobe/Outward.py
 & $python Wardrobe/Reweave.py
 & $python Wardrobe/Sheet.py
 & $python Wardrobe/Press.py
