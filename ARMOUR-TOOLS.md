@@ -12,6 +12,28 @@ The [twenty-one reference sheets](art/Armour) are filed by path. Each folder’s
 
 [Backs](art/Set-back.png) · [Packed Blender preview](tools/armour/out/Sets.blend) · [Fitting and tailoring code](Wardrobe/model.py) · [Trousers, footwear and headwear](Wardrobe/Equipment.py)
 
+## One sheet per outfit
+
+Each outfit has its own 4096 × 4096 texture sheet, shared by its coat, trousers, footwear and headpiece. Every panel is laid flat at its measured size, so the weave has one scale across the outfit and a cuff no longer receives the same square of cloth as a skirt. On the fitted meshes the median face used to stretch its texels 1.7 to 3.7 times, depending on the item. On the reference body it is now about 1.05 times, and about 1.3 times on the other body types, which share the reference layout.
+
+| Step | Script | Writes under `tools/armour/out/sheets` |
+|---|---|---|
+| Measure how much open sky each vertex sees | [Shade.py](Wardrobe/Shade.py), run in Blender | `<Title>.sky.npz` |
+| Flatten the panels and pack them | [Layout.py](Wardrobe/Layout.py) | `<Title>.json` and `<Title>.npz` |
+| Move every fitted model onto its sheet, convert it and rebuild the cloth links | [Reweave.py](Wardrobe/Reweave.py) | the GLB and GR2 files, in place |
+| Paint colour, relief, roughness, occlusion and the dye mask | [Sheet.py](Wardrobe/Sheet.py) | `FK_<Title>_BM.png` and three more |
+| Compress for the game | [Press.py](Wardrobe/Press.py) | `FK_<Title>_BM.dds` and three more |
+
+[Looks.py](Wardrobe/Looks.py) says what each swatch is made of on each outfit: the kind of cloth or hide, its colour, the thread and how its edges are finished. Change a material there, then run `Sheet.py <Title>` and `Press.py <Title>`. [Fabric.py](Wardrobe/Fabric.py) holds the recipes. They work in millimetres on the flattened panel, so a hem, a row of stitches or a seam follows the real edge of the cloth at a fixed distance.
+
+The tailor still writes texture coordinates into the sixteen shared swatches. Run `Wardrobe/Reweave.py` once after any refit and before `Build.ps1`. It skips models it has already moved, and `items.py` refuses to package one that it has not. Moving changes texture coordinates and tangents only. Positions, weights and vertex order stay as fitted, and Reweave checks that each rebuilt set of cloth links equals the previous one.
+
+After a change to the cut of a garment, start from freshly tailored models and run all five steps for that outfit. `Layout.py` needs the tailor's coordinates and stops if the reference model has already been moved. Beads, single stitches and end caps keep their old coordinates inside a 1024-pixel copy of the shared swatches in the corner of each sheet, so `textiles.py` still supplies those PNG maps.
+
+The colour map is stored as sRGB and every dye tint in `items.py` is white, so the game shows a sheet as painted and as the previews render it. The shared swatches were compressed as if their PNG files held linear light. That lifted the darks and about halved the contrast of the painted shading, and the tints were dark greys chosen to bring the brightness back down. Check the first build in character creation. To darken or warm one class of material, lower its tint.
+
+The painted PNG maps are not kept in the repository. `Sheet.py` rebuilds one outfit in a few minutes, and the previews need them. Each run needs about 3 GB of memory.
+
 ## The Tattered Noble and the Thorn Guard
 
 The [Wayfarer reference](art/Armour/Wayfarer/The%20Tattered%20Noble.jpg) shows three separate items. The coat includes its trousers. Compare the [front](art/Noble-front.png), [back](art/Noble-back.png) and [detail](art/Tailoring/TatteredNoble.png). The scarf, hood edge, tattered layers and overcoat are built in [Noble.py](Wardrobe/Noble.py). Keep the hood on its head bone.
@@ -66,6 +88,9 @@ $python = "$HOME/.cache/codex-runtimes/codex-primary-runtime/dependencies/python
 & $python Wardrobe/PoseAudit.py --all
 & $python Wardrobe/CheckPins.py
 & $python Wardrobe/FitAudit.py build/c6f8bb21-0722-4795-a133-010d3cea0821/check
+& $python Wardrobe/Reweave.py
+& $python Wardrobe/Sheet.py
+& $python Wardrobe/Press.py
 ./Wardrobe/RefreshViews.ps1
 ./Build.ps1
 & $python Wardrobe/CheckModels.py
@@ -93,6 +118,9 @@ $python = "$HOME/.cache/codex-runtimes/codex-primary-runtime/dependencies/python
 & $python Wardrobe/Refit.py
 ./Wardrobe/Equip.ps1 -Render
 & $python Wardrobe/MakeRegalia.py --accessories --all --force
+& $python Wardrobe/Reweave.py
+& $python Wardrobe/Sheet.py
+& $python Wardrobe/Press.py
 ./Wardrobe/ShowRegalia.ps1 -Accessories
 ./Wardrobe/RefreshViews.ps1
 ./Build.ps1
@@ -106,7 +134,7 @@ The skirt and train share a hidden simulation mesh with two disconnected panels.
 [Heirlooms.py](Wardrobe/Heirlooms.py) defines prices, item names, text, effects and world sources. [Lookbook.py](Lookbook.py) renders these records in the guide. The gear uses the game's [treasure table format](https://bg3.wiki/wiki/Modding:Items#TreasureTable) and merges three guaranteed drops into each designated source. The local level index lives in `tools/loot/list.json`. CheckEvidence.py compares it with the loot entries and the two recorded test runs.
 
 * [model.py](Wardrobe/model.py) constructs surfaces, UVs and trims. The local body references provide dimensions, bind poses and bone influences. A model must expose `Dummy_Root` as its internal model name. The mesh name and resource name are separate.
-* [textiles.py](Wardrobe/textiles.py) generates 16 fabric and trim swatches in four shared 4096 × 4096 DDS maps. The material uses the same seams, creases and needle holes to calculate colour, roughness, occlusion and surface normals. The shader receives the horizontal normal in alpha and the vertical normal in green.
+* [textiles.py](Wardrobe/textiles.py) generates 16 fabric and trim swatches per collection. The tailor's texture coordinates point into them, and a small copy sits in the corner of every outfit sheet for beads, stitches and caps. The panels themselves are painted by [Sheet.py](Wardrobe/Sheet.py), which uses the same seams, creases and needle holes to calculate colour, roughness, occlusion and surface normals. The shader receives the horizontal normal in alpha and the vertical normal in green.
 * [show.py](Wardrobe/show.py) sets up the Blender preview and inventory renders. The arm wraps on The Ranks appear separately until equipped. [Detail.py](Wardrobe/Detail.py) renders five close views from the packed front scene. To refresh just these views, use `./Open-Blender.cmd -b tools/armour/out/Court.blend --python-exit-code 1 --python Wardrobe/Detail.py`.
 * [Distance.py](Wardrobe/Distance.py) exports five levels of detail per body fit. The distance thresholds are 7.5, 13, 25 and 41 metres. The three nearest levels each have a separate, hidden simulation surface. Two rings anchor the waist. The red vertex channel allows progressively more movement towards the hem. The Murmur has an extra panel for the scarf tail. The two farthest levels use skeletal animation alone.
 * [Cloth.py](Wardrobe/Cloth.py) rebuilds the cloth bindings from each exported GR2. Changing vertex order can invalidate those links. Regenerate the bindings and check the package after any edit to a mesh or its weights. See [Nico’s cloth mapping code](https://github.com/nicoco007/lslib/blob/add-cloth-proxy-mapping-utils/LSLib/Granny/ClothUtils.cs) and [the BG3 mesh export notes](https://bg3.wiki/wiki/Modding:Creating_and_Exporting_Meshes_in_Blender).

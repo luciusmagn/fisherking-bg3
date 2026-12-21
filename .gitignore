@@ -20,6 +20,8 @@
 !/tools/armour/CheckTools.py
 !/tools/armour/out/
 /tools/armour/out/game/probe.glb
+# Painted sheets are rebuilt by Wardrobe/Sheet.py. Their compressed DDS files are kept.
+/tools/armour/out/sheets/*.png
 /tools/armour/out/game/*.GR2
 *.blend[0-9]*
 !/tools/loot/

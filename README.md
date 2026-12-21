@@ -22,7 +22,7 @@ Open the downloaded HTML guides locally. [Veilbook](Veilbook.html) covers powers
 | Class and rules | [Source kit](Fisherking/README.md), [data](Fisherking/data), [generator](forge.py), [Script Extender runtime](runtime) |
 | Dialogue | [Original lines](Dialogue/lines.json), [conversation integration](Dialogue/Voice.py), [class comparison](evidence/vanilla-choices.json) |
 | Visual design | [Concept sheets and motif notes](art/Armour/Fisherking-Original-Motifs.md), [icons and cover](art), [icon generator](Iconography.py) |
-| Equipment | [Modelling guide](ARMOUR-TOOLS.md), [tailoring scripts](Wardrobe), [items and locations](Wardrobe/Heirlooms.py), [meshes, scenes and maps](tools/armour/out) |
+| Equipment | [Modelling guide](ARMOUR-TOOLS.md), [tailoring scripts](Wardrobe), [materials of each outfit](Wardrobe/Looks.py), [items and locations](Wardrobe/Heirlooms.py), [meshes, scenes and maps](tools/armour/out) |
 | Builds and QA | [Build](Build.ps1), [validation](Verify.py), [test records](evidence), [packaging](PackagePlaytest.py) |
 
 ![The five starter sets](art/Set-front.png)
