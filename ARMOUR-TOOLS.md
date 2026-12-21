@@ -37,6 +37,46 @@ The colour map is stored as sRGB and every dye tint in `items.py` is white, so t
 
 The painted PNG maps are not kept in the repository. `Sheet.py` rebuilds one outfit in a few minutes, and the previews need them. Each run needs about 3 GB of memory.
 
+## Outfits cut from their own concept sheet
+
+The fifteen later outfits were all drawn by one pattern in [Vestments.py](Wardrobe/Vestments.py): sleeves, a wrapped torso, skirt tabs and a mantle, varied by tables of numbers per house and collection. None was cut from its sheet, so the silhouettes, layers and whole garments differ from the concept art. Each outfit is now being cut again on its own. Nothing is shared between sets except the fitting tools.
+
+| Outfit | Pattern | State |
+|---|---|---|
+| The Hedgewalker | [Hedge.py](Wardrobe/Hedge.py) | all four items cut, fitted to 14 bodies, own sheet |
+
+[Cuts.py](Wardrobe/Cuts.py) lists the outfits that have their own pattern. `cuts` builds the upper garment in place of the shared one. `legs` says how loose and creased the trousers are and draws their trimmings. `boots` says how the cuff is turned and draws the fittings. `heads` builds the headpiece on its band.
+
+[Drape.py](Wardrobe/Drape.py) holds the tools a pattern uses:
+
+* `Envelope` is the body and whatever lies on it so far, as points with outward normals. A loose piece such as a basket or a mantle is drawn where it looks right, then `clear` moves it out until it is a set distance from everything beneath. `settle` smooths a grid and clears it again.
+* `hull` and `reach` give the shape that bridges the chest and the tops of the arms, for anything that sits on the shoulders.
+* `slab` draws a panel with a back and turned edges, for felt and strap leather. `outward` winds a piece so that it faces away from a given point. The game draws one side of every face, so check each new piece with `Outward.py --watch` and `--decide`. They should find nothing.
+* `group` marks what is drawn as fitted (0), hanging from the waist (1), hanging from the shoulders (2) or fitted and worn over the mantle (3). Groups 1 and 2 follow the simulated skirt and mantle, which the pattern supplies as `g.skirt` and `g.mantle`. [CheckMantles.py](Wardrobe/CheckMantles.py) compares the mantle with the coat beneath it and leaves group 3 out.
+
+A pattern still has to set `g.after_sleeves`, call `g.neckband` once, and set `g.tucked` and `g.band_range` if the outfit has a sash, because the fitting checks read them.
+
+An outfit listed in `Looks.OWN` takes nothing from the shared swatches. Its beads, stitches and caps are painted in the plain colour of their own material, in a quarter of the sheet's corner for each of the four items. [Looks.py](Wardrobe/Looks.py) gained three options for these outfits: `vine` embroiders a fern scroll along the free edges of a cloth, the `wicker` kind paints woven rods with `tones` and a `gap` colour, and `share` gives plain rods less room on the sheet.
+
+To work on one outfit, sketch it on its reference body first, then run the whole chain:
+
+```powershell
+$python = "$HOME/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe"
+& $python Wardrobe/Refit.py Hedgewalker --draft --isolate
+& $python Wardrobe/Refit.py Hedgewalker
+& $python Wardrobe/MakeRegalia.py Hedgewalker --accessories --all --force
+& $python Wardrobe/CheckPins.py
+./Open-Blender.cmd -b --factory-startup --python Wardrobe/Shade.py -- Hedgewalker
+./Open-Blender.cmd -b --factory-startup --python Wardrobe/Outward.py -- --watch Hedgewalker
+& $python Wardrobe/Outward.py --decide Hedgewalker
+& $python Wardrobe/Layout.py Hedgewalker
+& $python Wardrobe/Reweave.py Hedgewalker
+& $python Wardrobe/Sheet.py Hedgewalker
+& $python Wardrobe/Press.py Hedgewalker
+```
+
+Keep the full-detail upper garment under about 93,000 triangles. The largest one tested in the game has 95,368.
+
 ## The Tattered Noble and the Thorn Guard
 
 The [Wayfarer reference](art/Armour/Wayfarer/The%20Tattered%20Noble.jpg) shows three separate items. The coat includes its trousers. Compare the [front](art/Noble-front.png), [back](art/Noble-back.png) and [detail](art/Tailoring/TatteredNoble.png). The scarf, hood edge, tattered layers and overcoat are built in [Noble.py](Wardrobe/Noble.py). Keep the hood on its head bone.
