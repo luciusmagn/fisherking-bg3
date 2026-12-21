@@ -4,6 +4,7 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 from .Heirlooms import records,sites,treasure
 from . import Layout
+from . import Masks
 art=Path('tools/armour/out')
 # Prefixes of body-type keys in the installed ARM_Leather_Body template.
 bodies=dict(zip('e39505 b4a34c c491d0 8f00cf 5640e7 7d73f5 9a8bbe 71180b 47c031 abf674 6d38f2 06aaae f07faa a933e2'.split(),
@@ -146,7 +147,7 @@ def make(root,pub,cl,gear,doc,region,nodeadd,attr,uid,tr,xml,write,I):
     for lod in range(5):
         suffix='_LOD'+str(lod) if lod else ''
         nodeadd(vc,'Objects',LOD=(lod,'uint8'),MaterialID=fs(matid),ObjectID=fs(f'{name}.{name}_Mesh{suffix}.{lod}'))
-    for mask in masks:nodeadd(vc,'VertexColorMaskSlots',Object=fs(mask))
+    for mask in (Masks.boots(title) if kind=='Boots' else masks):nodeadd(vc,'VertexColorMaskSlots',Object=fs(mask))
     return uid(name)
  def equipment(obj,slot):
     equip=children(nodeadd(children(obj),'Equipment',EquipmentSlots=(2 if slot=='Body' else 0,'uint32')))
@@ -219,7 +220,8 @@ def make(root,pub,cl,gear,doc,region,nodeadd,attr,uid,tr,xml,write,I):
             links=cloth['mappings'][lod]
             nodeadd(values,'Object',ClosestVertices=(links['data'],'ScratchBuffer'),Name=fs(target),
                     NbClosestVertices=(links['count'],'int32'))
-        for mask in ['Torso','decolletage_01','decolletage_02','Underwear_Bra']:
+        # An open neckline leaves part of the chest to be drawn. See Masks.py.
+        for mask in Masks.body(title):
             nodeadd(vc,'VertexColorMaskSlots',Object=fs(mask))
  xml(root.parent/'outfits.lsx',templates);xml(root.parent/'wardrobe.lsx',bank)
  write(pub/'Stats/Generated/Data/FK_StarterArmour.txt','\n'.join(items))
