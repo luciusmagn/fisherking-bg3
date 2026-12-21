@@ -1,0 +1,430 @@
+QA ready 1 race Elf_HighElf
+CHECK passives FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA initial native=Wayfarer/1 loaded=Wayfarer/1 hexes= effects=8 actions=8 misses=0 assigned=true projections=0 mana=0.0 [annex dismiss douse lash off procession rain steward]
+PARTY 0.0m FK_AURA_a85e35baae65,FK_ASSIGNED
+QA catalog start 186
+PASS veil annex annex:Voice:4:0:0 spells=1 pollMs=320
+PASS veil annex annex:Voice:4:7:1 spells=2 pollMs=320
+PASS veil war war:Voice:4:0:0 spells=1 pollMs=320
+PASS veil war war:Voice:4:7:1 spells=2 pollMs=320
+PASS veil interdict interdict:Voice:4:0:0 spells=1 pollMs=320
+PASS veil interdict interdict:Voice:4:7:1 spells=2 pollMs=320
+PASS veil mandate mandate:Voice:4:0:0 spells=2 pollMs=320
+PASS veil mandate mandate:Voice:4:7:1 spells=3 pollMs=320
+PASS veil overture overture:Voice:4:0:0 spells=1 pollMs=320
+PASS veil overture overture:Voice:4:7:1 spells=2 pollMs=320
+PASS veil stay stay:Voice:4:0:0 spells=1 pollMs=320
+PASS veil stay stay:Voice:4:7:1 spells=1 pollMs=320
+PASS veil patent patent:Voice:4:0:0 spells=1 pollMs=320
+PASS veil patent patent:Voice:4:7:1 spells=1 pollMs=320
+PASS veil song song:Voice:4:0:0 spells=1 pollMs=320
+PASS veil song song:Voice:4:7:1 spells=1 pollMs=320
+PASS veil spear spear:Hands:4:0:0 spells=1 pollMs=320
+PASS veil spear spear:Hands:4:7:1 spells=2 pollMs=320
+PASS veil darts darts:Hands:4:0:0 spells=1 pollMs=320
+PASS veil darts darts:Hands:4:7:1 spells=2 pollMs=320
+PASS veil storm storm:Hands:4:0:0 spells=1 pollMs=320
+PASS veil storm storm:Hands:4:7:1 spells=2 pollMs=320
+PASS veil storm storm:Wrist:4:0:0 spells=1 pollMs=320
+PASS veil storm storm:Wrist:4:7:1 spells=3 pollMs=320
+PASS veil web web:Hands:4:0:0 spells=2 pollMs=320
+PASS veil web web:Hands:4:7:1 spells=3 pollMs=320
+PASS veil web web:Wrist:4:0:0 spells=2 pollMs=320
+PASS veil web web:Wrist:4:7:1 spells=3 pollMs=320
+PASS veil boots boots:Feet:4:0:0 spells=0 pollMs=160
+PASS veil boots boots:Feet:4:7:1 spells=2 pollMs=320
+PASS veil snow snow:Feet:4:0:0 spells=0 pollMs=160
+PASS veil snow snow:Feet:4:7:1 spells=1 pollMs=320
+PASS veil helm helm:Head:4:0:0 spells=1 pollMs=320
+PASS veil helm helm:Head:4:7:1 spells=1 pollMs=320
+PASS veil gaze gaze:Head:4:0:0 spells=1 pollMs=320
+PASS veil gaze gaze:Head:4:7:1 spells=2 pollMs=320
+PASS veil earth earth:Wrist:4:0:0 spells=1 pollMs=320
+PASS veil earth earth:Wrist:4:7:1 spells=1 pollMs=320
+PASS veil wards wards:Wrist:4:0:0 spells=1 pollMs=320
+PASS veil wards wards:Wrist:4:7:1 spells=1 pollMs=320
+PASS veil brooch brooch:Shoulders:4:0:0 spells=0 pollMs=160
+PASS veil brooch brooch:Shoulders:4:7:1 spells=1 pollMs=320
+PASS veil brooch brooch:Neck:4:0:0 spells=0 pollMs=160
+PASS veil brooch brooch:Neck:4:7:1 spells=1 pollMs=320
+PASS veil gorget gorget:Shoulders:4:0:0 spells=3 pollMs=320
+PASS veil gorget gorget:Shoulders:4:7:1 spells=3 pollMs=320
+PASS veil gorget gorget:Neck:4:0:0 spells=3 pollMs=320
+PASS veil gorget gorget:Neck:4:7:1 spells=6 pollMs=320
+PASS veil eye eye:Headband:4:0:0 spells=1 pollMs=320
+PASS veil eye eye:Headband:4:7:1 spells=1 pollMs=320
+PASS veil crown crown:Headband:4:0:0 spells=1 pollMs=320
+PASS veil crown crown:Headband:4:7:1 spells=2 pollMs=320
+PASS veil collar collar:Neck:4:0:0 spells=1 pollMs=320
+PASS veil collar collar:Neck:4:7:1 spells=2 pollMs=320
+PASS veil pendant pendant:Neck:4:0:0 spells=0 pollMs=160
+PASS veil pendant pendant:Neck:4:7:1 spells=1 pollMs=320
+PASS veil girdle girdle:Belt:4:0:0 spells=0 pollMs=160
+PASS veil girdle girdle:Belt:4:7:1 spells=0 pollMs=160
+PASS veil girdle girdle:Body:4:0:0 spells=0 pollMs=160
+PASS veil girdle girdle:Body:4:7:1 spells=0 pollMs=160
+PASS veil cinch cinch:Belt:4:0:0 spells=1 pollMs=320
+PASS veil cinch cinch:Belt:4:7:1 spells=1 pollMs=320
+PASS veil heart heart:Chest:4:0:0 spells=0 pollMs=160
+PASS veil heart heart:Chest:4:7:1 spells=1 pollMs=320
+PASS veil vest vest:Chest:4:0:0 spells=0 pollMs=160
+PASS veil vest vest:Chest:4:7:1 spells=1 pollMs=320
+PASS veil shroud shroud:Body:4:0:0 spells=0 pollMs=160
+PASS veil shroud shroud:Body:4:7:1 spells=1 pollMs=320
+PASS veil robe robe:Body:4:0:0 spells=0 pollMs=160
+PASS veil robe robe:Body:4:7:1 spells=1 pollMs=320
+PASS veil bard bard:Hands:4:0:0 spells=0 pollMs=160
+PASS veil bard bard:Hands:4:7:1 spells=0 pollMs=160
+PASS veil snake snake:Hands:4:0:0 spells=0 pollMs=160
+PASS veil snake snake:Hands:4:7:1 spells=0 pollMs=160
+PASS veil horse horse:Feet:4:0:0 spells=0 pollMs=160
+PASS veil horse horse:Feet:4:7:1 spells=1 pollMs=320
+PASS veil horse horse:Belt:4:0:0 spells=0 pollMs=160
+PASS veil horse horse:Belt:4:7:1 spells=1 pollMs=320
+PASS veil lava lava:Feet:4:0:0 spells=0 pollMs=160
+PASS veil lava lava:Feet:4:7:1 spells=1 pollMs=320
+PASS veil pest pest:Feet:4:0:0 spells=1 pollMs=320
+PASS veil pest pest:Feet:4:7:1 spells=1 pollMs=320
+PASS veil tabi tabi:Feet:4:0:0 spells=0 pollMs=160
+PASS veil tabi tabi:Feet:4:7:1 spells=1 pollMs=320
+PASS veil tabi tabi:Belt:4:0:0 spells=0 pollMs=160
+PASS veil tabi tabi:Belt:4:7:1 spells=1 pollMs=320
+PASS veil taur taur:Feet:4:0:0 spells=0 pollMs=160
+PASS veil taur taur:Feet:4:7:1 spells=1 pollMs=320
+PASS veil taur taur:Belt:4:0:0 spells=0 pollMs=160
+PASS veil taur taur:Belt:4:7:1 spells=1 pollMs=320
+PASS veil horn horn:Head:4:0:0 spells=1 pollMs=320
+PASS veil horn horn:Head:4:7:1 spells=1 pollMs=320
+PASS veil bangle bangle:Wrist:4:0:0 spells=1 pollMs=320
+PASS veil bangle bangle:Wrist:4:7:1 spells=1 pollMs=320
+PASS veil cannon cannon:Wrist:4:0:0 spells=1 pollMs=320
+PASS veil cannon cannon:Wrist:4:7:1 spells=1 pollMs=320
+PASS veil tentacle tentacle:Wrist:4:0:0 spells=1 pollMs=320
+PASS veil tentacle tentacle:Wrist:4:7:1 spells=1 pollMs=320
+PASS veil mantle mantle:Shoulders:4:0:0 spells=1 pollMs=320
+PASS veil mantle mantle:Shoulders:4:7:1 spells=1 pollMs=320
+PASS veil mantle mantle:Body:4:0:0 spells=1 pollMs=320
+PASS veil mantle mantle:Body:4:7:1 spells=1 pollMs=320
+PASS veil spike spike:Shoulders:4:0:0 spells=0 pollMs=160
+PASS veil spike spike:Shoulders:4:7:1 spells=0 pollMs=160
+PASS veil vorpal vorpal:Shoulders:4:0:0 spells=0 pollMs=160
+PASS veil vorpal vorpal:Shoulders:4:7:1 spells=0 pollMs=160
+PASS veil brass brass:Headband:4:0:0 spells=1 pollMs=320
+PASS veil brass brass:Headband:4:7:1 spells=1 pollMs=320
+PASS veil dream dream:Headband:4:0:0 spells=0 pollMs=160
+PASS veil dream dream:Headband:4:7:1 spells=0 pollMs=160
+PASS veil hawk hawk:Headband:4:0:0 spells=0 pollMs=160
+PASS veil hawk hawk:Headband:4:7:1 spells=0 pollMs=160
+PASS veil hawk hawk:Body:4:0:0 spells=0 pollMs=160
+PASS veil hawk hawk:Body:4:7:1 spells=0 pollMs=160
+PASS veil frost frost:Headband:4:0:0 spells=1 pollMs=320
+PASS veil frost frost:Headband:4:7:1 spells=1 pollMs=320
+PASS veil wealth wealth:Belt:4:0:0 spells=0 pollMs=160
+PASS veil wealth wealth:Belt:4:7:1 spells=0 pollMs=160
+PASS veil confidence confidence:Chest:4:0:0 spells=0 pollMs=160
+PASS veil confidence confidence:Chest:4:7:1 spells=0 pollMs=160
+PASS hex evil hex:evil:4:0:none:normal spells=1 pollMs=320
+PASS hex evil hex:evil:4:7:low:normal spells=2 pollMs=320
+PASS hex evil hex:evil:4:7:middle:normal spells=1 pollMs=320
+PASS hex evil hex:evil:4:7:high:normal spells=1 pollMs=320
+PASS hex fortune hex:fortune:4:0:none:normal spells=1 pollMs=320
+PASS hex fortune hex:fortune:4:7:low:normal spells=2 pollMs=320
+PASS hex fortune hex:fortune:4:7:middle:normal spells=1 pollMs=320
+PASS hex fortune hex:fortune:4:7:high:normal spells=1 pollMs=320
+PASS hex misfortune hex:misfortune:4:0:none:normal spells=1 pollMs=320
+PASS hex misfortune hex:misfortune:4:7:low:normal spells=2 pollMs=320
+PASS hex misfortune hex:misfortune:4:7:middle:normal spells=1 pollMs=320
+PASS hex misfortune hex:misfortune:4:7:high:normal spells=1 pollMs=320
+PASS hex slumber hex:slumber:4:0:none:normal spells=1 pollMs=320
+PASS hex slumber hex:slumber:4:7:low:normal spells=2 pollMs=320
+PASS hex slumber hex:slumber:4:7:middle:normal spells=1 pollMs=320
+PASS hex slumber hex:slumber:4:7:high:normal spells=1 pollMs=320
+PASS hex heal hex:heal:4:0:none:normal spells=1 pollMs=320
+PASS hex heal hex:heal:4:7:low:normal spells=2 pollMs=320
+PASS hex heal hex:heal:4:7:middle:normal spells=1 pollMs=320
+PASS hex heal hex:heal:4:7:high:normal spells=1 pollMs=320
+PASS hex ward hex:ward:4:0:none:normal spells=1 pollMs=320
+PASS hex ward hex:ward:4:7:low:normal spells=2 pollMs=320
+PASS hex ward hex:ward:4:7:middle:normal spells=1 pollMs=320
+PASS hex ward hex:ward:4:7:high:normal spells=1 pollMs=320
+PASS hex prerog hex:prerog:4:0:none:normal spells=1 pollMs=320
+PASS hex flight hex:flight:4:0:none:normal spells=2 pollMs=320
+PASS hex cup hex:cup:4:0:none:normal spells=2 pollMs=320
+PASS hex cackle hex:cackle:4:0:none:normal spells=1 pollMs=320
+PASS hex sanction hex:evil:4:0:none:sanction spells=1 pollMs=320
+PASS hex servant office:Lamplighter:0 spells=2 pollMs=320
+PASS hex castle hex:castle:4:0:none:normal spells=1 pollMs=320
+PASS hex roads hex:roads:4:0:none:normal spells=1 pollMs=320
+PASS hex court hex:court:4:0:none:normal spells=1 pollMs=320
+PASS hex court hex:court:4:7:low:normal spells=1 pollMs=320
+PASS hex court hex:court:4:7:middle:normal spells=1 pollMs=320
+PASS hex court hex:court:4:7:high:normal spells=1 pollMs=320
+PASS hex agony hex:agony:4:0:none:normal spells=1 pollMs=320
+PASS hex agony hex:agony:4:7:low:normal spells=1 pollMs=320
+PASS hex agony hex:agony:4:7:middle:normal spells=1 pollMs=320
+PASS hex agony hex:agony:4:7:high:normal spells=1 pollMs=320
+PASS hex dominion hex:dominion:4:0:none:normal spells=1 pollMs=320
+PASS hex mien hex:mien:4:0:none:normal spells=1 pollMs=320
+PASS hex legacy hex:legacy:4:0:none:normal spells=1 pollMs=320
+PASS hex enmity hex:enmity:4:0:none:normal spells=1 pollMs=320
+PASS hex coven hex:coven:4:0:none:normal spells=1 pollMs=320
+PASS hex will hex:heal:4:0:none:remote spells=1 pollMs=320
+PASS office Cupbearer office:Cupbearer:0 spells=2 pollMs=160
+PASS office Cupbearer office:Cupbearer:2 spells=2 pollMs=320
+PASS office Cupbearer office:Cupbearer:4 spells=2 pollMs=320
+PASS office Cupbearer office:Cupbearer:7 spells=2 pollMs=320
+PASS office Lamplighter office:Lamplighter:0 spells=2 pollMs=320
+PASS office Lamplighter office:Lamplighter:2 spells=2 pollMs=320
+PASS office Lamplighter office:Lamplighter:4 spells=3 pollMs=320
+PASS office Lamplighter office:Lamplighter:7 spells=3 pollMs=320
+PASS office Valet office:Valet:0 spells=2 pollMs=320
+PASS office Valet office:Valet:2 spells=2 pollMs=160
+PASS office Valet office:Valet:4 spells=2 pollMs=320
+PASS office Valet office:Valet:7 spells=2 pollMs=160
+PASS office Groom office:Groom:0 spells=2 pollMs=320
+PASS office Groom office:Groom:2 spells=2 pollMs=320
+PASS office Groom office:Groom:4 spells=2 pollMs=320
+PASS office Groom office:Groom:7 spells=2 pollMs=320
+PASS office Mouthpiece office:Mouthpiece:0 spells=2 pollMs=320
+PASS office Mouthpiece office:Mouthpiece:2 spells=2 pollMs=160
+PASS office Mouthpiece office:Mouthpiece:4 spells=2 pollMs=160
+PASS office Mouthpiece office:Mouthpiece:7 spells=2 pollMs=160
+QA catalog complete entries=186 spells=212 misses=0
+CHECK passives FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA postcatalog native=Wayfarer/1 loaded=Wayfarer/1 hexes= effects=8 actions=8 misses=0 assigned=true projections=0 mana=0.0 [annex dismiss douse lash off procession rain steward]
+PARTY 0.0m FK_AURA_a85e35baae65,FK_ASSIGNED
+QA friend hp=6 range=1.0374867916107 enemy=0 ally=0 party=1 player=0 []
+QA enemy absent
+QA friend hp=6 range=1.0374867916107 enemy=0 ally=0 party=1 player=0 []
+QA host hp=8 range=0.0 enemy=0 ally=1 party=1 player=1 [FKV_aa9b21c3b14aC,FK_AURA_a85e35baae65,FKV_bcfc53e00854C,FKV_154f9d57aad0C,FKV_f78affe68a14C,FK_ASSIGNED,TUT_SUMMON_BLOCK,TUT_NO_CRIT_MISS,FKV_1d2e0925668bC,FKV_ef6504c579bcC,FKV_8ff3e92fe2b2C]
+CAST Target_FKX_rain_b05fbe14db9c
+QA host hp=8 range=0.0 enemy=0 ally=1 party=1 player=1 [FKV_aa9b21c3b14aC,FK_AURA_a85e35baae65,FKV_bcfc53e00854C,FKV_154f9d57aad0C,FKV_f78affe68a14C,FK_ASSIGNED,TUT_SUMMON_BLOCK,TUT_NO_CRIT_MISS,FKV_1d2e0925668bC,FKV_ef6504c579bcC,FKV_8ff3e92fe2b2C,WET]
+CHECK passives FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA cast native=Wayfarer/1 loaded=Wayfarer/1 hexes= effects=8 actions=8 misses=0 assigned=true projections=0 mana=0.0 [annex dismiss douse lash off procession rain steward]
+PARTY 0.0m FK_AURA_a85e35baae65,FK_ASSIGNED
+CHECK passives FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA royal native=Wayfarer/1 loaded=Wayfarer/20 hexes=servant,ward,court,roads,castle,mien effects=24 actions=28 misses=0 assigned=true projections=0 mana=0.0 [annex boots border brooch castle collar collar court dismiss earth eye feast groom helm lash mien mindlink off page procession regal roads spear spear sprint steward stride ward]
+PARTY 0.0m FK_ASSIGNED,FK_AURA_e8a5bc357e38,FK_RESERVE
+ON OTHER FK_WARDED ally 0
+ON OTHER FK_WARD ally 0
+CAST Target_FKX_ward_1f954634f53d
+QA friend hp=6 range=1.2345737218857 enemy=0 ally=0 party=1 player=0 [FK_WARDED,FK_WARD]
+CHECK passives FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA cast native=Wayfarer/1 loaded=Wayfarer/20 hexes=servant,ward,court,roads,castle,mien effects=24 actions=28 misses=0 assigned=true projections=0 mana=0.0 [annex boots border brooch castle collar collar court dismiss earth eye feast groom helm lash mien mindlink off page procession regal roads spear spear sprint steward stride ward]
+PARTY 0.0m FK_ASSIGNED,FK_AURA_e8a5bc357e38,FK_RESERVE
+CAST Target_FKX_stride_2b330e12191d
+CHECK passives FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA cast native=Wayfarer/1 loaded=Wayfarer/20 hexes=servant,ward,court,roads,castle,mien effects=24 actions=28 misses=0 assigned=true projections=0 mana=0.0 [annex boots border brooch castle collar collar court dismiss earth eye feast groom helm lash mien mindlink off page procession regal roads spear spear sprint steward stride ward]
+PARTY 0.0m FK_ASSIGNED,FK_AURA_e8a5bc357e38,FK_RESERVE,FKU_stride
+CAST Target_FKX_page_5192808a06dd
+CHECK passives FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA cast native=Wayfarer/1 loaded=Wayfarer/20 hexes=servant,ward,court,roads,castle,mien effects=24 actions=28 misses=0 assigned=true projections=0 mana=0.0 [annex boots border brooch castle collar collar court dismiss earth eye feast groom helm lash mien mindlink off page procession regal roads spear spear sprint steward stride ward]
+PARTY 0.0m FK_ASSIGNED,FK_AURA_e8a5bc357e38,FK_RESERVE,FKU_stride,FKB_page_d1d65bbe93bb
+CAST Target_FKX_groom_48ccd0a8a77c
+CHECK passives FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA cast native=Wayfarer/1 loaded=Wayfarer/20 hexes=servant,ward,court,roads,castle,mien effects=24 actions=28 misses=0 assigned=true projections=0 mana=0.0 [annex boots border brooch castle collar collar court dismiss earth eye feast groom helm lash mien mindlink off page procession regal roads spear spear sprint steward stride ward]
+PARTY 0.0m FK_ASSIGNED,FK_AURA_e8a5bc357e38,FK_RESERVE,FKU_stride,FKB_groom_9f1f641cae1a
+QA enemy absent
+QA friend hp=6 range=1.2345737218857 enemy=0 ally=0 party=1 player=0 [FK_WARDED]
+QA host hp=8 range=0.0 enemy=0 ally=1 party=1 player=1 [FKV_aa9b21c3b14aC,FKV_f78affe68a14C,FK_ASSIGNED,TUT_SUMMON_BLOCK,TUT_NO_CRIT_MISS,FKV_ef6504c579bcC,FKV_a4ed54897a25C,FKV_4eaada695f68C,FK_AURA_e8a5bc357e38,FKV_a418958dc1d7C,FKV_e7dcfc75c22bC,FKV_5a0c6381d41fC,FKV_76131d2c27bfC,FKV_6c7b8c8a9ea3C,FKV_ca0baa61024dC,FKV_865d774491fcC,FKV_b400825d904bC,FKV_8e1077d5f0d1C,FKV_ec2837d7085eC,FKV_82b3e6f5d5b0C,FKV_97acbd217d1eC,FK_RESERVE,FKV_6103a7c234feC,FKV_a9228f2a2eafC,FKV_56ec358bdc0cC,FKV_364ea777e7e9C,FKV_23412cdd5153C,INSURFACE,LONGSTRIDER,FKU_stride,FKB_groom_9f1f641cae1a,FKB_page_1276c232cac4]
+CAST Target_FKX_mindlink_3e3185fd9098
+CHECK passives FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA cast native=Wayfarer/1 loaded=Wayfarer/20 hexes=servant,ward,court,roads,castle,mien effects=24 actions=28 misses=0 assigned=true projections=0 mana=0.0 [annex boots border brooch castle collar collar court dismiss earth eye feast groom helm lash mien mindlink off page procession regal roads spear spear sprint steward stride ward]
+PARTY 0.0m FK_ASSIGNED,FK_AURA_e8a5bc357e38,FK_RESERVE,FKU_stride,FKB_groom_9f1f641cae1a,FKB_page_1276c232cac4,FKU_mindlink
+CAST Target_FKX_mend_0150ee6f17a9
+CHECK passives FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA cast native=Wayfarer/1 loaded=Wayfarer/20 hexes=servant,ward,court,roads,castle,mien effects=24 actions=29 misses=0 assigned=true projections=0 mana=0.0 [annex boots border brooch castle collar collar court dismiss earth eye feast flare helm lamp lash lights mend mien off procession regal roads spear spear sprint steward valet ward]
+PARTY 0.0m FK_ASSIGNED,FK_AURA_e8a5bc357e38,FK_RESERVE,FKU_stride,FKB_page_1276c232cac4,FKU_mindlink,FKB_valet_f860bcd7f5ac,FKU_mend
+CAST Target_FKX_lamp_6211d3ec2ac6
+CHECK passives FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA cast native=Wayfarer/1 loaded=Wayfarer/20 hexes=servant,ward,court,roads,castle,mien effects=24 actions=29 misses=0 assigned=true projections=0 mana=0.0 [annex boots border brooch castle collar collar court dismiss earth eye feast flare helm lamp lash lights mend mien off procession regal roads spear spear sprint steward valet ward]
+PARTY 0.0m FK_ASSIGNED,FK_AURA_e8a5bc357e38,FK_RESERVE,FKU_stride,FKB_page_1276c232cac4,FKU_mindlink,FKB_valet_f860bcd7f5ac,FKU_mend,FKB_lamp_e36598d91f74
+QA host hp=8 range=0.0 enemy=0 ally=1 party=1 player=1 [FKV_aa9b21c3b14aC,FKV_f78affe68a14C,FK_ASSIGNED,TUT_SUMMON_BLOCK,TUT_NO_CRIT_MISS,FKV_ef6504c579bcC,FKV_4eaada695f68C,FK_AURA_e8a5bc357e38,FKV_a418958dc1d7C,FKV_5a0c6381d41fC,FKV_76131d2c27bfC,FKV_6c7b8c8a9ea3C,FKV_ca0baa61024dC,FKV_865d774491fcC,FKV_b400825d904bC,FKV_8e1077d5f0d1C,FKV_ec2837d7085eC,FKV_82b3e6f5d5b0C,FKV_97acbd217d1eC,FK_RESERVE,FKV_6103a7c234feC,FKV_a9228f2a2eafC,FKV_56ec358bdc0cC,FKV_364ea777e7e9C,FKV_23412cdd5153C,INSURFACE,LONGSTRIDER,FKU_stride,FKB_page_1276c232cac4,FKU_mindlink,FKV_b199c716937bC,FKV_fd021f0c25a4C,FKB_valet_f860bcd7f5ac,FKU_mend,FKB_lamp_e36598d91f74,FK_CASTLE]
+CAST Target_FKX_castle_ee4d70ca786d
+QA enemy absent
+QA friend hp=6 range=1.2345737218857 enemy=0 ally=0 party=1 player=0 [FK_WARDED]
+QA host hp=20 range=0.0 enemy=0 ally=1 party=1 player=1 [FKV_aa9b21c3b14aC,FKV_f78affe68a14C,FK_ASSIGNED,TUT_SUMMON_BLOCK,TUT_NO_CRIT_MISS,FKV_ef6504c579bcC,FKV_4eaada695f68C,FK_AURA_e8a5bc357e38,FKV_a418958dc1d7C,FKV_5a0c6381d41fC,FKV_76131d2c27bfC,FKV_6c7b8c8a9ea3C,FKV_ca0baa61024dC,FKV_865d774491fcC,FKV_b400825d904bC,FKV_8e1077d5f0d1C,FKV_ec2837d7085eC,FKV_82b3e6f5d5b0C,FKV_97acbd217d1eC,FK_RESERVE,FKV_6103a7c234feC,FKV_a9228f2a2eafC,FKV_56ec358bdc0cC,FKV_364ea777e7e9C,FKV_23412cdd5153C,INSURFACE,LONGSTRIDER,FKU_stride,FKB_page_1276c232cac4,FKU_mindlink,FKV_b199c716937bC,FKV_fd021f0c25a4C,FKB_valet_f860bcd7f5ac,FKU_mend,FKB_lamp_e36598d91f74,FK_CASTLE,FKU_castle,FK_AEGIS,FKT_HP12]
+CHECK passives FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA cast native=Wayfarer/1 loaded=Wayfarer/20 hexes=servant,ward,court,roads,castle,mien effects=24 actions=29 misses=0 assigned=true projections=0 mana=0.0 [annex boots border brooch castle collar collar court dismiss earth eye feast flare helm lamp lash lights mend mien off procession regal roads spear spear sprint steward valet ward]
+PARTY 0.0m FK_ASSIGNED,FK_AURA_e8a5bc357e38,FK_RESERVE,FKU_stride,FKB_page_1276c232cac4,FKU_mindlink,FKB_valet_f860bcd7f5ac,FKU_mend,FKB_lamp_e36598d91f74,FK_CASTLE,FKU_castle,FK_AEGIS,FKT_HP12
+CAST Target_FKX_roads_82cdd16e2cef
+QA host hp=20 range=0.0 enemy=0 ally=1 party=1 player=1 [FKV_aa9b21c3b14aC,FKV_f78affe68a14C,FK_ASSIGNED,TUT_SUMMON_BLOCK,TUT_NO_CRIT_MISS,FKV_ef6504c579bcC,FKV_4eaada695f68C,FK_AURA_e8a5bc357e38,FKV_a418958dc1d7C,FKV_5a0c6381d41fC,FKV_76131d2c27bfC,FKV_6c7b8c8a9ea3C,FKV_ca0baa61024dC,FKV_865d774491fcC,FKV_b400825d904bC,FKV_8e1077d5f0d1C,FKV_ec2837d7085eC,FKV_82b3e6f5d5b0C,FKV_97acbd217d1eC,FK_RESERVE,FKV_6103a7c234feC,FKV_a9228f2a2eafC,FKV_56ec358bdc0cC,FKV_364ea777e7e9C,FKV_23412cdd5153C,INSURFACE,LONGSTRIDER,FKU_stride,FKB_page_1276c232cac4,FKU_mindlink,FKV_b199c716937bC,FKV_fd021f0c25a4C,FKU_mend,FKB_lamp_e36598d91f74,FK_CASTLE,FKU_castle,FK_AEGIS,FKT_HP12,FKU_roads]
+CHECK passives FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA cast native=Wayfarer/1 loaded=Wayfarer/20 hexes=servant,ward,court,roads,castle,mien effects=24 actions=29 misses=0 assigned=true projections=0 mana=0.0 [annex boots border brooch castle collar collar court dismiss earth eye feast flare helm lamp lash lights mend mien off procession regal roads spear spear sprint steward valet ward]
+PARTY 0.0m FK_ASSIGNED,FK_AURA_e8a5bc357e38,FK_RESERVE,FKU_stride,FKB_page_1276c232cac4,FKU_mindlink,FKU_mend,FKB_lamp_e36598d91f74,FK_CASTLE,FKU_castle,FK_AEGIS,FKT_HP12,FKU_roads
+ON OTHER FK_RETURN ally 0
+CAST Target_FKX_court_fa9577e74b97
+QA friend hp=6 range=1.5020842552185 enemy=0 ally=0 party=1 player=0 [FK_WARDED,FK_RETURN,INSURFACE]
+CHECK passives FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA cast native=Wayfarer/1 loaded=May/20 hexes=evil,heal,ward,slumber,court effects=21 actions=24 misses=0 assigned=true projections=0 mana=0.0 [annex boots border brooch collar collar court earth evil eye heal helm lash leshy mulch off regal share slumber spear spear speech sprint ward]
+PARTY 0.0m FK_ASSIGNED,FK_AURA_e8a5bc357e38,FK_RESERVE,FKU_stride,FKB_page_1276c232cac4,FKU_mindlink,FKU_mend,FKB_lamp_e36598d91f74,FK_CASTLE,FKU_castle,FK_AEGIS,FKT_HP12,FKU_roads,FKU_court
+CHECK passives FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA may native=Wayfarer/1 loaded=May/20 hexes=evil,heal,ward,slumber,court effects=21 actions=24 misses=0 assigned=true projections=0 mana=0.0 [annex boots border brooch collar collar court earth evil eye heal helm lash leshy mulch off regal share slumber spear spear speech sprint ward]
+PARTY 0.0m FK_ASSIGNED,FK_AURA_e8a5bc357e38,FK_RESERVE,FKU_stride,FKB_page_1276c232cac4,FKU_mindlink,FKU_mend,FKB_lamp_e36598d91f74,FK_CASTLE,FKU_castle,FK_AEGIS,FKT_HP12,FKU_roads,FKU_court
+CAST Target_FKX_share_039d57d78624
+ON OTHER FKV_b400825d904bW ally 0
+QA friend hp=6 range=1.5020842552185 enemy=0 ally=0 party=1 player=0 [FK_WARDED,INSURFACE,FKV_b400825d904bW]
+QA enemy absent
+QA friend hp=6 range=1.5020842552185 enemy=0 ally=0 party=1 player=0 [FK_WARDED,INSURFACE,FKV_b400825d904bW]
+QA host hp=20 range=0.0 enemy=0 ally=1 party=1 player=1 [FK_ASSIGNED,TUT_SUMMON_BLOCK,TUT_NO_CRIT_MISS,FK_AURA_e8a5bc357e38,FK_RESERVE,INSURFACE,LONGSTRIDER,FKU_stride,FKB_page_1276c232cac4,FKU_mindlink,FKU_mend,FKB_lamp_e36598d91f74,FKU_castle,FKT_HP12,FKU_roads,FKU_court,FKV_76131d2c27bfW,FKV_4eaada695f68W,FKV_eb9bddd6c548W,FKV_6c7b8c8a9ea3W,FKV_8e02bec9730eW,FKV_a9228f2a2eafW,FKV_ec2837d7085eW,FKV_035513449051W,FKV_8e1077d5f0d1W,FKV_97acbd217d1eW,FKV_b828fdf7b31eW,FKV_5a0c6381d41fW,FKV_cd17d23d8614W,FKV_f78affe68a14W,FKV_23412cdd5153W,FKV_6103a7c234feW,FKV_ca0baa61024dW,FKV_eab3efe216c4W]
+CHECK passives FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA cast native=Wayfarer/1 loaded=May/20 hexes=evil,heal,ward,slumber,court effects=20 actions=22 misses=0 assigned=true projections=0 mana=0.0 [boots brooch collar collar court earth evil eye heal helm lash leshy mulch off reclaim regal slumber spear spear speech sprint ward]
+PARTY 0.0m FK_ASSIGNED,FK_AURA_e8a5bc357e38,FK_RESERVE,FKU_stride,FKB_page_1276c232cac4,FKU_mindlink,FKU_mend,FKB_lamp_e36598d91f74,FKU_castle,FKT_HP12,FKU_roads,FKU_court
+CAST Shout_FKX_reclaim_2348c1dd0fc7
+CHECK passives FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA cast native=Wayfarer/1 loaded=May/20 hexes=evil,heal,ward,slumber,court effects=21 actions=24 misses=0 assigned=true projections=0 mana=0.0 [annex boots border brooch collar collar court earth evil eye heal helm lash leshy mulch off regal share slumber spear spear speech sprint ward]
+PARTY 0.0m FK_ASSIGNED,FK_AURA_e8a5bc357e38,FK_RESERVE,FKU_stride,FKB_page_1276c232cac4,FKU_mindlink,FKU_mend,FKB_lamp_e36598d91f74,FKU_castle,FKT_HP12,FKU_roads,FKU_court
+QA enemy absent
+QA friend hp=6 range=1.5020842552185 enemy=0 ally=0 party=1 player=0 [FK_WARDED,INSURFACE]
+QA host hp=20 range=0.0 enemy=0 ally=1 party=1 player=1 [FK_ASSIGNED,TUT_SUMMON_BLOCK,TUT_NO_CRIT_MISS,FK_AURA_e8a5bc357e38,FK_RESERVE,INSURFACE,LONGSTRIDER,FKU_stride,FKB_page_1276c232cac4,FKU_mindlink,FKU_mend,FKB_lamp_e36598d91f74,FKU_castle,FKT_HP12,FKU_roads,FKU_court,FKV_76131d2c27bfW,FKV_4eaada695f68W,FKV_eb9bddd6c548W,FKV_6c7b8c8a9ea3W,FKV_8e02bec9730eW,FKV_a9228f2a2eafW,FKV_ec2837d7085eW,FKV_035513449051W,FKV_8e1077d5f0d1W,FKV_97acbd217d1eW,FKV_b828fdf7b31eW,FKV_5a0c6381d41fW,FKV_cd17d23d8614W,FKV_f78affe68a14W,FKV_23412cdd5153W,FKV_6103a7c234feW,FKV_ca0baa61024dW,FKV_b400825d904bW,FKV_26b91eeff39dW]
+QA enemy hp=6 range=1.4004187583923 enemy=1 ally=0 party=0 player=0 [INSURFACE]
+ON OTHER FKB_land_955eaf6ccbbf ally 0
+ON OTHER FKB_land_955eaf6ccbbf ally 0
+CHECK passives FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA hostile native=Wayfarer/1 loaded=Wayfarer/20 hexes=evil,slumber,misfortune,fortune,heal,agony effects=24 actions=27 misses=0 assigned=true projections=0 mana=0.0 [agony annex boots border brooch collar collar dismiss douse earth evil eye feast fortune heal helm lash misfortune off procession rain regal slumber spear spear sprint steward]
+PARTY 0.0m FK_ASSIGNED,FK_RESERVE,FKU_stride,FKU_mindlink,FKU_mend,FKB_lamp_e36598d91f74,FKU_castle,FKT_HP12,FKU_roads,FKU_court,FK_AURA_56ed06db9906
+QA enemy hp=6 range=1.4004187583923 enemy=1 ally=0 party=0 player=0 [INSURFACE,FKB_land_955eaf6ccbbf]
+QA friend hp=6 range=1.5020842552185 enemy=1 ally=0 party=1 player=0 [FK_WARDED,INSURFACE,FKB_land_955eaf6ccbbf]
+QA host hp=20 range=0.0 enemy=0 ally=1 party=1 player=1 [FK_ASSIGNED,TUT_SUMMON_BLOCK,TUT_NO_CRIT_MISS,FK_RESERVE,INSURFACE,LONGSTRIDER,FKU_stride,FKU_mindlink,FKU_mend,FKB_lamp_e36598d91f74,FKU_castle,FKT_HP12,FKU_roads,FKU_court,FKV_4eaada695f68C,FKV_1d2e0925668bC,FKV_8ff3e92fe2b2C,FKV_36ebb1faf0e9C,FKV_5a0c6381d41fC,FKV_76131d2c27bfC,FKV_6c7b8c8a9ea3C,FKV_ca0baa61024dC,FKV_865d774491fcC,FKV_26eddbb47d67C,FKV_b400825d904bC,FKV_aa9b21c3b14aC,FKV_8e1077d5f0d1C,FKV_e57fccd17951C,FKV_97acbd217d1eC,FK_AURA_56ed06db9906,FKV_ef6504c579bcC,FKV_6103a7c234feC,FKV_f78affe68a14C,FKV_035513449051C,FKV_eb9bddd6c548C,FKV_23412cdd5153C,FKV_b828fdf7b31eC]
+CHECK attempt Target_FKX_evil_2cf14838efd0
+ON OTHER FK_HEXED ally 0
+ON OTHER FKB_evil_2f0ca4623f62 ally 0
+CAST Target_FKX_evil_2cf14838efd0
+QA enemy hp=6 range=1.4004187583923 enemy=1 ally=0 party=0 player=0 [INSURFACE,FKB_land_955eaf6ccbbf,FK_HEXED,FKB_evil_2f0ca4623f62]
+CHECK attempt Target_FKX_misfortune_12dcaaa635d0
+CHECK passives FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA cast native=Wayfarer/1 loaded=Wayfarer/20 hexes=evil,slumber,misfortune,fortune,heal,agony effects=24 actions=27 misses=0 assigned=true projections=0 mana=0.0 [agony annex boots border brooch collar collar dismiss douse earth evil eye feast fortune heal helm lash misfortune off procession rain regal slumber spear spear sprint steward]
+PARTY 0.0m FK_ASSIGNED,FK_RESERVE,FKU_stride,FKU_mindlink,FKU_mend,FKB_lamp_e36598d91f74,FKU_castle,FKT_HP12,FKU_roads,FKU_court,FK_AURA_56ed06db9906
+ON OTHER FK_LUCKLESS ally 0
+ON OTHER FK_JINX ally 0
+CAST Target_FKX_misfortune_12dcaaa635d0
+CHECK passives FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA cast native=Wayfarer/1 loaded=Wayfarer/20 hexes=evil,slumber,misfortune,fortune,heal,agony effects=24 actions=27 misses=0 assigned=true projections=0 mana=0.0 [agony annex boots border brooch collar collar dismiss douse earth evil eye feast fortune heal helm lash misfortune off procession rain regal slumber spear spear sprint steward]
+PARTY 0.0m FK_ASSIGNED,FK_RESERVE,FKU_stride,FKU_mindlink,FKU_mend,FKB_lamp_e36598d91f74,FKU_castle,FKT_HP12,FKU_roads,FKU_court,FK_AURA_56ed06db9906
+QA enemy hp=6 range=1.4004187583923 enemy=1 ally=0 party=0 player=0 [INSURFACE,FKB_land_955eaf6ccbbf,FK_HEXED,FKB_evil_2f0ca4623f62,FK_LUCKLESS,FK_JINX]
+CHECK attempt Target_FKX_slumber_ab9d4184a72b
+ON OTHER FK_DREAM ally 0
+CAST Target_FKX_slumber_ab9d4184a72b
+CHECK passives FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA cast native=Wayfarer/1 loaded=Wayfarer/20 hexes=evil,slumber,misfortune,fortune,heal,agony effects=24 actions=27 misses=0 assigned=true projections=0 mana=0.0 [agony annex boots border brooch collar collar dismiss douse earth evil eye feast fortune heal helm lash misfortune off procession rain regal slumber spear spear sprint steward]
+PARTY 0.0m FK_ASSIGNED,FK_RESERVE,FKU_stride,FKU_mindlink,FKU_mend,FKB_lamp_e36598d91f74,FKU_castle,FKT_HP12,FKU_roads,FKU_court,FK_AURA_56ed06db9906
+QA enemy hp=6 range=1.4004187583923 enemy=1 ally=0 party=0 player=0 [INSURFACE,FKB_land_955eaf6ccbbf,FK_HEXED,FKB_evil_2f0ca4623f62,FK_LUCKLESS,FK_JINX,FK_DREAM,SLEEP]
+QA enemy hp=6 range=1.4004187583923 enemy=1 ally=0 party=0 player=0 [INSURFACE,FKB_land_955eaf6ccbbf,FK_HEXED,FKB_evil_2f0ca4623f62,FK_LUCKLESS,FK_JINX,FK_DREAM,SLEEP]
+QA friend hp=6 range=1.5020842552185 enemy=1 ally=0 party=1 player=0 [FK_WARDED,INSURFACE,FKB_land_955eaf6ccbbf]
+QA host hp=20 range=0.0 enemy=0 ally=1 party=1 player=1 [FK_ASSIGNED,TUT_SUMMON_BLOCK,TUT_NO_CRIT_MISS,FK_RESERVE,INSURFACE,LONGSTRIDER,FKU_stride,FKU_mindlink,FKU_mend,FKB_lamp_e36598d91f74,FKU_castle,FKT_HP12,FKU_roads,FKU_court,FKV_4eaada695f68C,FKV_1d2e0925668bC,FKV_8ff3e92fe2b2C,FKV_36ebb1faf0e9C,FKV_5a0c6381d41fC,FKV_76131d2c27bfC,FKV_6c7b8c8a9ea3C,FKV_ca0baa61024dC,FKV_865d774491fcC,FKV_26eddbb47d67C,FKV_b400825d904bC,FKV_aa9b21c3b14aC,FKV_8e1077d5f0d1C,FKV_e57fccd17951C,FKV_97acbd217d1eC,FK_AURA_56ed06db9906,FKV_ef6504c579bcC,FKV_6103a7c234feC,FKV_f78affe68a14C,FKV_035513449051C,FKV_eb9bddd6c548C,FKV_23412cdd5153C,FKV_b828fdf7b31eC]
+ON OTHER FKB_jail_717133dd0c82 ally 0
+ON OTHER FKB_jail_717133dd0c82 ally 0
+CHECK passives FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA warden native=Wayfarer/1 loaded=Warden/20 hexes=evil,slumber effects=19 actions=22 misses=0 assigned=true projections=0 mana=0.0 [annex boots border brooch cell collar collar earth evil eye guards helm lash off pass regal secure signet slumber spear spear sprint]
+PARTY 0.0m FK_ASSIGNED,FK_RESERVE,FKU_stride,FKU_mindlink,FKU_mend,FKB_lamp_e36598d91f74,FKU_castle,FKT_HP12,FKU_roads,FKU_court,FK_AURA_307d8f0e77e8
+QA enemy hp=6 range=1.4004187583923 enemy=1 ally=0 party=0 player=0 [INSURFACE,FK_HEXED,FK_LUCKLESS,FK_DREAM,FKB_jail_717133dd0c82]
+QA friend hp=6 range=1.5020842552185 enemy=1 ally=0 party=1 player=0 [FK_WARDED,INSURFACE,FKB_jail_717133dd0c82]
+QA host hp=20 range=0.0 enemy=0 ally=1 party=1 player=1 [FK_ASSIGNED,TUT_SUMMON_BLOCK,TUT_NO_CRIT_MISS,FK_RESERVE,INSURFACE,LONGSTRIDER,FKU_stride,FKU_mindlink,FKU_mend,FKB_lamp_e36598d91f74,FKU_castle,FKT_HP12,FKU_roads,FKU_court,FKV_4eaada695f68C,FKV_5a0c6381d41fC,FKV_76131d2c27bfC,FKV_6c7b8c8a9ea3C,FKV_ca0baa61024dC,FKV_b400825d904bC,FKV_8e1077d5f0d1C,FKV_97acbd217d1eC,FKV_6103a7c234feC,FKV_f78affe68a14C,FKV_035513449051C,FKV_eb9bddd6c548C,FKV_23412cdd5153C,FKV_710e31e723ceC,FK_AURA_307d8f0e77e8,FKV_5d68760def8cC,FKV_1d8d062f1456C,FKV_701aeaed3c5bC]
+QA friend hp=6 range=1.6453255414963 enemy=1 ally=0 party=1 player=0 [FK_WARDED,INSURFACE,FKB_jail_717133dd0c82]
+CAST Target_FKX_pass_4d3c7dc980a1
+ON OTHER FK_PASS ally 0
+CHECK attempt Target_FKX_signet_f6f3e6cb04d6
+CHECK passives FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA cast native=Wayfarer/1 loaded=Warden/20 hexes=evil,slumber effects=19 actions=22 misses=0 assigned=true projections=0 mana=0.0 [annex boots border brooch cell collar collar earth evil eye guards helm lash off pass regal secure signet slumber spear spear sprint]
+PARTY 0.0m FK_ASSIGNED,FK_RESERVE,FKU_stride,FKU_mindlink,FKU_mend,FKB_lamp_e36598d91f74,FKU_castle,FKT_HP12,FKU_roads,FKU_court,FK_AURA_307d8f0e77e8
+ON OTHER FK_PRISON ally 0
+CAST Target_FKX_signet_f6f3e6cb04d6
+QA enemy hp=6 range=1.9305001497269 enemy=1 ally=0 party=0 player=0 [INSURFACE,FK_HEXED,FK_LUCKLESS,FK_DREAM,FKB_jail_717133dd0c82,FK_PRISON]
+CHECK passives FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA cast native=Wayfarer/1 loaded=Warden/20 hexes=evil,slumber effects=19 actions=22 misses=0 assigned=true projections=0 mana=0.0 [annex boots border brooch cell collar collar earth evil eye guards helm lash off pass regal secure signet slumber spear spear sprint]
+PARTY 0.0m FK_ASSIGNED,FK_RESERVE,FKU_stride,FKU_mindlink,FKU_mend,FKB_lamp_e36598d91f74,FKU_castle,FKT_HP12,FKU_roads,FKU_court,FK_AURA_307d8f0e77e8,FKU_signet
+CHECK attempt Target_FKX_cell_e6653fdbb34d
+CAST Target_FKX_cell_e6653fdbb34d
+CHECK passives FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA cast native=Wayfarer/1 loaded=Warden/20 hexes=evil,slumber effects=19 actions=22 misses=0 assigned=true projections=0 mana=0.0 [annex boots border brooch cell collar collar earth evil eye guards helm lash off pass regal secure signet slumber spear spear sprint]
+PARTY 0.0m FK_ASSIGNED,FK_RESERVE,FKU_stride,FKU_mindlink,FKU_mend,FKB_lamp_e36598d91f74,FKU_castle,FKT_HP12,FKU_roads,FKU_court,FK_AURA_307d8f0e77e8,FKU_signet,FKU_cell
+QA enemy hp=6 range=1.9305001497269 enemy=1 ally=0 party=0 player=0 [INSURFACE,FK_HEXED,FK_LUCKLESS,FK_DREAM,FK_PRISON,BANISHED]
+QA enemy hp=6 range=1.9305001497269 enemy=1 ally=0 party=0 player=0 [INSURFACE,FK_HEXED,FK_LUCKLESS,FK_DREAM,FK_PRISON,BANISHED]
+QA friend hp=6 range=1.6453255414963 enemy=1 ally=0 party=1 player=0 [FK_WARDED,INSURFACE,FK_PASS]
+QA host hp=20 range=0.0 enemy=0 ally=1 party=1 player=1 [FK_ASSIGNED,TUT_SUMMON_BLOCK,TUT_NO_CRIT_MISS,FK_RESERVE,LONGSTRIDER,FKU_stride,FKU_mindlink,FKU_mend,FKB_lamp_e36598d91f74,FKU_castle,FKT_HP12,FKU_roads,FKU_court,FKV_4eaada695f68C,FKV_5a0c6381d41fC,FKV_76131d2c27bfC,FKV_6c7b8c8a9ea3C,FKV_ca0baa61024dC,FKV_b400825d904bC,FKV_8e1077d5f0d1C,FKV_97acbd217d1eC,FKV_6103a7c234feC,FKV_f78affe68a14C,FKV_035513449051C,FKV_eb9bddd6c548C,FKV_23412cdd5153C,FKV_710e31e723ceC,FK_AURA_307d8f0e77e8,FKV_5d68760def8cC,FKV_1d8d062f1456C,FKV_701aeaed3c5bC,FKU_signet,FKU_cell]
+CHECK passives FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA voice native=Wayfarer/1 loaded=Ruler/20 hexes=evil,slumber,misfortune,fortune,heal,agony effects=23 actions=28 misses=0 assigned=true projections=0 mana=0.0 [agony annex boots border brooch collar collar dismiss douse earth evil eye feast fortune glory heal helm lash misfortune procession rain rally regal slumber spear spear sprint steward]
+PARTY 0.0m FK_ASSIGNED,FK_RESERVE,FKU_stride,FKU_mindlink,FKU_mend,FKB_lamp_e36598d91f74,FKU_castle,FKT_HP12,FKU_roads,FKU_court,FKU_signet,FKU_cell
+CAST Shout_FKX_rally_e1ff49c78440
+CHECK passives FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA cast native=Wayfarer/1 loaded=Ruler/20 hexes=evil,slumber,misfortune,fortune,heal,agony effects=23 actions=28 misses=0 assigned=true projections=0 mana=0.0 [agony annex boots border brooch collar collar dismiss douse earth evil eye feast fortune glory heal helm lash misfortune procession rain rally regal slumber spear spear sprint steward]
+PARTY 0.0m FK_ASSIGNED,FK_RESERVE,FKU_stride,FKU_mindlink,FKU_mend,FKB_lamp_e36598d91f74,FKU_castle,FKT_HP12,FKU_roads,FKU_court,FKU_signet,FKU_cell,FK_RALLY,FK_INSPIRE,FKU_rally
+CHECK attempt Target_FKX_glory_ea4ae2b1c0a7
+CAST Target_FKX_glory_ea4ae2b1c0a7
+CHECK passives FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA cast native=Wayfarer/1 loaded=Ruler/20 hexes=evil,slumber,misfortune,fortune,heal,agony effects=23 actions=28 misses=0 assigned=true projections=0 mana=0.0 [agony annex boots border brooch collar collar dismiss douse earth evil eye feast fortune glory heal helm lash misfortune procession rain rally regal slumber spear spear sprint steward]
+PARTY 0.0m FK_ASSIGNED,FK_RESERVE,FKU_stride,FKU_mindlink,FKU_mend,FKB_lamp_e36598d91f74,FKU_castle,FKT_HP12,FKU_roads,FKU_court,FKU_signet,FKU_cell,FK_RALLY,FKU_rally,FK_INSPIRE,FKU_glory
+QA enemy hp=6 range=1.9305001497269 enemy=1 ally=0 party=0 player=0 [INSURFACE,FK_HEXED,FK_LUCKLESS,FK_DREAM,FRIGHTENED]
+QA enemy hp=6 range=1.9305001497269 enemy=1 ally=0 party=0 player=0 [INSURFACE,FK_HEXED,FK_LUCKLESS,FK_DREAM,FRIGHTENED]
+QA friend hp=6 range=1.6453255414963 enemy=1 ally=0 party=1 player=0 [FK_WARDED,INSURFACE,FK_PASS]
+QA host hp=20 range=0.0 enemy=0 ally=1 party=1 player=1 [FK_ASSIGNED,TUT_SUMMON_BLOCK,TUT_NO_CRIT_MISS,FK_RESERVE,LONGSTRIDER,FKU_stride,FKU_mindlink,FKU_mend,FKB_lamp_e36598d91f74,FKU_castle,FKT_HP12,FKU_roads,FKU_court,FKV_4eaada695f68C,FKV_5a0c6381d41fC,FKV_76131d2c27bfC,FKV_6c7b8c8a9ea3C,FKV_ca0baa61024dC,FKV_b400825d904bC,FKV_8e1077d5f0d1C,FKV_97acbd217d1eC,FKV_6103a7c234feC,FKV_035513449051C,FKV_eb9bddd6c548C,FKV_23412cdd5153C,FKU_signet,FKU_cell,FKV_1d2e0925668bC,FKV_8ff3e92fe2b2C,FKV_36ebb1faf0e9C,FKV_865d774491fcC,FKV_26eddbb47d67C,FKV_aa9b21c3b14aC,FKV_e57fccd17951C,FKV_ef6504c579bcC,FKV_683d3cab3406C,FKV_b828fdf7b31eC,FKU_rally,FK_INSPIRE,FKU_glory]
+CHECK passives FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA mind native=Wayfarer/1 loaded=Enthraller/20 hexes=evil,slumber,misfortune,fortune,heal,agony effects=19 actions=17 misses=0 assigned=true projections=0 mana=3.0 [agony charm dismiss douse evil feast fortune heal lash mass misfortune off procession rain regal slumber steward]
+PARTY 0.0m FK_ASSIGNED,FK_RESERVE,FKU_stride,FKU_mindlink,FKU_mend,FKB_lamp_e36598d91f74,FKU_castle,FKT_HP12,FKU_roads,FKU_court,FKU_signet,FKU_cell,FKU_rally,FKU_glory,FK_AURA_cda3e0147688,FK_INFLUENCE_3
+CHECK attempt Target_FKX_charm_d2395f394c16
+CAST Target_FKX_charm_d2395f394c16
+CHECK passives FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA cast native=Wayfarer/1 loaded=Enthraller/20 hexes=evil,slumber,misfortune,fortune,heal,agony effects=19 actions=17 misses=0 assigned=true projections=0 mana=3.0 [agony charm dismiss douse evil feast fortune heal lash mass misfortune off procession rain regal slumber steward]
+PARTY 0.0m FK_ASSIGNED,FK_RESERVE,FKU_stride,FKU_mindlink,FKU_mend,FKB_lamp_e36598d91f74,FKU_castle,FKT_HP12,FKU_roads,FKU_court,FKU_signet,FKU_cell,FKU_rally,FKU_glory,FK_AURA_cda3e0147688,FK_INFLUENCE_3
+QA enemy hp=6 range=1.9305001497269 enemy=1 ally=0 party=0 player=0 [INSURFACE,FK_HEXED,FK_LUCKLESS,FK_DREAM,CHARMED]
+QA enemy hp=6 range=1.9305001497269 enemy=1 ally=0 party=0 player=0 [INSURFACE,FK_HEXED,FK_LUCKLESS,FK_DREAM,CHARMED]
+QA friend hp=6 range=1.6453255414963 enemy=1 ally=0 party=1 player=0 [FK_WARDED,INSURFACE,FK_PASS]
+QA host hp=20 range=0.0 enemy=0 ally=1 party=1 player=1 [FK_ASSIGNED,TUT_SUMMON_BLOCK,TUT_NO_CRIT_MISS,FK_RESERVE,LONGSTRIDER,FKU_stride,FKU_mindlink,FKU_mend,FKB_lamp_e36598d91f74,FKU_castle,FKT_HP12,FKU_roads,FKU_court,FKV_ca0baa61024dC,FKV_035513449051C,FKV_eb9bddd6c548C,FKV_23412cdd5153C,FKU_signet,FKU_cell,FKV_1d2e0925668bC,FKV_8ff3e92fe2b2C,FKV_36ebb1faf0e9C,FKV_865d774491fcC,FKV_26eddbb47d67C,FKV_aa9b21c3b14aC,FKV_e57fccd17951C,FKV_ef6504c579bcC,FKV_b828fdf7b31eC,FKU_rally,FKU_glory,FK_AURA_cda3e0147688,FKV_286256176816C,FK_INFLUENCE_3,FKV_f78affe68a14C,FKV_d69df30a5f2cC]
+CAST Shout_FKX_mass_f098a054f2b7
+CHECK passives FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA cast native=Wayfarer/1 loaded=Enthraller/20 hexes=evil,slumber,misfortune,fortune,heal,agony effects=19 actions=17 misses=0 assigned=true projections=0 mana=3.0 [agony charm dismiss douse evil feast fortune heal lash mass misfortune off procession rain regal slumber steward]
+PARTY 0.0m FK_ASSIGNED,FK_RESERVE,FKU_stride,FKU_mindlink,FKU_mend,FKB_lamp_e36598d91f74,FKU_castle,FKT_HP12,FKU_roads,FKU_court,FKU_signet,FKU_cell,FKU_rally,FKU_glory,FK_AURA_cda3e0147688,FK_INFLUENCE_3
+QA enemy hp=6 range=1.9305001497269 enemy=1 ally=0 party=0 player=0 [INSURFACE,FK_HEXED,FK_LUCKLESS,FK_DREAM,CHARMED]
+QA friend hp=6 range=1.6453255414963 enemy=1 ally=0 party=1 player=0 [FK_WARDED,INSURFACE,FK_PASS,CHARMED]
+QA host hp=20 range=0.0 enemy=0 ally=1 party=1 player=1 [FK_ASSIGNED,TUT_SUMMON_BLOCK,TUT_NO_CRIT_MISS,FK_RESERVE,LONGSTRIDER,FKU_stride,FKU_mindlink,FKU_mend,FKB_lamp_e36598d91f74,FKU_castle,FKT_HP12,FKU_roads,FKU_court,FKV_ca0baa61024dC,FKV_035513449051C,FKV_eb9bddd6c548C,FKV_23412cdd5153C,FKU_signet,FKU_cell,FKV_1d2e0925668bC,FKV_8ff3e92fe2b2C,FKV_36ebb1faf0e9C,FKV_865d774491fcC,FKV_26eddbb47d67C,FKV_aa9b21c3b14aC,FKV_e57fccd17951C,FKV_ef6504c579bcC,FKV_b828fdf7b31eC,FKU_rally,FKU_glory,FK_AURA_cda3e0147688,FKV_286256176816C,FK_INFLUENCE_3,FKV_f78affe68a14C,FKV_d69df30a5f2cC]
+ON OTHER FKB_land_955eaf6ccbbf ally 0
+ON OTHER FKB_land_955eaf6ccbbf ally 0
+MISSING action Target_FKX_collar_bb3f61aea37c
+MISSING action Target_FKX_collar_2f41ff8694e6
+MISSING action Target_FKX_earth_a5f8c6e8243d
+MISSING action Target_FKX_spear_96ba7b839d7d
+MISSING action Projectile_FKX_spear_28ece2d8ed98
+MISSING action Target_FKX_eye_ec5117fac402
+MISSING action Target_FKX_annex_04d086d2ac0c
+MISSING action Target_FKX_border_ea1907aba533
+MISSING action Shout_FKX_boots_3213389b8b6d
+MISSING action Shout_FKX_sprint_239b26382b1c
+MISSING action Shout_FKX_brooch_f38d74c4e44a
+MISSING action Target_FKX_helm_399248ecb426
+CHECK passives FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA hostile native=Wayfarer/1 loaded=Wayfarer/20 hexes=evil,slumber,misfortune,fortune,heal,agony effects=24 actions=15 misses=12 assigned=true projections=0 mana=0.0 [agony dismiss douse evil feast fortune heal lash misfortune off procession rain regal slumber steward]
+PARTY 0.0m FK_ASSIGNED,FK_RESERVE,FKU_stride,FKU_mindlink,FKU_mend,FKB_lamp_e36598d91f74,FKU_castle,FKT_HP12,FKU_roads,FKU_court,FKU_signet,FKU_cell,FKU_rally,FKU_glory,FK_AURA_56ed06db9906
+QA host hp=20 range=0.0 enemy=0 ally=1 party=1 player=1 [FK_ASSIGNED,TUT_SUMMON_BLOCK,TUT_NO_CRIT_MISS,FK_RESERVE,LONGSTRIDER,FKU_stride,FKU_mindlink,FKU_mend,FKB_lamp_e36598d91f74,FKU_castle,FKT_HP12,FKU_roads,FKU_court,FKV_ca0baa61024dC,FKV_035513449051C,FKV_eb9bddd6c548C,FKV_23412cdd5153C,FKU_signet,FKU_cell,FKV_1d2e0925668bC,FKV_8ff3e92fe2b2C,FKV_36ebb1faf0e9C,FKV_865d774491fcC,FKV_26eddbb47d67C,FKV_aa9b21c3b14aC,FKV_e57fccd17951C,FKV_ef6504c579bcC,FKV_b828fdf7b31eC,FKU_rally,FKU_glory,FKV_f78affe68a14C,FKV_4eaada695f68C,FKV_5a0c6381d41fC,FKV_76131d2c27bfC,FKV_6c7b8c8a9ea3C,FKV_b400825d904bC,FKV_8e1077d5f0d1C,FKV_97acbd217d1eC,FK_AURA_56ed06db9906,FKV_6103a7c234feC]
+CHECK attempt Projectile_FKX_lashAcid_3dcc3cc4ae0e
+CAST Target_FKX_annex_04d086d2ac0c
+CHECK passives FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA cast native=Wayfarer/1 loaded=Wayfarer/20 hexes=evil,slumber,misfortune,fortune,heal,agony effects=24 actions=27 misses=0 assigned=true projections=0 mana=0.0 [agony annex boots border brooch collar collar dismiss douse earth evil eye feast fortune heal helm lash misfortune off procession rain regal slumber spear spear sprint steward]
+PARTY 0.0m FK_ASSIGNED,FK_RESERVE,FKU_stride,FKU_mindlink,FKU_mend,FKB_lamp_e36598d91f74,FKU_castle,FKT_HP12,FKU_roads,FKU_court,FKU_signet,FKU_cell,FKU_rally,FKU_glory,FK_AURA_56ed06db9906
+QA enemy hp=0 range=1.9305001497269 enemy=1 ally=0 party=0 player=0 [INSURFACE,FK_HEXED,FK_LUCKLESS,FK_DREAM,FKB_land_955eaf6ccbbf]
+CAST Projectile_FKX_lashAcid_3dcc3cc4ae0e
+CHECK passives FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA cast native=Wayfarer/1 loaded=Wayfarer/20 hexes=evil,slumber,misfortune,fortune,heal,agony effects=24 actions=27 misses=0 assigned=true projections=0 mana=0.0 [agony annex boots border brooch collar collar dismiss douse earth evil eye feast fortune heal helm lash misfortune off procession rain regal slumber spear spear sprint steward]
+PARTY 0.0m FK_ASSIGNED,FK_RESERVE,FKU_stride,FKU_mindlink,FKU_mend,FKB_lamp_e36598d91f74,FKU_castle,FKT_HP12,FKU_roads,FKU_court,FKU_signet,FKU_cell,FKU_rally,FKU_glory,FK_AURA_56ed06db9906
+CHECK attempt Target_FKX_agony_82697cfdf284
+ON OTHER FKB_agony_cc7575bec122 ally 0
+CAST Target_FKX_agony_82697cfdf284
+CHECK passives FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA cast native=Wayfarer/1 loaded=Wayfarer/20 hexes=evil,slumber,misfortune,fortune,heal,agony effects=24 actions=27 misses=0 assigned=true projections=0 mana=0.0 [agony annex boots border brooch collar collar dismiss douse earth evil eye feast fortune heal helm lash misfortune off procession rain regal slumber spear spear sprint steward]
+PARTY 0.0m FK_ASSIGNED,FK_RESERVE,FKU_stride,FKU_mindlink,FKU_mend,FKB_lamp_e36598d91f74,FKU_castle,FKT_HP12,FKU_roads,FKU_court,FKU_signet,FKU_cell,FKU_rally,FKU_glory,FK_AURA_56ed06db9906,FKU_agony
+QA enemy hp=0 range=1.9305001497269 enemy=1 ally=0 party=0 player=0 [INSURFACE,FK_HEXED,FK_LUCKLESS,FK_DREAM,FKB_land_955eaf6ccbbf,FKB_agony_cc7575bec122]
+QA enemy hp=0 range=1.9305001497269 enemy=1 ally=0 party=0 player=0 [INSURFACE,FK_HEXED,FK_LUCKLESS,FK_DREAM,FKB_land_955eaf6ccbbf,FKB_agony_cc7575bec122]
+QA friend hp=6 range=1.8222053050995 enemy=1 ally=0 party=1 player=0 [FK_WARDED,FK_PASS,FKB_land_955eaf6ccbbf]
+QA host hp=20 range=0.0 enemy=0 ally=1 party=1 player=1 [FK_ASSIGNED,TUT_SUMMON_BLOCK,TUT_NO_CRIT_MISS,FK_RESERVE,LONGSTRIDER,FKU_stride,FKU_mindlink,FKU_mend,FKB_lamp_e36598d91f74,FKU_castle,FKT_HP12,FKU_roads,FKU_court,FKV_ca0baa61024dC,FKV_035513449051C,FKV_eb9bddd6c548C,FKV_23412cdd5153C,FKU_signet,FKU_cell,FKV_1d2e0925668bC,FKV_8ff3e92fe2b2C,FKV_36ebb1faf0e9C,FKV_865d774491fcC,FKV_26eddbb47d67C,FKV_aa9b21c3b14aC,FKV_e57fccd17951C,FKV_ef6504c579bcC,FKV_b828fdf7b31eC,FKU_rally,FKU_glory,FKV_f78affe68a14C,FKV_4eaada695f68C,FKV_5a0c6381d41fC,FKV_76131d2c27bfC,FKV_6c7b8c8a9ea3C,FKV_b400825d904bC,FKV_8e1077d5f0d1C,FKV_97acbd217d1eC,FK_AURA_56ed06db9906,FKV_6103a7c234feC,FKU_agony]
+CHECK passives FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA report native=Wayfarer/1 loaded=Wayfarer/20 hexes=evil,slumber,misfortune,fortune,heal,agony effects=24 actions=27 misses=0 assigned=true projections=0 mana=0.0 [agony annex boots border brooch collar collar dismiss douse earth evil eye feast fortune heal helm lash misfortune off procession rain regal slumber spear spear sprint steward]
+PARTY 0.0m FK_ASSIGNED,FK_RESERVE,FKU_stride,FKU_mindlink,FKU_mend,FKB_lamp_e36598d91f74,FKU_castle,FKT_HP12,FKU_roads,FKU_court,FKU_signet,FKU_cell,FKU_rally,FKU_glory,FK_AURA_56ed06db9906,FKU_agony
+CAST Shout_FK_HoldCourt
+Rank 1 · Wayfarer · 0 hexes
+CHECK passives FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA cast native=Wayfarer/1 loaded=Wayfarer/1 hexes= effects=8 actions=8 misses=0 assigned=true projections=0 mana=0.0 [annex dismiss douse lash off procession rain steward]
+PARTY 0.0m FKU_stride,FKU_mindlink,FKU_mend,FKB_lamp_e36598d91f74,FKU_castle,FKT_HP12,FKU_roads,FKU_court,FKU_signet,FKU_cell,FKU_rally,FKU_glory,FKU_agony,FK_AURA_a85e35baae65,FK_ASSIGNED
+Committed Wayfarer 1 bonus free 0
+CAST Projectile_FKX_lashFire_4ba77871e771
+CHECK passives FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA cast native=Wayfarer/1 loaded=Wayfarer/1 hexes= effects=8 actions=8 misses=0 assigned=true projections=0 mana=0.0 [annex dismiss douse lash off procession rain steward]
+PARTY 0.0m FKU_stride,FKU_mindlink,FKU_mend,FKB_lamp_e36598d91f74,FKU_castle,FKT_HP12,FKU_roads,FKU_court,FKU_signet,FKU_cell,FKU_rally,FKU_glory,FKU_agony,FK_AURA_a85e35baae65,FK_ASSIGNED,FK_PAID

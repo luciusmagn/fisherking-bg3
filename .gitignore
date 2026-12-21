@@ -1,0 +1,44 @@
+# Private player data, duplicate attachment uploads and local build stages
+/.codex-attachments/
+/build/
+/backup/*
+!/backup/ExtraQA.lua
+!/backup/QA.lua
+!/backup/QA-verdant.lua
+!/backup/RegaliaQA.lua
+!/backup/RegaliaQA.py
+!/backup/RegaliaSession.ps1
+!/backup/VerdantSession.ps1
+*.lsv
+
+# Installed programs and extracted game references stay on the build machine.
+# Keep Fisherking's own modelling sources, fitted meshes and export reports.
+/tools/*
+!/tools/armour/
+/tools/armour/*
+!/tools/armour/CheckTools.py
+!/tools/armour/out/
+/tools/armour/out/game/probe.glb
+/tools/armour/out/game/*.GR2
+*.blend[0-9]*
+!/tools/loot/
+/tools/loot/*
+!/tools/loot/list.json
+!/tools/dialog/
+/tools/dialog/*
+!/tools/dialog/census.json
+!/tools/dialog/review.json
+
+# Machine-local settings, credentials and caches
+__pycache__/
+*.py[cod]
+.env*
+.venv/
+*.pem
+*.key
+*.pfx
+*.ppk
+id_rsa*
+id_ed25519*
+Thumbs.db
+Desktop.ini

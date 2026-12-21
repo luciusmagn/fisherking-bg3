@@ -1,0 +1,222 @@
+<?xml version='1.0' encoding='utf-8'?>
+<save>
+  <version major="4" minor="3" revision="0" build="333" />
+  <region id="Progressions">
+    <node id="root">
+      <children>
+        <node id="Progression">
+          <attribute id="Level" type="uint8" value="1" />
+          <attribute id="Name" type="LSString" value="FK_Fisherking" />
+          <attribute id="ProgressionType" type="uint8" value="0" />
+          <attribute id="TableUUID" type="guid" value="8a0274e6-c5f9-5c74-bc53-229c2f03d1f8" />
+          <attribute id="UUID" type="guid" value="13811a14-6c00-5f55-98e5-1560bbad4f71" />
+          <attribute id="IsMulticlass" type="bool" value="true" />
+          <attribute id="AllowImprovement" type="bool" value="false" />
+          <attribute id="PassivesAdded" type="LSString" value="FK_Rank_01" />
+          <attribute id="Boosts" type="LSString" value="Proficiency(LightArmor);Proficiency(SimpleWeapons)" />
+        </node>
+        <node id="Progression">
+          <attribute id="Level" type="uint8" value="1" />
+          <attribute id="Name" type="LSString" value="FK_Fisherking" />
+          <attribute id="ProgressionType" type="uint8" value="0" />
+          <attribute id="TableUUID" type="guid" value="8a0274e6-c5f9-5c74-bc53-229c2f03d1f8" />
+          <attribute id="UUID" type="guid" value="bc8ca769-d27f-5cbc-8242-d6c874df3252" />
+          <attribute id="IsMulticlass" type="bool" value="false" />
+          <attribute id="AllowImprovement" type="bool" value="false" />
+          <attribute id="PassivesAdded" type="LSString" value="FK_Rank_01" />
+          <attribute id="Boosts" type="LSString" value="Proficiency(LightArmor);Proficiency(SimpleWeapons);ProficiencyBonus(SavingThrow,Wisdom);ProficiencyBonus(SavingThrow,Charisma)" />
+        </node>
+        <node id="Progression">
+          <attribute id="Level" type="uint8" value="2" />
+          <attribute id="Name" type="LSString" value="FK_Fisherking" />
+          <attribute id="ProgressionType" type="uint8" value="0" />
+          <attribute id="TableUUID" type="guid" value="8a0274e6-c5f9-5c74-bc53-229c2f03d1f8" />
+          <attribute id="UUID" type="guid" value="50aa3068-eb66-5005-a0af-72929ef4aae7" />
+          <attribute id="IsMulticlass" type="bool" value="false" />
+          <attribute id="AllowImprovement" type="bool" value="false" />
+          <attribute id="PassivesAdded" type="LSString" value="FK_Rank_02" />
+        </node>
+        <node id="Progression">
+          <attribute id="Level" type="uint8" value="3" />
+          <attribute id="Name" type="LSString" value="FK_Fisherking" />
+          <attribute id="ProgressionType" type="uint8" value="0" />
+          <attribute id="TableUUID" type="guid" value="8a0274e6-c5f9-5c74-bc53-229c2f03d1f8" />
+          <attribute id="UUID" type="guid" value="05f52e49-415e-5525-a96c-7a5531350ae8" />
+          <attribute id="IsMulticlass" type="bool" value="false" />
+          <attribute id="AllowImprovement" type="bool" value="false" />
+          <attribute id="PassivesAdded" type="LSString" value="FK_Rank_03" />
+        </node>
+        <node id="Progression">
+          <attribute id="Level" type="uint8" value="4" />
+          <attribute id="Name" type="LSString" value="FK_Fisherking" />
+          <attribute id="ProgressionType" type="uint8" value="0" />
+          <attribute id="TableUUID" type="guid" value="8a0274e6-c5f9-5c74-bc53-229c2f03d1f8" />
+          <attribute id="UUID" type="guid" value="7619d569-2a94-5f1c-ac34-ca3d6ac46013" />
+          <attribute id="IsMulticlass" type="bool" value="false" />
+          <attribute id="AllowImprovement" type="bool" value="true" />
+          <attribute id="PassivesAdded" type="LSString" value="FK_Rank_04" />
+        </node>
+        <node id="Progression">
+          <attribute id="Level" type="uint8" value="5" />
+          <attribute id="Name" type="LSString" value="FK_Fisherking" />
+          <attribute id="ProgressionType" type="uint8" value="0" />
+          <attribute id="TableUUID" type="guid" value="8a0274e6-c5f9-5c74-bc53-229c2f03d1f8" />
+          <attribute id="UUID" type="guid" value="a5dcd003-5551-550d-9c12-4a1a3b635188" />
+          <attribute id="IsMulticlass" type="bool" value="false" />
+          <attribute id="AllowImprovement" type="bool" value="false" />
+          <attribute id="PassivesAdded" type="LSString" value="FK_Rank_05" />
+        </node>
+        <node id="Progression">
+          <attribute id="Level" type="uint8" value="6" />
+          <attribute id="Name" type="LSString" value="FK_Fisherking" />
+          <attribute id="ProgressionType" type="uint8" value="0" />
+          <attribute id="TableUUID" type="guid" value="8a0274e6-c5f9-5c74-bc53-229c2f03d1f8" />
+          <attribute id="UUID" type="guid" value="f53ae13a-e8bb-553a-ba41-e25705b21eb1" />
+          <attribute id="IsMulticlass" type="bool" value="false" />
+          <attribute id="AllowImprovement" type="bool" value="false" />
+          <attribute id="PassivesAdded" type="LSString" value="FK_Rank_06" />
+        </node>
+        <node id="Progression">
+          <attribute id="Level" type="uint8" value="7" />
+          <attribute id="Name" type="LSString" value="FK_Fisherking" />
+          <attribute id="ProgressionType" type="uint8" value="0" />
+          <attribute id="TableUUID" type="guid" value="8a0274e6-c5f9-5c74-bc53-229c2f03d1f8" />
+          <attribute id="UUID" type="guid" value="5a780fe0-4e51-5c14-86bf-f360ab9fb05a" />
+          <attribute id="IsMulticlass" type="bool" value="false" />
+          <attribute id="AllowImprovement" type="bool" value="false" />
+          <attribute id="PassivesAdded" type="LSString" value="FK_Rank_07" />
+        </node>
+        <node id="Progression">
+          <attribute id="Level" type="uint8" value="8" />
+          <attribute id="Name" type="LSString" value="FK_Fisherking" />
+          <attribute id="ProgressionType" type="uint8" value="0" />
+          <attribute id="TableUUID" type="guid" value="8a0274e6-c5f9-5c74-bc53-229c2f03d1f8" />
+          <attribute id="UUID" type="guid" value="768356ff-82f5-5b90-8be3-72d8f4f4ae09" />
+          <attribute id="IsMulticlass" type="bool" value="false" />
+          <attribute id="AllowImprovement" type="bool" value="true" />
+          <attribute id="PassivesAdded" type="LSString" value="FK_Rank_08" />
+        </node>
+        <node id="Progression">
+          <attribute id="Level" type="uint8" value="9" />
+          <attribute id="Name" type="LSString" value="FK_Fisherking" />
+          <attribute id="ProgressionType" type="uint8" value="0" />
+          <attribute id="TableUUID" type="guid" value="8a0274e6-c5f9-5c74-bc53-229c2f03d1f8" />
+          <attribute id="UUID" type="guid" value="f7c62be8-fd15-53d4-abf2-db4a2fa45d55" />
+          <attribute id="IsMulticlass" type="bool" value="false" />
+          <attribute id="AllowImprovement" type="bool" value="false" />
+          <attribute id="PassivesAdded" type="LSString" value="FK_Rank_09" />
+        </node>
+        <node id="Progression">
+          <attribute id="Level" type="uint8" value="10" />
+          <attribute id="Name" type="LSString" value="FK_Fisherking" />
+          <attribute id="ProgressionType" type="uint8" value="0" />
+          <attribute id="TableUUID" type="guid" value="8a0274e6-c5f9-5c74-bc53-229c2f03d1f8" />
+          <attribute id="UUID" type="guid" value="0cf8a010-8ca0-5092-bbac-7f6cd40dacaa" />
+          <attribute id="IsMulticlass" type="bool" value="false" />
+          <attribute id="AllowImprovement" type="bool" value="false" />
+          <attribute id="PassivesAdded" type="LSString" value="FK_Rank_10" />
+        </node>
+        <node id="Progression">
+          <attribute id="Level" type="uint8" value="11" />
+          <attribute id="Name" type="LSString" value="FK_Fisherking" />
+          <attribute id="ProgressionType" type="uint8" value="0" />
+          <attribute id="TableUUID" type="guid" value="8a0274e6-c5f9-5c74-bc53-229c2f03d1f8" />
+          <attribute id="UUID" type="guid" value="50d7bbda-4d7b-5373-9455-d8fdbec0eced" />
+          <attribute id="IsMulticlass" type="bool" value="false" />
+          <attribute id="AllowImprovement" type="bool" value="false" />
+          <attribute id="PassivesAdded" type="LSString" value="FK_Rank_11" />
+        </node>
+        <node id="Progression">
+          <attribute id="Level" type="uint8" value="12" />
+          <attribute id="Name" type="LSString" value="FK_Fisherking" />
+          <attribute id="ProgressionType" type="uint8" value="0" />
+          <attribute id="TableUUID" type="guid" value="8a0274e6-c5f9-5c74-bc53-229c2f03d1f8" />
+          <attribute id="UUID" type="guid" value="bff13d1f-0919-5550-801d-61fd1491ccc3" />
+          <attribute id="IsMulticlass" type="bool" value="false" />
+          <attribute id="AllowImprovement" type="bool" value="true" />
+          <attribute id="PassivesAdded" type="LSString" value="FK_Rank_12" />
+        </node>
+        <node id="Progression">
+          <attribute id="Level" type="uint8" value="13" />
+          <attribute id="Name" type="LSString" value="FK_Fisherking" />
+          <attribute id="ProgressionType" type="uint8" value="0" />
+          <attribute id="TableUUID" type="guid" value="8a0274e6-c5f9-5c74-bc53-229c2f03d1f8" />
+          <attribute id="UUID" type="guid" value="29a61563-ec97-51ab-893f-4b098e0d48d7" />
+          <attribute id="IsMulticlass" type="bool" value="false" />
+          <attribute id="AllowImprovement" type="bool" value="false" />
+          <attribute id="PassivesAdded" type="LSString" value="FK_Rank_13" />
+        </node>
+        <node id="Progression">
+          <attribute id="Level" type="uint8" value="14" />
+          <attribute id="Name" type="LSString" value="FK_Fisherking" />
+          <attribute id="ProgressionType" type="uint8" value="0" />
+          <attribute id="TableUUID" type="guid" value="8a0274e6-c5f9-5c74-bc53-229c2f03d1f8" />
+          <attribute id="UUID" type="guid" value="b3f265be-1ff9-533e-a2b2-48de6db82c15" />
+          <attribute id="IsMulticlass" type="bool" value="false" />
+          <attribute id="AllowImprovement" type="bool" value="false" />
+          <attribute id="PassivesAdded" type="LSString" value="FK_Rank_14" />
+        </node>
+        <node id="Progression">
+          <attribute id="Level" type="uint8" value="15" />
+          <attribute id="Name" type="LSString" value="FK_Fisherking" />
+          <attribute id="ProgressionType" type="uint8" value="0" />
+          <attribute id="TableUUID" type="guid" value="8a0274e6-c5f9-5c74-bc53-229c2f03d1f8" />
+          <attribute id="UUID" type="guid" value="11266534-4ed5-5d1e-8777-d3764a6af055" />
+          <attribute id="IsMulticlass" type="bool" value="false" />
+          <attribute id="AllowImprovement" type="bool" value="false" />
+          <attribute id="PassivesAdded" type="LSString" value="FK_Rank_15" />
+        </node>
+        <node id="Progression">
+          <attribute id="Level" type="uint8" value="16" />
+          <attribute id="Name" type="LSString" value="FK_Fisherking" />
+          <attribute id="ProgressionType" type="uint8" value="0" />
+          <attribute id="TableUUID" type="guid" value="8a0274e6-c5f9-5c74-bc53-229c2f03d1f8" />
+          <attribute id="UUID" type="guid" value="ac0329d3-7024-50e8-8ff8-ae6d5ddebac4" />
+          <attribute id="IsMulticlass" type="bool" value="false" />
+          <attribute id="AllowImprovement" type="bool" value="true" />
+          <attribute id="PassivesAdded" type="LSString" value="FK_Rank_16" />
+        </node>
+        <node id="Progression">
+          <attribute id="Level" type="uint8" value="17" />
+          <attribute id="Name" type="LSString" value="FK_Fisherking" />
+          <attribute id="ProgressionType" type="uint8" value="0" />
+          <attribute id="TableUUID" type="guid" value="8a0274e6-c5f9-5c74-bc53-229c2f03d1f8" />
+          <attribute id="UUID" type="guid" value="fd621d29-8ca9-52a3-a852-491c64262c87" />
+          <attribute id="IsMulticlass" type="bool" value="false" />
+          <attribute id="AllowImprovement" type="bool" value="false" />
+          <attribute id="PassivesAdded" type="LSString" value="FK_Rank_17" />
+        </node>
+        <node id="Progression">
+          <attribute id="Level" type="uint8" value="18" />
+          <attribute id="Name" type="LSString" value="FK_Fisherking" />
+          <attribute id="ProgressionType" type="uint8" value="0" />
+          <attribute id="TableUUID" type="guid" value="8a0274e6-c5f9-5c74-bc53-229c2f03d1f8" />
+          <attribute id="UUID" type="guid" value="5c661909-6e67-5bde-bdf0-ceeb1f433948" />
+          <attribute id="IsMulticlass" type="bool" value="false" />
+          <attribute id="AllowImprovement" type="bool" value="false" />
+          <attribute id="PassivesAdded" type="LSString" value="FK_Rank_18" />
+        </node>
+        <node id="Progression">
+          <attribute id="Level" type="uint8" value="19" />
+          <attribute id="Name" type="LSString" value="FK_Fisherking" />
+          <attribute id="ProgressionType" type="uint8" value="0" />
+          <attribute id="TableUUID" type="guid" value="8a0274e6-c5f9-5c74-bc53-229c2f03d1f8" />
+          <attribute id="UUID" type="guid" value="c8003de1-5808-506e-9e6f-dac363e13727" />
+          <attribute id="IsMulticlass" type="bool" value="false" />
+          <attribute id="AllowImprovement" type="bool" value="true" />
+          <attribute id="PassivesAdded" type="LSString" value="FK_Rank_19" />
+        </node>
+        <node id="Progression">
+          <attribute id="Level" type="uint8" value="20" />
+          <attribute id="Name" type="LSString" value="FK_Fisherking" />
+          <attribute id="ProgressionType" type="uint8" value="0" />
+          <attribute id="TableUUID" type="guid" value="8a0274e6-c5f9-5c74-bc53-229c2f03d1f8" />
+          <attribute id="UUID" type="guid" value="a0fd3ae4-5971-54e4-8b5d-85288237c371" />
+          <attribute id="IsMulticlass" type="bool" value="false" />
+          <attribute id="AllowImprovement" type="bool" value="false" />
+          <attribute id="PassivesAdded" type="LSString" value="FK_Rank_20" />
+        </node>
+      </children>
+    </node>
+  </region>
+</save>

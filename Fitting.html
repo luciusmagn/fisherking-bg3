@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fisherking • Fitting room</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;font:16px/1.5 system-ui,sans-serif;background:#10191d;color:#e9e4d7}
+body{max-width:1512px;margin:0 auto;padding:clamp(16px,3vw,54px)}
+header,nav,.legend,footer{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+small,label,nav a{font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:#d9bd8f}
+h1,h2{font:400 clamp(2.2rem,4.4vw,4.2rem)/1.08 Georgia,serif;color:#fff4db;margin:.2rem 0 .8rem}
+h2{font-size:clamp(1.7rem,2.4vw,2.4rem)}
+a{color:#ebc688}
+select,button{background:#1b2b30;color:inherit;border:1px solid #6c8985;border-radius:4px;padding:.62em .85em;font:inherit;cursor:pointer}
+button:hover,a:hover{color:white}
+button[aria-pressed=true]{color:#102126;background:#e6c594}
+nav{padding:.8rem 0;border-block:1px solid #53666a;margin:1.2rem 0 1.7rem;justify-content:flex-start}
+nav a{margin-left:auto}
+main{display:grid;grid-template-columns:minmax(0,40fr) minmax(0,60fr);gap:clamp(1rem,3vw,3rem);align-items:start}
+figure{margin:0}
+#frame{position:relative;overflow:hidden;aspect-ratio:640/760;--cut:50%;background:#838993;border-radius:6px;max-height:68vh;margin:0 auto;cursor:ew-resize;touch-action:pan-y}
+#frame img{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--x) center;user-select:none;pointer-events:none}
+#frame{width:min(100%,57.26vh)}
+#frame.full{aspect-ratio:640/1120;width:min(100%,38.85vh)}
+#old{clip-path:inset(0 calc(100% - var(--cut)) 0 0)}
+#divider{position:absolute;height:100%;top:0;left:var(--cut);border-left:2px solid #fff4d8;box-shadow:0 0 6px #10191d}
+#divider:after{content:'↔';position:absolute;top:50%;left:-17px;border-radius:50%;color:#131e20;background:#fff2d6;width:32px;text-align:center;line-height:32px}
+#reference{display:block;width:100%;border-radius:6px}
+#move{width:100%;margin:1rem 0 .5rem;accent-color:#e4c28e;cursor:ew-resize}
+.legend{color:#c3d6d1;font-size:.9rem}.legend button{padding:.3rem .7rem}
+p{max-width:64ch;color:#bacfce}
+footer{padding-top:1rem;margin-top:1.6rem;border-top:1px solid #475b5e}
+@media(max-width:740px){main{grid-template-columns:1fr}nav a{margin-left:0}select{max-width:100%}}
+</style>
+<body>
+<header><div><small>Fisherking &nbsp; / &nbsp; Fitting room</small><h1 id="name">The Ferryman</h1></div>
+<a href="Regalia.html">Stats and locations</a></header>
+<nav aria-label="Select outfit">
+<label for="house">Path</label><select id="house"><option>Wayfarer</option><option>Enthraller</option><option>Voice of the Ruler</option><option>May King</option><option>Warden</option></select>
+<label for="tier">Collection</label><select id="tier"><option>Starter</option><option>Act I</option><option>Act II</option><option>Act III</option></select>
+<button id="turn" aria-pressed="false">Back view</button><button id="whole" aria-pressed="false">Full outfit</button>
+<a id="detail">View stitching and metalwork</a>
+<a id="sheet" href="art/Starter-front.png">All five fits</a></nav>
+<main>
+<figure>
+<div id="frame"><img id="new" alt="Revised fit"><img id="old" alt="Previous fit"><div id="divider"></div></div>
+<input type="range" min="0" max="100" value="50" id="move" aria-label="Show more of the previous fit">
+<div class="legend"><button id="before">Previous</button><button id="both">Compare</button><button id="after">Revised</button></div>
+</figure>
+<section>
+<h2>Concept sheet</h2>
+<a id="zoom"><img id="reference" alt="Original armour reference"></a>
+<div id="smallwork"><a id="seal">Embroidered seal</a> &nbsp; <a id="millinery">Headwear</a></div>
+<p><small id="focus"></small><br><span id="motif"></span></p>
+<p><a href="art/Armour/Fisherking-Original-Motifs.md">Read the original design notes</a></p>
+<p>Drag the divider to compare the two patterns. Open the concept sheet for the full illustration.</p>
+<p>The renders show the clothes on invisible forms. The arm wraps on The Ranks sit below its short sleeves. Lighting, posture and cloth motion will look different in BG3.</p>
+</section>
+</main>
+<footer><span id="note"></span><a href="Veilbook.html">Veilbook</a></footer>
+<script>
+const $=id=>document.getElementById(id)
+const notes={
+ "The Ferryman": [
+  [
+   "Front",
+   "Petrol-blue canvas wraps diagonally over waxed chestnut leather. Turn one edge outward to show a narrow flash of kingfisher orange. Two driftwood toggles fasten the wearer’s left ribs."
+  ],
+  [
+   "Back",
+   "A square sailor’s yoke carries a tiny inverted orange triangle at the centre seam. A single blue feather hangs below it. Keep the split tunic hem and turned-down wading boots."
+  ]
+ ],
+ "The Fordkeeper": [
+  [
+   "Front",
+   "Overlap curved brown leather panels like wing feathers. A short, blue-green hooded mantle hangs off the right shoulder, with burnt-orange lining visible at the fold."
+  ],
+  [
+   "Back",
+   "Embroider a single blue-and-rust kingfisher diving beak-down along the diagonal point of the mantle. Echo the wing veins in translucent blue and gold threads near the wrists and cloth edge."
+  ]
+ ],
+ "The Living Court": [
+  [
+   "Front",
+   "Ivory figured silk, split sleeves, dark blue undersleeves and folded blue sash with the grail clasp. Marigold pleats show through the parted skirt. Red tributaries spread from the sash over the right thigh."
+  ],
+  [
+   "Back",
+   "Gather sheer blue-green gauze between two shoulder pins. A gold river splits into fine channels and ripens into wheat at the hem. Repeat its branching lines in the translucent pearl-edged standing collar."
+  ]
+ ],
+ "The Wounded Crown": [
+  [
+   "Front",
+   "Black-plum brigandine, oxblood sleeves, a raised collar and a broken open circlet of tarnished gold reeds. Fine gold cracks spread from the red repair. A translucent blue-and-gold gauntlet veils the right arm."
+  ],
+  [
+   "Back",
+   "One bone-white, leafless weeping willow spans both black cloak tails. Align its trunk with the split. The tips of the roots turn blood-red against the dark lining."
+  ]
+ ],
+ "The Murmur": [
+  [
+   "Front",
+   "One small, dark, block-printed eyespot on the hanging end of the dusty-rose gauze mouth veil. The gauze ties at the ear. Keep the eye on the scarf tail clear of the face."
+  ],
+  [
+   "Back",
+   "The mulberry leather jack overlaps in two short pointed panels like folded wings. Oxblood side lacing and a centre cross-stitch pick up the red thigh repair."
+  ]
+ ],
+ "The Whisper": [
+  [
+   "Front",
+   "Layer a lilac scarf, frayed plum hood, cropped leather bodice and knotted sash. Fine pearl chains hang below the scarf beside the three-reed clasp."
+  ],
+  [
+   "Back",
+   "The long corner of the asymmetric mantle drops down the right side. Place a prominent weathered eyespot near its torn point, visible around the side from the front. Pull the streaks right into the fringe."
+  ]
+ ],
+ "The Silver Tongue": [
+  [
+   "Front",
+   "Garnet velvet, sheer bell sleeves, concentric pearl strings under the chin and crescent wire hairpins. The red repair follows the gathered fold over the right thigh."
+  ],
+  [
+   "Back",
+   "Two plum wing panels fall beside the wine-red train. Put one large copper-ringed eyespot low on each outer panel, around calf height. Keep the central velvet clear. The paired markings should also frame the gown from the front."
+  ]
+ ],
+ "The Last Word": [
+  [
+   "Armour",
+   "Scalloped black-plum leather overlaps in pointed tiers down the spine. Pearl drops hang from the tips. The translucent violet ruff fans from the nape on fine gold ribs tipped with garnets."
+  ],
+  [
+   "Eyespots",
+   "Put one on each split, tapered hip tail, just below the knee, above the final sharp point. Echo the wing veins in the collar. The tails are hanging fabric panels."
+  ]
+ ],
+ "The Coppicer": [
+  [
+   "Front and back",
+   "A broad herringbone band of woven green rushes crosses the ribs of a tan buckskin vest. Bind its edges with flax. Tuck one white hawthorn sprig beside the chest emblem."
+  ],
+  [
+   "Companion",
+   "A tiny wood-grain face, twig fingers and two leaves peek from a stitched pocket at the left hip. Keep the little pocket visible above the moss-green split skirt."
+  ]
+ ],
+ "The Hedgewalker": [
+  [
+   "Silhouette",
+   "Open hazel wicker curves over the shoulders like a shallow basket, with live shoots through the gaps. The leaf leshy now sits on the left shoulder. A budding staff belongs in the right hand."
+  ],
+  [
+   "Detail",
+   "Repeat gold-green curled fern tips on the cropped wool coat, angled rear mantle and boot cuffs. Show the rough stitched thigh repair under the coat."
+  ]
+ ],
+ "The May Revel": [
+  [
+   "Front",
+   "Cream and fresh green pleats open over embroidered slippers. Hawthorn blossoms cover both shoulders and the wreath. A living vine winds around the left hand and flowers above the palm."
+  ],
+  [
+   "Back",
+   "Narrow red, yellow, blue and green ribbons fall from the wreath over the flower mantle. Paired curling fern embroideries follow the long green skirt panels."
+  ]
+ ],
+ "The Thorn Guard": [
+  [
+   "Front",
+   "Sweeping plates of reddish cherry bark expose pale sapwood and amber resin at the seams. Upright fern curls form the crown. A living tendril bracer wraps the right arm."
+  ],
+  [
+   "Shield and back",
+   "Left arm carries a tall oval shield of bent willow with a raised spiral and white blossoms. Layer oak leaves down the cloak like shingles around a gold branching midrib."
+  ]
+ ],
+ "The Watch": [
+  [
+   "Front",
+   "Dove-grey vertical quilting over ink-blue sleeves. Short horizontal leather closures cross the navy centre strip like bolts. One small key hangs on a knotted blue cord at the right hip."
+  ],
+  [
+   "Back",
+   "A square navy cloth patch between the shoulder blades bears a chalk-white round arch with vertical bars. Leave the quilting visible around it."
+  ]
+ ],
+ "The Turnkey": [
+  [
+   "Front",
+   "Faded blue gambeson, fitted brown waistcoat and charcoal half-cape. The large iron ward key hangs at the right hip, balanced by the embossed ledger at the left."
+  ],
+  [
+   "Back",
+   "Repeat the worn pale arch on the long right-hand point of the diagonal cape beneath the folded hood. The same small stamp marks the ledger cover."
+  ]
+ ],
+ "The High Justice": [
+  [
+   "Front",
+   "An angular navy fan-pleated yoke spreads over ivory floor-length pleats. The chain carries four square iron seals. Match the gate on the signet to these seals."
+  ],
+  [
+   "Embroidery",
+   "Stack pointed silver gates with little brass keyholes on two narrow front stoles. The back has a single long navy panel with one elongated gate centred beneath the collar clasp."
+  ]
+ ],
+ "The Living Prison": [
+  [
+   "Front",
+   "Uneven upright iron bars form an open crown. Silver ribs trace an arch across the black fluted cuirass and greaves. A long striped tabard echoes the bars."
+  ],
+  [
+   "Back",
+   "A dark barred arch spans the midnight cloak. The lock sits at the waist where the cloak parts, revealing stripes beneath."
+  ]
+ ],
+ "The Ranks": [
+  [
+   "Front",
+   "Print three cream downward-pointing chevrons inside a broad rust-red band on a sleeveless quilted jack. The red band continues plain across the back."
+  ],
+  [
+   "Silhouette",
+   "Three overlapping rawhide plates protect the left shoulder. Linen wraps cover both hands. The two short scarf ends at the nape foreshadow the battle pennants."
+  ]
+ ],
+ "The First Call": [
+  [
+   "Front",
+   "Three raised brass chevrons sit on a diagonal leather harness. Brass scales cover the left shoulder above one fully quilted gladiator sleeve. The right arm stays bare above the wraps."
+  ],
+  [
+   "Back and prop",
+   "Lace the diagonal harness across the back. A curved brass signal horn hangs from the left hip by a short chain. Repeat the three chevrons on the flared bell."
+  ]
+ ],
+ "The Golden Herald": [
+  [
+   "Front",
+   "Scarlet brocade, cream sleeves, gold chest chevrons, laurel circlet and diagonal laurel sash. A round sun clasp at the left shoulder gathers the banner mantle."
+  ],
+  [
+   "Back",
+   "The mantle hangs on the left only. A single ivory falcon rises above three upward-pointing gold chevrons. Keep the wing feathers large and the tasselled hem visible from both sides."
+  ]
+ ],
+ "The War Cry": [
+  [
+   "Front",
+   "Open bronze helm with a swept crimson horsehair crest. Gold chevrons descend over the dark cuirass. The small layered shoulder guard now sits on the right. Alternate red and dark leather skirt strips."
+  ],
+  [
+   "Back",
+   "Two separate forked red pennants hang from round sun pins. Each bears three descending gold chevrons. Leave a gap that exposes the articulated backplate."
+  ]
+ ]
+}
+const titles=[['Ferryman','Murmur','Ranks','Coppicer','Watch'],['Fordkeeper','Whisper','First Call','Hedgewalker','Turnkey'],['Wounded Crown','Last Word','War Cry','Thorn Guard','Living Prison'],['Living Court','Silver Tongue','Golden Herald','May Revel','High Justice']]
+function slide(value){
+ const v=Math.max(0,Math.min(100,Math.round(value)))
+ $('move').value=v
+ $('frame').style.setProperty('--cut',v+'%')
+ $('divider').hidden=v===0||v===100
+}
+function refresh(){
+ const i=$('house').selectedIndex,j=$('tier').selectedIndex
+ const title='The '+titles[j][i],front=$('turn').getAttribute('aria-pressed')==='false'
+ const full=j>0||$('whole').getAttribute('aria-pressed')==='true'
+ const group=[full?'Set':'Starter','Road','War','Court'][j]
+ const render=group+(front?'-front.png':'-back.png')
+ $('whole').hidden=j>0
+ $('detail').href='art/Tailoring/'+titles[j][i].replaceAll(' ','')+'.png'
+ $('smallwork').hidden=j>0
+ $('seal').href='art/Tailoring/'+titles[0][i]+'-seal.png'
+ const cap=['Reeds','Veil','','Wreath',''][i]
+ $('millinery').hidden=!cap
+ $('millinery').textContent=cap==='Veil'?'Face veil':'Headwear'
+ $('millinery').href=cap?'art/Tailoring/'+cap+'.png':''
+ $('frame').classList.toggle('full',full)
+ $('frame').style.setProperty('--x',(25*i)+'%')
+ $('new').src=$('sheet').href='art/'+render
+ $('old').src='backup/refit-01/'+render
+ $('reference').src=$('zoom').href='art/Armour/'+$('house').value+'/'+(j===0?'01 - ':'')+title+'.jpg'
+ $('name').textContent=title
+ const [key,body]=notes[title][front?0:1]
+ $('focus').textContent='Original design · '+key
+ $('motif').textContent=body
+ $('reference').alt='Original illustration of '+title
+ $('note').textContent=$('house').value+'   /   '+$('tier').value+'   /   '+(front?'Front':'Back')
+ slide($('move').value)
+}
+for(const id of ['turn','whole'])$(id).onclick=()=>{$(id).setAttribute('aria-pressed',String($(id).getAttribute('aria-pressed')!=='true'));refresh()}
+$('house').onchange=$('tier').onchange=refresh
+$('move').oninput=e=>slide(e.target.value)
+$('before').onclick=()=>slide(100)
+$('both').onclick=()=>slide(50)
+$('after').onclick=()=>slide(0)
+function drag(e){const rect=$('frame').getBoundingClientRect();slide((e.clientX-rect.left)*100/rect.width)}
+$('frame').onpointerdown=e=>{$('frame').setPointerCapture(e.pointerId);drag(e)}
+$('frame').onpointermove=e=>{if($('frame').hasPointerCapture(e.pointerId))drag(e)}
+refresh()
+</script>
+</body></html>

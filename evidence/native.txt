@@ -1,0 +1,267 @@
+QA ready 1 race Elf_HighElf
+CHECK passives FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA initial native=Wayfarer/1 loaded=Wayfarer/1 hexes= effects=8 actions=8 misses=0 assigned=true projections=0 mana=0.0 [annex dismiss douse hand lash off procession rain]
+PARTY 0.0m FK_AURA_a85e35baae65,FK_ASSIGNED
+CAST Shout_FKX_procession_5999df71eee5
+ON OTHER FK_RETAINER ally 0
+ON OTHER FK_RETAINER ally 0
+ON OTHER FK_RETAINER ally 0
+CHECK passives FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA cast native=Wayfarer/1 loaded=Wayfarer/1 hexes= effects=8 actions=8 misses=0 assigned=true projections=3 mana=0.0 [annex dismiss douse hand lash off procession rain]
+PARTY 0.0m FK_AURA_a85e35baae65,FK_ASSIGNED,FK_PROCESSION
+CAST Shout_FKX_procession_5999df71eee5
+CHECK passives FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA cast native=Wayfarer/1 loaded=Wayfarer/1 hexes= effects=8 actions=8 misses=0 assigned=true projections=0 mana=0.0 [annex dismiss douse hand lash off procession rain]
+PARTY 0.0m FK_AURA_a85e35baae65,FK_ASSIGNED
+CAST Shout_FK_HoldCourt
+CHECK passives FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA cast native=Wayfarer/1 loaded=Wayfarer/1 hexes= effects=8 actions=8 misses=0 assigned=true projections=0 mana=0.0 [annex dismiss douse hand lash off procession rain]
+PARTY 0.0m FK_AURA_a85e35baae65,FK_ASSIGNED
+Committed Wayfarer 1 free free 0
+CAST Target_FKX_lamp_6c7cc5b1012b
+CHECK passives FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA cast native=Wayfarer/1 loaded=Wayfarer/1 hexes= effects=8 actions=8 misses=0 assigned=true projections=0 mana=0.0 [annex dismiss hand lamp lash lights off procession]
+PARTY 0.0m FK_AURA_a85e35baae65,FK_ASSIGNED,FKB_lamp_a8ee635c53a1
+ON OTHER FKB_staff_1ef2c8e9ec51 ally 1
+ON OTHER FKB_land_cc93891734f7 ally 1
+CAST Target_FKX_hand_c8ef7ed1fb8b
+CAST Shout_FKX_off_f0a2f017d1b0
+CHECK passives FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA cast native=Wayfarer/1 loaded=Wayfarer/1 hexes= effects=8 actions=8 misses=0 assigned=true projections=0 mana=0.0 [annex dismiss hand lamp lash lights off procession]
+PARTY 0.0m FK_AURA_a85e35baae65,FK_ASSIGNED,FKB_lamp_a8ee635c53a1,FKU_hand,FK_FLAG_off
+CHECK passives FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA cast native=Wayfarer/1 loaded=Wayfarer/1 hexes= effects=7 actions=8 misses=0 assigned=true projections=0 mana=0.0 [annex dismiss hand lamp lash lights off procession]
+PARTY 0.0m FK_ASSIGNED,FKB_lamp_a8ee635c53a1,FKU_hand,FK_FLAG_off
+CAST Shout_FKX_off_44abbac025f3
+ON OTHER FKB_land_cc93891734f7 ally 1
+CHECK passives FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA cast native=Wayfarer/1 loaded=Wayfarer/1 hexes= effects=8 actions=8 misses=0 assigned=true projections=0 mana=0.0 [annex dismiss hand lamp lash lights off procession]
+PARTY 0.0m FK_ASSIGNED,FKB_lamp_a8ee635c53a1,FKU_hand,FK_AURA_a85e35baae65
+CAST Shout_FKX_dismiss_f2cfc025455a
+CHECK passives FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA cast native=Wayfarer/1 loaded=Wayfarer/1 hexes= effects=5 actions=4 misses=0 assigned=false projections=0 mana=0.0 [annex dismiss lash off]
+PARTY 0.0m FKU_hand,FK_AURA_a85e35baae65,FK_FLAG_dismiss
+CAST Shout_FKX_dismiss_8124b8165ec1
+CHECK passives FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA cast native=Wayfarer/1 loaded=Wayfarer/1 hexes= effects=8 actions=8 misses=0 assigned=true projections=0 mana=0.0 [annex dismiss hand lamp lash lights off procession]
+PARTY 0.0m FKU_hand,FK_AURA_a85e35baae65,FK_ASSIGNED
+QA fixture native=Wayfarer/1 loaded=Wayfarer/1 hexes= effects=8 actions=8 misses=0 assigned=true projections=0 mana=0.0 [annex dismiss douse hand lash off procession rain]
+PARTY 0.0m FKU_hand,FK_AURA_a85e35baae65,FK_ASSIGNED
+QA fixture native=Wayfarer/1 loaded=Wayfarer/3 hexes=evil effects=10 actions=9 misses=0 assigned=true projections=0 mana=0.0 [annex dismiss evil hand lamp lash lights off procession]
+PARTY 0.0m FKU_hand,FK_AURA_a85e35baae65,FK_ASSIGNED,FK_RESERVE
+QA fixture native=Wayfarer/1 loaded=Wayfarer/9 hexes=evil,heal,ward effects=16 actions=18 misses=0 assigned=true projections=0 mana=0.0 [annex boots border dismiss evil hand heal helm lash mend off procession regal spear spear sprint valet ward]
+PARTY 0.0m FKU_hand,FK_ASSIGNED,FK_RESERVE,FK_AURA_72b7916178cb
+ON OTHER FKB_land_ddccd0c5e4b1 ally 1
+QA fixture native=Wayfarer/1 loaded=Wayfarer/12 hexes=evil,heal,ward,castle effects=19 actions=21 misses=0 assigned=true projections=0 mana=0.0 [annex boots border castle dismiss earth evil feast groom hand heal helm lash off procession regal spear spear sprint stride ward]
+PARTY 0.0m FKU_hand,FK_ASSIGNED,FK_RESERVE,FK_AURA_02c4fe3f4d04
+ON OTHER FKB_land_609ed5ca045b ally 1
+QA fixture native=Wayfarer/1 loaded=Wayfarer/20 hexes=evil,heal,ward,castle,slumber,mien effects=24 actions=27 misses=0 assigned=true projections=0 mana=0.0 [annex boots border brooch castle collar collar dismiss earth evil eye feast hand heal helm hound lash mien mindlink off page procession regal slumber sprint war ward]
+PARTY 0.0m FKU_hand,FK_ASSIGNED,FK_RESERVE,FK_AURA_e8a5bc357e38
+ON OTHER FKB_land_cc93891734f7 ally 1
+QA fixture native=Wayfarer/1 loaded=Enthraller/1 hexes= effects=9 actions=8 misses=0 assigned=true projections=0 mana=3.0 [charm dismiss douse hand lash off procession rain]
+PARTY 0.0m FKU_hand,FK_ASSIGNED,FK_AURA_89e6493f7669,FK_INFLUENCE_3
+QA fixture native=Wayfarer/1 loaded=Enthraller/3 hexes=evil effects=12 actions=10 misses=0 assigned=true projections=0 mana=3.0 [charm dismiss evil hand lamp lash lights mass off procession]
+PARTY 0.0m FKU_hand,FK_ASSIGNED,FK_AURA_89e6493f7669,FK_INFLUENCE_3,FK_RESERVE
+QA fixture native=Wayfarer/1 loaded=Enthraller/9 hexes=evil,heal,ward effects=15 actions=13 misses=0 assigned=true projections=0 mana=3.0 [charm dismiss evil hand heal lash mass mend off procession regal valet ward]
+PARTY 0.0m FKU_hand,FK_ASSIGNED,FK_INFLUENCE_3,FK_RESERVE,FK_AURA_7aa380351877
+ON OTHER FKB_land_ddccd0c5e4b1 ally 1
+QA fixture native=Wayfarer/1 loaded=Enthraller/12 hexes=evil,heal,ward,castle effects=17 actions=15 misses=0 assigned=true projections=0 mana=3.0 [castle charm dismiss evil feast groom hand heal lash mass off procession regal stride ward]
+PARTY 0.0m FKU_hand,FK_ASSIGNED,FK_INFLUENCE_3,FK_RESERVE,FK_AURA_d0c58bc2a902
+ON OTHER FKB_land_609ed5ca045b ally 1
+QA fixture native=Wayfarer/1 loaded=Enthraller/20 hexes=evil,heal,ward,castle,slumber,mien effects=19 actions=17 misses=0 assigned=true projections=0 mana=3.0 [castle charm dismiss evil feast hand heal lash mass mien mindlink off page procession regal slumber ward]
+PARTY 0.0m FKU_hand,FK_ASSIGNED,FK_INFLUENCE_3,FK_RESERVE,FK_AURA_cda3e0147688
+QA fixture native=Wayfarer/1 loaded=Ruler/1 hexes= effects=7 actions=9 misses=0 assigned=true projections=0 mana=0.0 [annex dismiss douse glory hand lash procession rain rally]
+PARTY 0.0m FKU_hand,FK_ASSIGNED
+QA fixture native=Wayfarer/1 loaded=Ruler/3 hexes=evil effects=10 actions=12 misses=0 assigned=true projections=0 mana=0.0 [annex dismiss evil glory hand lamp lash lights procession rally spear spear]
+PARTY 0.0m FKU_hand,FK_ASSIGNED,FK_RESERVE
+QA fixture native=Wayfarer/1 loaded=Ruler/9 hexes=evil,heal,ward effects=15 actions=19 misses=0 assigned=true projections=0 mana=0.0 [annex boots border dismiss evil glory hand heal helm lash mend procession rally regal spear spear sprint valet ward]
+PARTY 0.0m FKU_hand,FK_ASSIGNED,FK_RESERVE
+QA fixture native=Wayfarer/1 loaded=Ruler/12 hexes=evil,heal,ward,castle effects=18 actions=22 misses=0 assigned=true projections=0 mana=0.0 [annex boots border castle dismiss earth evil feast glory groom hand heal helm lash procession rally regal spear spear sprint stride ward]
+PARTY 0.0m FKU_hand,FK_ASSIGNED,FK_RESERVE
+QA fixture native=Wayfarer/1 loaded=Ruler/20 hexes=evil,heal,ward,castle,slumber,mien effects=23 actions=28 misses=0 assigned=true projections=0 mana=0.0 [annex boots border brooch castle collar collar dismiss earth evil eye feast glory hand heal helm hound lash mien mindlink page procession rally regal slumber sprint war ward]
+PARTY 0.0m FKU_hand,FK_ASSIGNED,FK_RESERVE
+ON OTHER FKB_land_cc93891734f7 ally 1
+QA fixture native=Wayfarer/1 loaded=May/1 hexes= effects=6 actions=6 misses=0 assigned=true projections=0 mana=0.0 [annex lash leshy mulch off speech]
+PARTY 0.0m FKU_hand,FK_ASSIGNED,FK_AURA_a85e35baae65
+QA fixture native=Wayfarer/1 loaded=May/3 hexes= effects=9 actions=9 misses=0 assigned=true projections=0 mana=0.0 [annex lash leshy mulch off share spear spear speech]
+PARTY 0.0m FKU_hand,FK_ASSIGNED,FK_AURA_a85e35baae65,FK_RESERVE
+QA fixture native=Wayfarer/1 loaded=May/9 hexes=heal,ward effects=14 actions=16 misses=0 assigned=true projections=0 mana=0.0 [annex boots border heal helm lash leshy mulch off regal share spear spear speech sprint ward]
+PARTY 0.0m FKU_hand,FK_ASSIGNED,FK_RESERVE,FK_AURA_72b7916178cb
+ON OTHER FKB_land_ddccd0c5e4b1 ally 1
+QA fixture native=Wayfarer/1 loaded=May/12 hexes=heal,ward,castle effects=16 actions=18 misses=0 assigned=true projections=0 mana=0.0 [annex boots border castle earth heal helm lash leshy mulch off regal share spear spear speech sprint ward]
+PARTY 0.0m FKU_hand,FK_ASSIGNED,FK_RESERVE,FK_AURA_02c4fe3f4d04
+ON OTHER FKB_land_609ed5ca045b ally 1
+QA fixture native=Wayfarer/1 loaded=May/20 hexes=heal,ward,castle,slumber,mien effects=21 actions=24 misses=0 assigned=true projections=0 mana=0.0 [annex boots border brooch castle collar collar earth eye heal helm hound lash leshy mien mulch off regal share slumber speech sprint war ward]
+PARTY 0.0m FKU_hand,FK_ASSIGNED,FK_RESERVE,FK_AURA_e8a5bc357e38
+ON OTHER FKB_jail_95d878faca01 ally 1
+QA fixture native=Wayfarer/1 loaded=Warden/1 hexes= effects=5 actions=5 misses=0 assigned=true projections=0 mana=0.0 [annex lash off pass secure]
+PARTY 0.0m FKU_hand,FK_ASSIGNED,FK_AURA_946319068f11
+QA fixture native=Wayfarer/1 loaded=Warden/3 hexes=evil effects=7 actions=6 misses=0 assigned=true projections=0 mana=0.0 [annex evil lash off pass secure]
+PARTY 0.0m FKU_hand,FK_ASSIGNED,FK_AURA_946319068f11,FK_RESERVE
+ON OTHER FKB_jail_85bceca315ef ally 1
+QA fixture native=Wayfarer/1 loaded=Warden/9 hexes=evil effects=12 actions=14 misses=0 assigned=true projections=0 mana=0.0 [annex boots border evil helm lash off pass regal secure signet spear spear sprint]
+PARTY 0.0m FKU_hand,FK_ASSIGNED,FK_RESERVE,FK_AURA_4659707fd0c1
+QA fixture native=Wayfarer/1 loaded=Warden/12 hexes=evil effects=14 actions=16 misses=0 assigned=true projections=0 mana=0.0 [annex boots border earth evil guards helm lash off pass regal secure signet spear spear sprint]
+PARTY 0.0m FKU_hand,FK_ASSIGNED,FK_RESERVE,FK_AURA_4659707fd0c1
+ON OTHER FKB_jail_717133dd0c82 ally 1
+QA fixture native=Wayfarer/1 loaded=Warden/20 hexes=evil,slumber effects=19 actions=22 misses=0 assigned=true projections=0 mana=0.0 [annex boots border brooch cell collar collar earth evil eye guards helm hound lash off pass regal secure signet slumber sprint war]
+PARTY 0.0m FKU_hand,FK_ASSIGNED,FK_RESERVE,FK_AURA_307d8f0e77e8
+ON OTHER FKB_land_cc93891734f7 ally 1
+CHECK passives FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA restored native=Wayfarer/1 loaded=Wayfarer/1 hexes= effects=8 actions=8 misses=0 assigned=true projections=0 mana=0.0 [annex dismiss hand lamp lash lights off procession]
+PARTY 0.0m FKU_hand,FK_ASSIGNED,FK_AURA_a85e35baae65
+QA sweep complete
+Rank 1 · Enthraller · 0 hexes
+CHECK passives FK_Feature_BlessedLand FK_Feature_EnthrallingVoice FK_Feature_RoyalAttendants FK_Mind_HideousLaughter FK_Path_Enthraller
+QA respec native=Enthraller/1 loaded=Enthraller/1 hexes= effects=9 actions=8 misses=0 assigned=true projections=0 mana=4.0 [charm dismiss douse hand lash off procession rain]
+PARTY 0.0m FKU_hand,FK_AURA_89e6493f7669,FK_INFLUENCE_3,FK_ASSIGNED
+Rank 1 · Ruler · 0 hexes
+CHECK passives FK_Drill_archer FK_Drill_guard FK_Feature_RoyalAttendants FK_Feature_TheVoiceofCommand FK_Feature_Veilweaving FK_Path_Ruler
+QA respec native=Ruler/1 loaded=Ruler/1 hexes= effects=7 actions=9 misses=0 assigned=true projections=0 mana=0.0 [annex dismiss douse glory hand lash procession rain rally]
+PARTY 0.0m FKU_hand,FK_ASSIGNED
+CAST Shout_FKX_rally_c2f4f7f704af
+CHECK passives FK_Drill_archer FK_Drill_guard FK_Feature_RoyalAttendants FK_Feature_TheVoiceofCommand FK_Feature_Veilweaving FK_Path_Ruler
+QA cast native=Ruler/1 loaded=Ruler/1 hexes= effects=7 actions=9 misses=0 assigned=true projections=0 mana=0.0 [annex dismiss douse glory hand lash procession rain rally]
+PARTY 0.0m FKU_hand,FK_ASSIGNED,FK_RALLY,FK_INSPIRE,FKU_rally
+Rank 1 · May · 0 hexes
+CHECK passives FK_Feature_BelovedbyNature FK_Feature_BlessedLand FK_Feature_Veilweaving FK_Path_May
+QA respec native=May/1 loaded=May/1 hexes= effects=6 actions=6 misses=0 assigned=false projections=0 mana=0.0 [annex lash leshy mulch off speech]
+PARTY 0.0m FKU_hand,FKU_rally,FK_AURA_a85e35baae65
+ON OTHER FK_FAMILIAR ally 1
+ON OTHER FKB_land_cc93891734f7 ally 1
+CAST Target_FKX_leshy_3e1160a8896f
+CHECK passives FK_Feature_BelovedbyNature FK_Feature_BlessedLand FK_Feature_Veilweaving FK_Path_May
+QA cast native=May/1 loaded=May/1 hexes= effects=6 actions=6 misses=0 assigned=false projections=0 mana=0.0 [annex lash leshy mulch off speech]
+PARTY 0.0m FKU_hand,FKU_rally,FK_AURA_a85e35baae65,FKU_leshy
+CAST Shout_FKX_speech_bb9e5300db49
+CHECK passives FK_Feature_BelovedbyNature FK_Feature_BlessedLand FK_Feature_Veilweaving FK_Path_May
+QA cast native=May/1 loaded=May/1 hexes= effects=6 actions=6 misses=0 assigned=false projections=0 mana=0.0 [annex lash leshy mulch off speech]
+PARTY 0.0m FKU_hand,FKU_rally,FK_AURA_a85e35baae65,FKU_leshy,FKU_speech
+CHECK pet true
+Rank 2 · May · 0 hexes
+CHECK passives FK_Feature_BelovedbyNature FK_Feature_BlessedLand FK_Feature_Veilweaving FK_Feature_VerdantVeil FK_Path_May
+QA level native=May/2 loaded=May/2 hexes= effects=8 actions=9 misses=0 assigned=false projections=0 mana=0.0 [annex lash leshy mulch off share spear spear speech]
+PARTY 0.0m FKU_hand,FKU_rally,FK_AURA_a85e35baae65,FKU_leshy,FKU_speech
+Rank 1 · Warden · 0 hexes
+Rank 1 · Warden · 0 hexes
+CHECK passives FK_Feature_ContainmentField FK_Feature_Veilweaving FK_Path_Warden
+QA level native=Warden/1 loaded=Warden/1 hexes= effects=5 actions=5 misses=0 assigned=false projections=0 mana=0.0 [annex lash off pass secure]
+PARTY 0.0m FKU_hand,FKU_rally,FKU_leshy,FKU_speech,FK_AURA_946319068f11
+CHECK passives FK_Feature_ContainmentField FK_Feature_Veilweaving FK_Path_Warden
+QA respec native=Warden/1 loaded=Warden/1 hexes= effects=5 actions=5 misses=0 assigned=false projections=0 mana=0.0 [annex lash off pass secure]
+PARTY 0.0m FKU_hand,FKU_rally,FKU_leshy,FKU_speech,FK_AURA_946319068f11
+Rank 2 · Warden · 1 hexes
+CHECK passives FK_Feature_ContainmentField FK_Feature_Veilweaving FK_Learn_evil FK_Path_Warden
+QA level native=Warden/2 loaded=Warden/2 hexes=evil effects=7 actions=8 misses=0 assigned=false projections=0 mana=0.0 [annex evil lash off pass secure spear spear]
+PARTY 0.0m FKU_hand,FKU_rally,FKU_leshy,FKU_speech,FK_AURA_946319068f11
+Rank 3 · Warden · 1 hexes
+CHECK passives FK_Feature_ContainmentField FK_Feature_PeerlessHex FK_Feature_Veilweaving FK_Learn_evil FK_Path_Warden
+QA level native=Warden/3 loaded=Warden/3 hexes=evil effects=8 actions=8 misses=0 assigned=false projections=0 mana=0.0 [annex evil lash off pass secure spear spear]
+PARTY 0.0m FKU_hand,FKU_rally,FKU_leshy,FKU_speech,FK_AURA_946319068f11,FK_RESERVE
+Rank 4 · Warden · 1 hexes
+CHECK passives FK_Curse_lame FK_Feature_ContainmentField FK_Feature_PeerlessHex FK_Feature_Veilweaving FK_Learn_evil FK_Path_Warden
+QA level native=Warden/4 loaded=Warden/4 hexes=evil effects=8 actions=8 misses=0 assigned=false projections=0 mana=0.0 [annex evil lash off pass secure spear spear]
+PARTY 0.0m FKU_hand,FKU_rally,FKU_leshy,FKU_speech,FK_AURA_946319068f11,FK_RESERVE
+Rank 1 · Wayfarer · 0 hexes
+Rank 1 · Wayfarer · 0 hexes
+CHECK passives FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA level native=Wayfarer/1 loaded=Wayfarer/1 hexes= effects=8 actions=8 misses=0 assigned=true projections=0 mana=0.0 [annex dismiss douse hand lash off procession rain]
+PARTY 0.0m FKU_hand,FKU_rally,FKU_leshy,FKU_speech,FK_AURA_a85e35baae65,FK_ASSIGNED
+CHECK passives FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA respec native=Wayfarer/1 loaded=Wayfarer/1 hexes= effects=8 actions=8 misses=0 assigned=true projections=0 mana=0.0 [annex dismiss douse hand lash off procession rain]
+PARTY 0.0m FKU_hand,FKU_rally,FKU_leshy,FKU_speech,FK_AURA_a85e35baae65,FK_ASSIGNED
+Rank 2 · Wayfarer · 1 hexes
+CHECK passives FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Learn_evil FK_Path_Wayfarer
+QA level native=Wayfarer/2 loaded=Wayfarer/2 hexes=evil effects=10 actions=11 misses=0 assigned=true projections=0 mana=0.0 [annex dismiss douse evil hand lash off procession rain spear spear]
+PARTY 0.0m FKU_hand,FKU_rally,FKU_leshy,FKU_speech,FK_AURA_a85e35baae65,FK_ASSIGNED
+Rank 3 · Wayfarer · 1 hexes
+CHECK passives FK_Feature_BlessedLand FK_Feature_PeerlessHex FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Learn_evil FK_Path_Wayfarer
+QA level native=Wayfarer/3 loaded=Wayfarer/3 hexes=evil effects=11 actions=11 misses=0 assigned=true projections=0 mana=0.0 [annex dismiss douse evil hand lash off procession rain spear spear]
+PARTY 0.0m FKU_hand,FKU_rally,FKU_leshy,FKU_speech,FK_AURA_a85e35baae65,FK_ASSIGNED,FK_RESERVE
+Rank 4 · Wayfarer · 2 hexes
+CHECK passives FK_Feature_BlessedLand FK_Feature_PeerlessHex FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Learn_evil FK_Learn_servant FK_Path_Wayfarer
+QA level native=Wayfarer/4 loaded=Wayfarer/4 hexes=evil,servant effects=12 actions=13 misses=0 assigned=true projections=0 mana=0.0 [annex dismiss douse evil hand lamp lash lights off procession rain spear spear]
+PARTY 0.0m FKU_hand,FKU_rally,FKU_leshy,FKU_speech,FK_AURA_a85e35baae65,FK_ASSIGNED,FK_RESERVE
+Rank 5 · Wayfarer · 2 hexes
+CHECK passives FK_Feature_BlessedLand FK_Feature_PeerlessHex FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Learn_evil FK_Learn_servant FK_Path_Wayfarer
+QA level native=Wayfarer/5 loaded=Wayfarer/5 hexes=evil,servant effects=13 actions=15 misses=0 assigned=true projections=0 mana=0.0 [annex boots dismiss douse evil hand lamp lash lights off procession rain spear spear sprint]
+PARTY 0.0m FKU_hand,FKU_rally,FKU_leshy,FKU_speech,FK_ASSIGNED,FK_RESERVE,FK_AURA_6738b3ca7e34
+Rank 6 · Wayfarer · 2 hexes
+CHECK passives FK_Feature_BlessedLand FK_Feature_PeerlessHex FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Learn_evil FK_Learn_servant FK_Path_Wayfarer
+QA level native=Wayfarer/6 loaded=Wayfarer/6 hexes=evil,servant effects=13 actions=15 misses=0 assigned=true projections=0 mana=0.0 [annex boots dismiss douse evil hand lamp lash lights off procession rain spear spear sprint]
+PARTY 0.0m FKU_hand,FKU_rally,FKU_leshy,FKU_speech,FK_ASSIGNED,FK_RESERVE,FK_AURA_6738b3ca7e34
+Rank 7 · Wayfarer · 2 hexes
+CHECK passives FK_Feature_BindPeerlessHex FK_Feature_BlessedLand FK_Feature_PeerlessHex FK_Feature_RegalPresence FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Learn_evil FK_Learn_servant FK_Path_Wayfarer
+QA level native=Wayfarer/7 loaded=Wayfarer/7 hexes=evil,servant effects=14 actions=16 misses=0 assigned=true projections=0 mana=0.0 [annex boots dismiss douse evil hand lamp lash lights off procession rain regal spear spear sprint]
+PARTY 0.0m FKU_hand,FKU_rally,FKU_leshy,FKU_speech,FK_ASSIGNED,FK_RESERVE,FK_AURA_6738b3ca7e34
+Rank 8 · Wayfarer · 3 hexes
+CHECK passives FK_Feature_BindPeerlessHex FK_Feature_BlessedLand FK_Feature_PeerlessHex FK_Feature_RegalPresence FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Learn_evil FK_Learn_fortune FK_Learn_servant FK_Path_Wayfarer
+QA level native=Wayfarer/8 loaded=Wayfarer/8 hexes=evil,fortune,servant effects=16 actions=18 misses=0 assigned=true projections=0 mana=0.0 [annex boots dismiss douse evil fortune hand helm lamp lash lights off procession rain regal spear spear sprint]
+PARTY 0.0m FKU_hand,FKU_rally,FKU_leshy,FKU_speech,FK_ASSIGNED,FK_RESERVE,FK_AURA_6738b3ca7e34
+Rank 9 · Wayfarer · 3 hexes
+CHECK passives FK_Feature_BindPeerlessHex FK_Feature_BlessedLand FK_Feature_PeerlessHex FK_Feature_RegalPresence FK_Feature_RoyalAttendants FK_Feature_TheRealmExpands FK_Feature_Veilweaving FK_Learn_evil FK_Learn_fortune FK_Learn_servant FK_Path_Wayfarer
+QA level native=Wayfarer/9 loaded=Wayfarer/9 hexes=evil,fortune,servant effects=16 actions=19 misses=0 assigned=true projections=0 mana=0.0 [annex boots border dismiss douse evil fortune hand helm lamp lash lights off procession rain regal spear spear sprint]
+PARTY 0.0m FKU_hand,FKU_rally,FKU_leshy,FKU_speech,FK_ASSIGNED,FK_RESERVE,FK_AURA_02c4fe3f4d04
+Rank 10 · Wayfarer · 3 hexes
+CHECK passives FK_Feature_BindPeerlessHex FK_Feature_BlessedLand FK_Feature_PeerlessHex FK_Feature_RegalPresence FK_Feature_RoyalAttendants FK_Feature_TheRealmExpands FK_Feature_Veilweaving FK_Learn_evil FK_Learn_fortune FK_Learn_servant FK_Path_Wayfarer
+QA level native=Wayfarer/10 loaded=Wayfarer/10 hexes=evil,fortune,servant effects=16 actions=19 misses=0 assigned=true projections=0 mana=0.0 [annex boots border dismiss douse evil fortune hand helm lamp lash lights off procession rain regal spear spear sprint]
+PARTY 0.0m FKU_hand,FKU_rally,FKU_leshy,FKU_speech,FK_ASSIGNED,FK_RESERVE,FK_AURA_02c4fe3f4d04
+Rank 11 · Wayfarer · 3 hexes
+CHECK passives FK_Feature_BindPeerlessHex FK_Feature_BlessedLand FK_Feature_PeerlessHex FK_Feature_RegalPresence FK_Feature_RoyalAttendants FK_Feature_RoyalFeast FK_Feature_TheRealmExpands FK_Feature_Veilweaving FK_Learn_evil FK_Learn_fortune FK_Learn_servant FK_Path_Wayfarer
+QA level native=Wayfarer/11 loaded=Wayfarer/11 hexes=evil,fortune,servant effects=18 actions=21 misses=0 assigned=true projections=0 mana=0.0 [annex boots border dismiss douse earth evil feast fortune hand helm lamp lash lights off procession rain regal spear spear sprint]
+PARTY 0.0m FKU_hand,FKU_rally,FKU_leshy,FKU_speech,FK_ASSIGNED,FK_RESERVE,FK_AURA_02c4fe3f4d04
+Rank 12 · Wayfarer · 4 hexes
+CHECK passives FK_Feature_BindPeerlessHex FK_Feature_BlessedLand FK_Feature_PeerlessHex FK_Feature_RegalPresence FK_Feature_RoyalAttendants FK_Feature_RoyalFeast FK_Feature_TheRealmExpands FK_Feature_Veilweaving FK_Learn_castle FK_Learn_evil FK_Learn_fortune FK_Learn_servant FK_Path_Wayfarer
+QA level native=Wayfarer/12 loaded=Wayfarer/12 hexes=evil,fortune,servant,castle effects=19 actions=22 misses=0 assigned=true projections=0 mana=0.0 [annex boots border castle dismiss douse earth evil feast fortune hand helm lamp lash lights off procession rain regal spear spear sprint]
+PARTY 0.0m FKU_hand,FKU_rally,FKU_leshy,FKU_speech,FK_ASSIGNED,FK_RESERVE,FK_AURA_02c4fe3f4d04
+Rank 13 · Wayfarer · 4 hexes
+CHECK passives FK_Feature_BindPeerlessHex FK_Feature_BlessedLand FK_Feature_PeerlessHex FK_Feature_RegalPresence FK_Feature_RoyalAttendants FK_Feature_RoyalFeast FK_Feature_TheRealmExpands FK_Feature_Veilweaving FK_Learn_castle FK_Learn_evil FK_Learn_fortune FK_Learn_servant FK_Path_Wayfarer
+QA level native=Wayfarer/13 loaded=Wayfarer/13 hexes=evil,fortune,servant,castle effects=19 actions=22 misses=0 assigned=true projections=0 mana=0.0 [annex boots border castle dismiss douse earth evil feast fortune hand helm lamp lash lights off procession rain regal spear spear sprint]
+PARTY 0.0m FKU_hand,FKU_rally,FKU_leshy,FKU_speech,FK_ASSIGNED,FK_RESERVE,FK_AURA_74fd4c2da5a0
+Rank 14 · Wayfarer · 4 hexes
+CHECK passives FK_Feature_BindPeerlessHex FK_Feature_BlessedLand FK_Feature_PeerlessHex FK_Feature_RegalPresence FK_Feature_RoyalAttendants FK_Feature_RoyalFeast FK_Feature_TheRealmExpands FK_Feature_Veilweaving FK_Learn_castle FK_Learn_evil FK_Learn_fortune FK_Learn_servant FK_Path_Wayfarer
+QA level native=Wayfarer/14 loaded=Wayfarer/14 hexes=evil,fortune,servant,castle effects=20 actions=23 misses=0 assigned=true projections=0 mana=0.0 [annex boots border brooch castle dismiss douse earth evil feast fortune hand helm lamp lash lights off procession rain regal spear spear sprint]
+PARTY 0.0m FKU_hand,FKU_rally,FKU_leshy,FKU_speech,FK_ASSIGNED,FK_RESERVE,FK_AURA_74fd4c2da5a0
+Rank 15 · Wayfarer · 4 hexes
+CHECK passives FK_Feature_BindPeerlessHex FK_Feature_BlessedLand FK_Feature_PeerlessHex FK_Feature_RegalPresence FK_Feature_RoyalAttendants FK_Feature_RoyalFeast FK_Feature_TheRealmExpands FK_Feature_TwinVoice FK_Feature_Veilweaving FK_Learn_castle FK_Learn_evil FK_Learn_fortune FK_Learn_servant FK_Path_Wayfarer
+QA level native=Wayfarer/15 loaded=Wayfarer/15 hexes=evil,fortune,servant,castle effects=20 actions=23 misses=0 assigned=true projections=0 mana=0.0 [annex boots border brooch castle dismiss douse earth evil feast fortune hand helm lamp lash lights off procession rain regal spear spear sprint]
+PARTY 0.0m FKU_hand,FKU_rally,FKU_leshy,FKU_speech,FK_ASSIGNED,FK_RESERVE,FK_AURA_74fd4c2da5a0
+Rank 16 · Wayfarer · 5 hexes
+CHECK passives FK_Feature_BindPeerlessHex FK_Feature_BlessedLand FK_Feature_PeerlessHex FK_Feature_RegalPresence FK_Feature_RoyalAttendants FK_Feature_RoyalFeast FK_Feature_TheRealmExpands FK_Feature_TwinVoice FK_Feature_Veilweaving FK_Learn_castle FK_Learn_evil FK_Learn_fortune FK_Learn_misfortune FK_Learn_servant FK_Path_Wayfarer
+QA level native=Wayfarer/16 loaded=Wayfarer/16 hexes=evil,fortune,misfortune,servant,castle effects=21 actions=24 misses=0 assigned=true projections=0 mana=0.0 [annex boots border brooch castle dismiss douse earth evil feast fortune hand helm lamp lash lights misfortune off procession rain regal spear spear sprint]
+PARTY 0.0m FKU_hand,FKU_rally,FKU_leshy,FKU_speech,FK_ASSIGNED,FK_RESERVE,FK_AURA_74fd4c2da5a0
+Rank 17 · Wayfarer · 5 hexes
+CHECK passives FK_Feature_BindPeerlessHex FK_Feature_BlessedLand FK_Feature_FarReaches FK_Feature_PeerlessHex FK_Feature_RegalPresence FK_Feature_RoyalAttendants FK_Feature_RoyalFeast FK_Feature_TheRealmExpands FK_Feature_TwinVoice FK_Feature_Veilweaving FK_Learn_castle FK_Learn_evil FK_Learn_fortune FK_Learn_misfortune FK_Learn_servant FK_Path_Wayfarer
+QA level native=Wayfarer/17 loaded=Wayfarer/17 hexes=evil,fortune,misfortune,servant,castle effects=22 actions=25 misses=0 assigned=true projections=0 mana=0.0 [annex boots border brooch castle dismiss douse earth evil eye feast fortune hand helm lamp lash lights misfortune off procession rain regal spear spear sprint]
+PARTY 0.0m FKU_hand,FKU_rally,FKU_leshy,FKU_speech,FK_ASSIGNED,FK_RESERVE,FK_AURA_e8a5bc357e38
+Rank 18 · Wayfarer · 5 hexes
+CHECK passives FK_Feature_BindPeerlessHex FK_Feature_BlessedLand FK_Feature_FarReaches FK_Feature_PeerlessHex FK_Feature_RegalPresence FK_Feature_RoyalAttendants FK_Feature_RoyalFeast FK_Feature_TheRealmExpands FK_Feature_TwinVoice FK_Feature_Veilweaving FK_Learn_castle FK_Learn_evil FK_Learn_fortune FK_Learn_misfortune FK_Learn_servant FK_Path_Wayfarer
+QA level native=Wayfarer/18 loaded=Wayfarer/18 hexes=evil,fortune,misfortune,servant,castle effects=22 actions=25 misses=0 assigned=true projections=0 mana=0.0 [annex boots border brooch castle dismiss douse earth evil eye feast fortune hand helm lamp lash lights misfortune off procession rain regal spear spear sprint]
+PARTY 0.0m FKU_hand,FKU_rally,FKU_leshy,FKU_speech,FK_ASSIGNED,FK_RESERVE,FK_AURA_e8a5bc357e38
+Rank 19 · Wayfarer · 5 hexes
+CHECK passives FK_Feature_BindPeerlessHex FK_Feature_BlessedLand FK_Feature_FarReaches FK_Feature_PeerlessHex FK_Feature_RegalPresence FK_Feature_RoyalAttendants FK_Feature_RoyalFeast FK_Feature_TheRealmExpands FK_Feature_TwinVoice FK_Feature_Veilweaving FK_Learn_castle FK_Learn_evil FK_Learn_fortune FK_Learn_misfortune FK_Learn_servant FK_Path_Wayfarer
+QA level native=Wayfarer/19 loaded=Wayfarer/19 hexes=evil,fortune,misfortune,servant,castle effects=22 actions=25 misses=0 assigned=true projections=0 mana=0.0 [annex boots border brooch castle dismiss douse earth evil eye feast fortune hand helm lamp lash lights misfortune off procession rain regal spear spear sprint]
+PARTY 0.0m FKU_hand,FKU_rally,FKU_leshy,FKU_speech,FK_ASSIGNED,FK_RESERVE,FK_AURA_e8a5bc357e38
+Rank 20 · Wayfarer · 6 hexes
+CHECK passives FK_Feature_BindPeerlessHex FK_Feature_BlessedLand FK_Feature_FarReaches FK_Feature_PeerlessHex FK_Feature_RegalPresence FK_Feature_RoyalAttendants FK_Feature_RoyalFeast FK_Feature_TheRealmExpands FK_Feature_TwinVoice FK_Feature_Veilweaving FK_Learn_castle FK_Learn_dominion FK_Learn_evil FK_Learn_fortune FK_Learn_misfortune FK_Learn_servant FK_Path_Wayfarer
+QA level native=Wayfarer/20 loaded=Wayfarer/20 hexes=evil,fortune,misfortune,servant,castle,dominion effects=24 actions=28 misses=0 assigned=true projections=0 mana=0.0 [annex boots border brooch castle collar collar dismiss dominion douse earth evil eye feast fortune hand helm lamp lash lights misfortune off procession rain regal spear spear sprint]
+PARTY 0.0m FKU_hand,FKU_rally,FKU_leshy,FKU_speech,FK_ASSIGNED,FK_RESERVE,FK_AURA_e8a5bc357e38
+CAST Shout_FKX_feast_5ce03581f26c
+CHECK passives FK_Feature_BindPeerlessHex FK_Feature_BlessedLand FK_Feature_FarReaches FK_Feature_PeerlessHex FK_Feature_RegalPresence FK_Feature_RoyalAttendants FK_Feature_RoyalFeast FK_Feature_TheRealmExpands FK_Feature_TwinVoice FK_Feature_Veilweaving FK_Learn_castle FK_Learn_dominion FK_Learn_evil FK_Learn_fortune FK_Learn_misfortune FK_Learn_servant FK_Path_Wayfarer
+QA cast native=Wayfarer/20 loaded=Wayfarer/20 hexes=evil,fortune,misfortune,servant,castle,dominion effects=24 actions=28 misses=0 assigned=true projections=0 mana=0.0 [annex boots border brooch castle collar collar dismiss dominion douse earth evil eye feast fortune hand helm lamp lash lights misfortune off procession rain regal spear spear sprint]
+PARTY 0.0m FKU_hand,FKU_rally,FKU_leshy,FKU_speech,FK_ASSIGNED,FK_RESERVE,FK_AURA_e8a5bc357e38,HEROES_FEAST,FKU_feast
+CAST Shout_FK_HoldCourt
+CHECK passives FK_Feature_BindPeerlessHex FK_Feature_BlessedLand FK_Feature_FarReaches FK_Feature_PeerlessHex FK_Feature_RegalPresence FK_Feature_RoyalAttendants FK_Feature_RoyalFeast FK_Feature_TheRealmExpands FK_Feature_TwinVoice FK_Feature_Veilweaving FK_Learn_castle FK_Learn_dominion FK_Learn_evil FK_Learn_fortune FK_Learn_misfortune FK_Learn_servant FK_Path_Wayfarer
+QA cast native=Wayfarer/20 loaded=Wayfarer/20 hexes=evil,fortune,misfortune,servant,castle,dominion effects=24 actions=28 misses=0 assigned=true projections=0 mana=0.0 [annex boots border brooch castle collar collar dismiss dominion douse earth evil eye feast fortune hand helm lamp lash lights misfortune off procession rain regal spear spear sprint]
+PARTY 0.0m FKU_hand,FKU_rally,FKU_leshy,FKU_speech,FK_ASSIGNED,FK_RESERVE,FK_AURA_e8a5bc357e38,HEROES_FEAST,FKU_feast
+Committed Wayfarer 20 free free 10
+CAST Shout_FKX_procession_5999df71eee5
+ON OTHER FK_RETAINER ally 0
+ON OTHER FK_RETAINER ally 0
+ON OTHER FK_RETAINER ally 0
+ON OTHER FK_RETAINER ally 0
+ON OTHER FK_RETAINER ally 0
+ON OTHER FK_RETAINER ally 0
+CHECK passives FK_Feature_BindPeerlessHex FK_Feature_BlessedLand FK_Feature_FarReaches FK_Feature_PeerlessHex FK_Feature_RegalPresence FK_Feature_RoyalAttendants FK_Feature_RoyalFeast FK_Feature_TheRealmExpands FK_Feature_TwinVoice FK_Feature_Veilweaving FK_Learn_castle FK_Learn_dominion FK_Learn_evil FK_Learn_fortune FK_Learn_misfortune FK_Learn_servant FK_Path_Wayfarer
+QA cast native=Wayfarer/20 loaded=Wayfarer/20 hexes=evil,fortune,misfortune,servant,castle,dominion effects=24 actions=28 misses=0 assigned=true projections=6 mana=0.0 [annex boots border brooch castle collar collar dismiss dominion douse earth evil eye feast fortune hand helm lamp lash lights misfortune off procession rain regal spear spear sprint]
+PARTY 0.0m FKU_hand,FKU_rally,FKU_leshy,FKU_speech,FK_ASSIGNED,FK_RESERVE,FK_AURA_e8a5bc357e38,HEROES_FEAST,FKU_feast,FK_PROCESSION

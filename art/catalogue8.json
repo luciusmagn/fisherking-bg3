@@ -1,0 +1,82 @@
+{
+  "order": {
+    "Sheet8": [
+      "thoughtLaughter",
+      "thoughtHalt",
+      "thoughtWhispers",
+      "thoughtHealing",
+      "thoughtHold",
+      "thoughtMadness",
+      "thoughtBlind",
+      "thoughtInvisible",
+      "thoughtCurse",
+      "thoughtSlow",
+      "thoughtConfuse",
+      "thoughtKiller",
+      "thoughtBanish",
+      "thoughtSphere",
+      "thoughtDominate",
+      "thoughtMonster"
+    ],
+    "Sheet9": [
+      "thoughtDance",
+      "thoughtStone",
+      "thoughtApproach",
+      "thoughtFlee",
+      "thoughtDrop",
+      "thoughtGrovel",
+      "thoughtHeroism",
+      "thoughtDuel",
+      "thoughtCalm",
+      "thoughtForce",
+      "thoughtSilence",
+      "thoughtPattern",
+      "speechWild",
+      "mulch",
+      "lendLeaf",
+      "householdCall"
+    ],
+    "Sheet10": [
+      "aim",
+      "shieldWall",
+      "arsenal",
+      "advance",
+      "firstWatch",
+      "reprisal",
+      "standFirm",
+      "unbroken",
+      "bellow",
+      "ironDrill",
+      "spur",
+      "focus",
+      "strikeFear",
+      "rally",
+      "freeShout",
+      "giveGround"
+    ],
+    "Sheet11": [
+      "bindHands",
+      "bindFeet",
+      "bindHead",
+      "bindWrist",
+      "bindShoulders",
+      "bindHeadband",
+      "bindNeck",
+      "bindBelt",
+      "bindChest",
+      "bindBody",
+      "bindVoice",
+      "essence",
+      "auraLower",
+      "auraRaise",
+      "landGood",
+      "landBad"
+    ]
+  },
+  "prompts": {
+    "Sheet8": "Row 1: a laughing violet theatrical mask with gold tear drops, red upright commanding palm stopping a golden beam, a purple ear pierced by jagged pink sound waves, sapphire mouth exhaling a gold healing cross. Row 2: human silhouette locked inside crossed violet shackles, crooked cracked ruby crown sprouting purple flames, a pale closed eye sewn with black threads, a ghostly cyan hood fading into motes. Row 3: bent obsidian sword strangled with red thorns, hourglass dripping blue sand, two purple profiles facing away tangled in gold spirals, violet fanged nightmare phantom with claws. Row 4: a white figure banished through a purple torn portal, a small kneeling golden figure enclosed by a blue glass bubble, gold strings controlling a lavender profile, a chained purple snarling dragon head.",
+    "Sheet9": "Row 1: a pair of emerald dancing shoes with music notes, grey face crumbling into grey stone cubes, a beckoning red finger pulling a yellow wisp, a fleeing violet figure trailing red speed marks. Row 2: a red open hand letting go of a steel dagger, a lavender kneeling figure head bowed under a gold ray, a gold helm with long streaming red plume, two crossed red dueling sabres joined by a golden link. Row 3: a silver dove with pale turquoise wings, a purple spectral fist emerging from mist, an iron finger over silver closed lips, a hypnotic spiral of concentric pink and cyan diamonds. Row 4: a fox and a bird with golden sound waves between them, a cupped hand holding dark soil and a bright green shoot, a golden hand offering one green leaf, a ringing golden handbell with two turquoise wisps.",
+    "Sheet10": "Row 1: a steel arrow piercing a golden bullseye, three interlocking blue and gold shields, red axe crossed with a sword and a spear, a golden boot sprinting with red motion lines. Row 2: a golden rising sun behind a red watchtower, an orange boomerang blade slicing back, two greaves rooted into broken stone, a shining golden lion face breaking an iron chain. Row 3: red shouting profile blasting orange waves, a sword bouncing off a grey breastplate, a brass riding spur with a red star shaped wheel, a blue open eye above crossed steel blades. Row 4: a crimson gladiator helmet radiating dread, a golden raised fist clutching a red pennant, a silver horn scattering floating golden sparks, a heavy iron boot shoved back by purple gusts.",
+    "Sheet11": "Row 1: two joined open hands marked with cyan glowing knots, a pair of boots linked by a teal rune chain, a gold and turquoise diadem on a white head, an upraised silver gauntlet with a turquoise glowing bracelet. Row 2: pair of silver pauldrons connected by cyan arcs, an ivory headband with a glowing third eye, blue pendant glowing at throat on a silver bust, gold belt with cyan knot buckle. Row 3: a bright turquoise star over silver ribs, a whole standing turquoise human silhouette with gold joints, a teal singing mouth with golden vibrating strings, three suspended golden drops over a turquoise pool. Row 4: a gold sun sinking beneath a teal down arrow, an orange sun rising above two green hills with up arrow, a bright green flowering tree with golden roots, a black dead tree dripping red sap."
+  }
+}

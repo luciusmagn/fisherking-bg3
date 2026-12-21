@@ -1,0 +1,674 @@
+[
+  {
+    "name": "FK_LivingCourt_DGB_F",
+    "points": 3019,
+    "inside": 0,
+    "minMm": 25.65
+  },
+  {
+    "name": "FK_SilverTongue_DGB_F",
+    "points": 3019,
+    "inside": 0,
+    "minMm": 25.65
+  },
+  {
+    "name": "FK_GoldenHerald_DGB_F",
+    "points": 3019,
+    "inside": 0,
+    "minMm": 25.65
+  },
+  {
+    "name": "FK_MayRevel_DGB_F",
+    "points": 3019,
+    "inside": 0,
+    "minMm": 25.65
+  },
+  {
+    "name": "FK_HighJustice_DGB_F",
+    "points": 3018,
+    "inside": 0,
+    "minMm": 12.42
+  },
+  {
+    "name": "FK_FirstCall_DGB_F",
+    "points": 3019,
+    "inside": 0,
+    "minMm": 30.65
+  },
+  {
+    "name": "FK_Hedgewalker_DGB_F",
+    "points": 3019,
+    "inside": 0,
+    "minMm": 30.65
+  },
+  {
+    "name": "FK_Turnkey_DGB_F",
+    "points": 3018,
+    "inside": 0,
+    "minMm": 30.65
+  },
+  {
+    "name": "FK_LivingCourt_DGB_M",
+    "points": 2968,
+    "inside": 0,
+    "minMm": 27.96
+  },
+  {
+    "name": "FK_SilverTongue_DGB_M",
+    "points": 2968,
+    "inside": 0,
+    "minMm": 27.96
+  },
+  {
+    "name": "FK_GoldenHerald_DGB_M",
+    "points": 2968,
+    "inside": 0,
+    "minMm": 27.96
+  },
+  {
+    "name": "FK_MayRevel_DGB_M",
+    "points": 2968,
+    "inside": 0,
+    "minMm": 27.96
+  },
+  {
+    "name": "FK_HighJustice_DGB_M",
+    "points": 2967,
+    "inside": 0,
+    "minMm": 13.19
+  },
+  {
+    "name": "FK_FirstCall_DGB_M",
+    "points": 2968,
+    "inside": 0,
+    "minMm": 33.36
+  },
+  {
+    "name": "FK_Hedgewalker_DGB_M",
+    "points": 2968,
+    "inside": 0,
+    "minMm": 33.36
+  },
+  {
+    "name": "FK_Turnkey_DGB_M",
+    "points": 2967,
+    "inside": 0,
+    "minMm": 33.36
+  },
+  {
+    "name": "FK_LivingCourt_DWR_F",
+    "points": 3279,
+    "inside": 0,
+    "minMm": 18.57
+  },
+  {
+    "name": "FK_SilverTongue_DWR_F",
+    "points": 3279,
+    "inside": 0,
+    "minMm": 18.57
+  },
+  {
+    "name": "FK_GoldenHerald_DWR_F",
+    "points": 3279,
+    "inside": 0,
+    "minMm": 18.57
+  },
+  {
+    "name": "FK_MayRevel_DWR_F",
+    "points": 3279,
+    "inside": 0,
+    "minMm": 18.57
+  },
+  {
+    "name": "FK_HighJustice_DWR_F",
+    "points": 3279,
+    "inside": 0,
+    "minMm": 8.77
+  },
+  {
+    "name": "FK_FirstCall_DWR_F",
+    "points": 3279,
+    "inside": 0,
+    "minMm": 21.72
+  },
+  {
+    "name": "FK_Hedgewalker_DWR_F",
+    "points": 3279,
+    "inside": 0,
+    "minMm": 21.72
+  },
+  {
+    "name": "FK_Turnkey_DWR_F",
+    "points": 3279,
+    "inside": 0,
+    "minMm": 21.72
+  },
+  {
+    "name": "FK_LivingCourt_DWR_M",
+    "points": 3635,
+    "inside": 0,
+    "minMm": 32.27
+  },
+  {
+    "name": "FK_SilverTongue_DWR_M",
+    "points": 3635,
+    "inside": 0,
+    "minMm": 32.27
+  },
+  {
+    "name": "FK_GoldenHerald_DWR_M",
+    "points": 3635,
+    "inside": 0,
+    "minMm": 32.27
+  },
+  {
+    "name": "FK_MayRevel_DWR_M",
+    "points": 3635,
+    "inside": 0,
+    "minMm": 32.27
+  },
+  {
+    "name": "FK_HighJustice_DWR_M",
+    "points": 3632,
+    "inside": 0,
+    "minMm": 24.16
+  },
+  {
+    "name": "FK_FirstCall_DWR_M",
+    "points": 3635,
+    "inside": 0,
+    "minMm": 35.79
+  },
+  {
+    "name": "FK_Hedgewalker_DWR_M",
+    "points": 3635,
+    "inside": 0,
+    "minMm": 35.79
+  },
+  {
+    "name": "FK_Turnkey_DWR_M",
+    "points": 3632,
+    "inside": 0,
+    "minMm": 35.79
+  },
+  {
+    "name": "FK_LivingCourt_GNO_F",
+    "points": 3107,
+    "inside": 0,
+    "minMm": 17.28
+  },
+  {
+    "name": "FK_SilverTongue_GNO_F",
+    "points": 3107,
+    "inside": 0,
+    "minMm": 17.28
+  },
+  {
+    "name": "FK_GoldenHerald_GNO_F",
+    "points": 3107,
+    "inside": 0,
+    "minMm": 17.28
+  },
+  {
+    "name": "FK_MayRevel_GNO_F",
+    "points": 3107,
+    "inside": 0,
+    "minMm": 17.28
+  },
+  {
+    "name": "FK_HighJustice_GNO_F",
+    "points": 3107,
+    "inside": 0,
+    "minMm": 8.67
+  },
+  {
+    "name": "FK_FirstCall_GNO_F",
+    "points": 3107,
+    "inside": 0,
+    "minMm": 20.17
+  },
+  {
+    "name": "FK_Hedgewalker_GNO_F",
+    "points": 3107,
+    "inside": 0,
+    "minMm": 20.17
+  },
+  {
+    "name": "FK_Turnkey_GNO_F",
+    "points": 3107,
+    "inside": 0,
+    "minMm": 20.17
+  },
+  {
+    "name": "FK_LivingCourt_GNO_M",
+    "points": 3138,
+    "inside": 0,
+    "minMm": 22.63
+  },
+  {
+    "name": "FK_SilverTongue_GNO_M",
+    "points": 3138,
+    "inside": 0,
+    "minMm": 22.63
+  },
+  {
+    "name": "FK_GoldenHerald_GNO_M",
+    "points": 3138,
+    "inside": 0,
+    "minMm": 22.63
+  },
+  {
+    "name": "FK_MayRevel_GNO_M",
+    "points": 3138,
+    "inside": 0,
+    "minMm": 22.63
+  },
+  {
+    "name": "FK_HighJustice_GNO_M",
+    "points": 3138,
+    "inside": 0,
+    "minMm": 14.92
+  },
+  {
+    "name": "FK_FirstCall_GNO_M",
+    "points": 3138,
+    "inside": 0,
+    "minMm": 25.55
+  },
+  {
+    "name": "FK_Hedgewalker_GNO_M",
+    "points": 3138,
+    "inside": 0,
+    "minMm": 25.55
+  },
+  {
+    "name": "FK_Turnkey_GNO_M",
+    "points": 3138,
+    "inside": 0,
+    "minMm": 25.55
+  },
+  {
+    "name": "FK_LivingCourt_GTY_F",
+    "points": 2679,
+    "inside": 0,
+    "minMm": 18.27
+  },
+  {
+    "name": "FK_SilverTongue_GTY_F",
+    "points": 2679,
+    "inside": 0,
+    "minMm": 18.27
+  },
+  {
+    "name": "FK_GoldenHerald_GTY_F",
+    "points": 2679,
+    "inside": 0,
+    "minMm": 18.27
+  },
+  {
+    "name": "FK_MayRevel_GTY_F",
+    "points": 2679,
+    "inside": 0,
+    "minMm": 18.27
+  },
+  {
+    "name": "FK_HighJustice_GTY_F",
+    "points": 2679,
+    "inside": 0,
+    "minMm": 7.14
+  },
+  {
+    "name": "FK_FirstCall_GTY_F",
+    "points": 2679,
+    "inside": 0,
+    "minMm": 22.11
+  },
+  {
+    "name": "FK_Hedgewalker_GTY_F",
+    "points": 2679,
+    "inside": 0,
+    "minMm": 22.11
+  },
+  {
+    "name": "FK_Turnkey_GTY_F",
+    "points": 2679,
+    "inside": 0,
+    "minMm": 22.11
+  },
+  {
+    "name": "FK_LivingCourt_GTY_M",
+    "points": 2586,
+    "inside": 0,
+    "minMm": 16.97
+  },
+  {
+    "name": "FK_SilverTongue_GTY_M",
+    "points": 2586,
+    "inside": 0,
+    "minMm": 16.97
+  },
+  {
+    "name": "FK_GoldenHerald_GTY_M",
+    "points": 2586,
+    "inside": 0,
+    "minMm": 16.97
+  },
+  {
+    "name": "FK_MayRevel_GTY_M",
+    "points": 2586,
+    "inside": 0,
+    "minMm": 16.97
+  },
+  {
+    "name": "FK_HighJustice_GTY_M",
+    "points": 2584,
+    "inside": 0,
+    "minMm": 6.62
+  },
+  {
+    "name": "FK_FirstCall_GTY_M",
+    "points": 2586,
+    "inside": 0,
+    "minMm": 21.09
+  },
+  {
+    "name": "FK_Hedgewalker_GTY_M",
+    "points": 2586,
+    "inside": 0,
+    "minMm": 21.09
+  },
+  {
+    "name": "FK_Turnkey_GTY_M",
+    "points": 2584,
+    "inside": 0,
+    "minMm": 21.09
+  },
+  {
+    "name": "FK_LivingCourt_HFL_F",
+    "points": 3144,
+    "inside": 0,
+    "minMm": 21.29
+  },
+  {
+    "name": "FK_SilverTongue_HFL_F",
+    "points": 3144,
+    "inside": 0,
+    "minMm": 21.29
+  },
+  {
+    "name": "FK_GoldenHerald_HFL_F",
+    "points": 3144,
+    "inside": 0,
+    "minMm": 21.29
+  },
+  {
+    "name": "FK_MayRevel_HFL_F",
+    "points": 3144,
+    "inside": 0,
+    "minMm": 21.29
+  },
+  {
+    "name": "FK_HighJustice_HFL_F",
+    "points": 3144,
+    "inside": 0,
+    "minMm": 12.49
+  },
+  {
+    "name": "FK_FirstCall_HFL_F",
+    "points": 3144,
+    "inside": 0,
+    "minMm": 24.48
+  },
+  {
+    "name": "FK_Hedgewalker_HFL_F",
+    "points": 3144,
+    "inside": 0,
+    "minMm": 24.48
+  },
+  {
+    "name": "FK_Turnkey_HFL_F",
+    "points": 3144,
+    "inside": 0,
+    "minMm": 24.48
+  },
+  {
+    "name": "FK_LivingCourt_HFL_M",
+    "points": 3320,
+    "inside": 0,
+    "minMm": 29.48
+  },
+  {
+    "name": "FK_SilverTongue_HFL_M",
+    "points": 3320,
+    "inside": 0,
+    "minMm": 29.48
+  },
+  {
+    "name": "FK_GoldenHerald_HFL_M",
+    "points": 3320,
+    "inside": 0,
+    "minMm": 29.48
+  },
+  {
+    "name": "FK_MayRevel_HFL_M",
+    "points": 3320,
+    "inside": 0,
+    "minMm": 29.48
+  },
+  {
+    "name": "FK_HighJustice_HFL_M",
+    "points": 3318,
+    "inside": 0,
+    "minMm": 21.73
+  },
+  {
+    "name": "FK_FirstCall_HFL_M",
+    "points": 3320,
+    "inside": 0,
+    "minMm": 32.64
+  },
+  {
+    "name": "FK_Hedgewalker_HFL_M",
+    "points": 3320,
+    "inside": 0,
+    "minMm": 32.64
+  },
+  {
+    "name": "FK_Turnkey_HFL_M",
+    "points": 3318,
+    "inside": 0,
+    "minMm": 32.64
+  },
+  {
+    "name": "FK_LivingCourt_HUM_F",
+    "points": 2699,
+    "inside": 0,
+    "minMm": 18.81
+  },
+  {
+    "name": "FK_SilverTongue_HUM_F",
+    "points": 2699,
+    "inside": 0,
+    "minMm": 18.81
+  },
+  {
+    "name": "FK_GoldenHerald_HUM_F",
+    "points": 2699,
+    "inside": 0,
+    "minMm": 18.81
+  },
+  {
+    "name": "FK_MayRevel_HUM_F",
+    "points": 2699,
+    "inside": 0,
+    "minMm": 18.81
+  },
+  {
+    "name": "FK_HighJustice_HUM_F",
+    "points": 2699,
+    "inside": 0,
+    "minMm": 8.51
+  },
+  {
+    "name": "FK_FirstCall_HUM_F",
+    "points": 2699,
+    "inside": 0,
+    "minMm": 22.18
+  },
+  {
+    "name": "FK_Hedgewalker_HUM_F",
+    "points": 2699,
+    "inside": 0,
+    "minMm": 22.18
+  },
+  {
+    "name": "FK_Turnkey_HUM_F",
+    "points": 2699,
+    "inside": 0,
+    "minMm": 22.18
+  },
+  {
+    "name": "FK_LivingCourt_HUM_FS",
+    "points": 2979,
+    "inside": 0,
+    "minMm": 20.78
+  },
+  {
+    "name": "FK_SilverTongue_HUM_FS",
+    "points": 2979,
+    "inside": 0,
+    "minMm": 20.78
+  },
+  {
+    "name": "FK_GoldenHerald_HUM_FS",
+    "points": 2979,
+    "inside": 0,
+    "minMm": 20.78
+  },
+  {
+    "name": "FK_MayRevel_HUM_FS",
+    "points": 2979,
+    "inside": 0,
+    "minMm": 20.78
+  },
+  {
+    "name": "FK_HighJustice_HUM_FS",
+    "points": 2976,
+    "inside": 0,
+    "minMm": 10.2
+  },
+  {
+    "name": "FK_FirstCall_HUM_FS",
+    "points": 2979,
+    "inside": 0,
+    "minMm": 24.65
+  },
+  {
+    "name": "FK_Hedgewalker_HUM_FS",
+    "points": 2979,
+    "inside": 0,
+    "minMm": 24.65
+  },
+  {
+    "name": "FK_Turnkey_HUM_FS",
+    "points": 2976,
+    "inside": 0,
+    "minMm": 24.65
+  },
+  {
+    "name": "FK_LivingCourt_HUM_M",
+    "points": 2854,
+    "inside": 0,
+    "minMm": 23.65
+  },
+  {
+    "name": "FK_SilverTongue_HUM_M",
+    "points": 2854,
+    "inside": 0,
+    "minMm": 23.65
+  },
+  {
+    "name": "FK_GoldenHerald_HUM_M",
+    "points": 2854,
+    "inside": 0,
+    "minMm": 23.65
+  },
+  {
+    "name": "FK_MayRevel_HUM_M",
+    "points": 2854,
+    "inside": 0,
+    "minMm": 23.65
+  },
+  {
+    "name": "FK_HighJustice_HUM_M",
+    "points": 2854,
+    "inside": 0,
+    "minMm": 13.7
+  },
+  {
+    "name": "FK_FirstCall_HUM_M",
+    "points": 2854,
+    "inside": 0,
+    "minMm": 27.33
+  },
+  {
+    "name": "FK_Hedgewalker_HUM_M",
+    "points": 2854,
+    "inside": 0,
+    "minMm": 27.33
+  },
+  {
+    "name": "FK_Turnkey_HUM_M",
+    "points": 2854,
+    "inside": 0,
+    "minMm": 27.33
+  },
+  {
+    "name": "FK_LivingCourt_HUM_MS",
+    "points": 2942,
+    "inside": 0,
+    "minMm": 21.93
+  },
+  {
+    "name": "FK_SilverTongue_HUM_MS",
+    "points": 2942,
+    "inside": 0,
+    "minMm": 21.93
+  },
+  {
+    "name": "FK_GoldenHerald_HUM_MS",
+    "points": 2942,
+    "inside": 0,
+    "minMm": 21.93
+  },
+  {
+    "name": "FK_MayRevel_HUM_MS",
+    "points": 2942,
+    "inside": 0,
+    "minMm": 21.93
+  },
+  {
+    "name": "FK_HighJustice_HUM_MS",
+    "points": 2939,
+    "inside": 0,
+    "minMm": 10.13
+  },
+  {
+    "name": "FK_FirstCall_HUM_MS",
+    "points": 2942,
+    "inside": 0,
+    "minMm": 26.06
+  },
+  {
+    "name": "FK_Hedgewalker_HUM_MS",
+    "points": 2942,
+    "inside": 0,
+    "minMm": 26.06
+  },
+  {
+    "name": "FK_Turnkey_HUM_MS",
+    "points": 2939,
+    "inside": 0,
+    "minMm": 26.06
+  }
+]

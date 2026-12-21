@@ -1,0 +1,475 @@
+QA ready 1 race Elf_HighElf
+CHECK passives FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA initial native=Wayfarer/1 loaded=Wayfarer/1 hexes= effects=8 actions=8 misses=0 assigned=true projections=0 mana=0.0 [annex dismiss douse lash off procession rain steward]
+PARTY 0.0m FK_AURA_a85e35baae65,FK_ASSIGNED
+QA fixture native=Wayfarer/1 loaded=Wayfarer/1 hexes= effects=8 actions=8 misses=0 assigned=true projections=0 mana=0.0 [annex dismiss douse lash off procession rain steward]
+PARTY 0.0m FK_AURA_a85e35baae65,FK_ASSIGNED
+QA fixture native=Wayfarer/1 loaded=Wayfarer/3 hexes=evil effects=10 actions=9 misses=0 assigned=true projections=0 mana=0.0 [annex dismiss evil lamp lash lights off procession steward]
+PARTY 0.0m FK_AURA_a85e35baae65,FK_ASSIGNED,FK_RESERVE
+QA fixture native=Wayfarer/1 loaded=Wayfarer/9 hexes=evil,heal,ward effects=16 actions=18 misses=0 assigned=true projections=0 mana=0.0 [annex boots border dismiss evil heal helm lash mend off procession regal spear spear sprint steward valet ward]
+PARTY 0.0m FK_ASSIGNED,FK_RESERVE,FK_AURA_72b7916178cb
+QA fixture native=Wayfarer/1 loaded=Wayfarer/12 hexes=evil,heal,ward,castle effects=19 actions=21 misses=0 assigned=true projections=0 mana=0.0 [annex boots border castle dismiss earth evil feast groom heal helm lash off procession regal spear spear sprint steward stride ward]
+PARTY 0.0m FK_ASSIGNED,FK_RESERVE,FK_AURA_02c4fe3f4d04
+QA fixture native=Wayfarer/1 loaded=Wayfarer/20 hexes=evil,heal,ward,castle,slumber,mien effects=24 actions=27 misses=0 assigned=true projections=0 mana=0.0 [annex boots border brooch castle collar collar dismiss earth evil eye feast heal helm hound lash mien mindlink off page procession regal slumber sprint steward war ward]
+PARTY 0.0m FK_ASSIGNED,FK_RESERVE,FK_AURA_e8a5bc357e38
+QA fixture native=Wayfarer/1 loaded=Enthraller/1 hexes= effects=9 actions=8 misses=0 assigned=true projections=0 mana=3.0 [charm dismiss douse lash off procession rain steward]
+PARTY 0.0m FK_ASSIGNED,FK_AURA_89e6493f7669,FK_INFLUENCE_3
+QA fixture native=Wayfarer/1 loaded=Enthraller/3 hexes=evil effects=12 actions=10 misses=0 assigned=true projections=0 mana=3.0 [charm dismiss evil lamp lash lights mass off procession steward]
+PARTY 0.0m FK_ASSIGNED,FK_AURA_89e6493f7669,FK_INFLUENCE_3,FK_RESERVE
+QA fixture native=Wayfarer/1 loaded=Enthraller/9 hexes=evil,heal,ward effects=15 actions=13 misses=0 assigned=true projections=0 mana=3.0 [charm dismiss evil heal lash mass mend off procession regal steward valet ward]
+PARTY 0.0m FK_ASSIGNED,FK_INFLUENCE_3,FK_RESERVE,FK_AURA_7aa380351877
+QA fixture native=Wayfarer/1 loaded=Enthraller/12 hexes=evil,heal,ward,castle effects=17 actions=15 misses=0 assigned=true projections=0 mana=3.0 [castle charm dismiss evil feast groom heal lash mass off procession regal steward stride ward]
+PARTY 0.0m FK_ASSIGNED,FK_INFLUENCE_3,FK_RESERVE,FK_AURA_d0c58bc2a902
+QA fixture native=Wayfarer/1 loaded=Enthraller/20 hexes=evil,heal,ward,castle,slumber,mien effects=19 actions=17 misses=0 assigned=true projections=0 mana=3.0 [castle charm dismiss evil feast heal lash mass mien mindlink off page procession regal slumber steward ward]
+PARTY 0.0m FK_ASSIGNED,FK_INFLUENCE_3,FK_RESERVE,FK_AURA_cda3e0147688
+QA fixture native=Wayfarer/1 loaded=Ruler/1 hexes= effects=7 actions=9 misses=0 assigned=true projections=0 mana=0.0 [annex dismiss douse glory lash procession rain rally steward]
+PARTY 0.0m FK_ASSIGNED
+QA fixture native=Wayfarer/1 loaded=Ruler/3 hexes=evil effects=10 actions=12 misses=0 assigned=true projections=0 mana=0.0 [annex dismiss evil glory lamp lash lights procession rally spear spear steward]
+PARTY 0.0m FK_ASSIGNED,FK_RESERVE
+QA fixture native=Wayfarer/1 loaded=Ruler/9 hexes=evil,heal,ward effects=15 actions=19 misses=0 assigned=true projections=0 mana=0.0 [annex boots border dismiss evil glory heal helm lash mend procession rally regal spear spear sprint steward valet ward]
+PARTY 0.0m FK_ASSIGNED,FK_RESERVE
+QA fixture native=Wayfarer/1 loaded=Ruler/12 hexes=evil,heal,ward,castle effects=18 actions=22 misses=0 assigned=true projections=0 mana=0.0 [annex boots border castle dismiss earth evil feast glory groom heal helm lash procession rally regal spear spear sprint steward stride ward]
+PARTY 0.0m FK_ASSIGNED,FK_RESERVE
+QA fixture native=Wayfarer/1 loaded=Ruler/20 hexes=evil,heal,ward,castle,slumber,mien effects=23 actions=28 misses=0 assigned=true projections=0 mana=0.0 [annex boots border brooch castle collar collar dismiss earth evil eye feast glory heal helm hound lash mien mindlink page procession rally regal slumber sprint steward war ward]
+PARTY 0.0m FK_ASSIGNED,FK_RESERVE
+QA fixture native=Wayfarer/1 loaded=May/1 hexes= effects=6 actions=6 misses=0 assigned=true projections=0 mana=0.0 [annex lash leshy mulch off speech]
+PARTY 0.0m FK_ASSIGNED,FK_AURA_a85e35baae65
+QA fixture native=Wayfarer/1 loaded=May/3 hexes= effects=9 actions=9 misses=0 assigned=true projections=0 mana=0.0 [annex lash leshy mulch off share spear spear speech]
+PARTY 0.0m FK_ASSIGNED,FK_AURA_a85e35baae65,FK_RESERVE
+QA fixture native=Wayfarer/1 loaded=May/9 hexes=heal,ward effects=14 actions=16 misses=0 assigned=true projections=0 mana=0.0 [annex boots border heal helm lash leshy mulch off regal share spear spear speech sprint ward]
+PARTY 0.0m FK_ASSIGNED,FK_RESERVE,FK_AURA_72b7916178cb
+QA fixture native=Wayfarer/1 loaded=May/12 hexes=heal,ward,castle effects=16 actions=18 misses=0 assigned=true projections=0 mana=0.0 [annex boots border castle earth heal helm lash leshy mulch off regal share spear spear speech sprint ward]
+PARTY 0.0m FK_ASSIGNED,FK_RESERVE,FK_AURA_02c4fe3f4d04
+QA fixture native=Wayfarer/1 loaded=May/20 hexes=heal,ward,castle,slumber,mien effects=21 actions=24 misses=0 assigned=true projections=0 mana=0.0 [annex boots border brooch castle collar collar earth eye heal helm hound lash leshy mien mulch off regal share slumber speech sprint war ward]
+PARTY 0.0m FK_ASSIGNED,FK_RESERVE,FK_AURA_e8a5bc357e38
+QA fixture native=Wayfarer/1 loaded=Warden/1 hexes= effects=5 actions=5 misses=0 assigned=true projections=0 mana=0.0 [annex lash off pass secure]
+PARTY 0.0m FK_ASSIGNED,FK_AURA_946319068f11
+QA fixture native=Wayfarer/1 loaded=Warden/3 hexes=evil effects=7 actions=6 misses=0 assigned=true projections=0 mana=0.0 [annex evil lash off pass secure]
+PARTY 0.0m FK_ASSIGNED,FK_AURA_946319068f11,FK_RESERVE
+QA fixture native=Wayfarer/1 loaded=Warden/9 hexes=evil effects=12 actions=14 misses=0 assigned=true projections=0 mana=0.0 [annex boots border evil helm lash off pass regal secure signet spear spear sprint]
+PARTY 0.0m FK_ASSIGNED,FK_RESERVE,FK_AURA_4659707fd0c1
+QA fixture native=Wayfarer/1 loaded=Warden/12 hexes=evil effects=14 actions=16 misses=0 assigned=true projections=0 mana=0.0 [annex boots border earth evil guards helm lash off pass regal secure signet spear spear sprint]
+PARTY 0.0m FK_ASSIGNED,FK_RESERVE,FK_AURA_4659707fd0c1
+QA fixture native=Wayfarer/1 loaded=Warden/20 hexes=evil,slumber effects=19 actions=22 misses=0 assigned=true projections=0 mana=0.0 [annex boots border brooch cell collar collar earth evil eye guards helm hound lash off pass regal secure signet slumber sprint war]
+PARTY 0.0m FK_ASSIGNED,FK_RESERVE,FK_AURA_307d8f0e77e8
+CHECK passives FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA restored native=Wayfarer/1 loaded=Wayfarer/1 hexes= effects=8 actions=8 misses=0 assigned=true projections=0 mana=0.0 [annex dismiss douse lash off procession rain steward]
+PARTY 0.0m FK_ASSIGNED,FK_AURA_a85e35baae65
+QA sweep complete
+ON OTHER FK_STEWARD_1 ally 1
+ON OTHER FKB_land_cc93891734f7 ally 1
+QA spirit template=FK_Royal_Attendant_[id] summon=1 ally=1 str=12 HP=6
+PASS spirit Target_Help
+PASS spirit Throw_Throw
+PASS spirit Projectile_Jump
+PASS spirit Shout_Dash
+PASS spirit Shout_Disengage
+CAST Target_FKX_steward_8783d1ddd223
+CHECK passives FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA cast native=Wayfarer/1 loaded=Wayfarer/1 hexes= effects=8 actions=8 misses=0 assigned=true projections=0 mana=0.0 [annex dismiss douse lash off procession rain steward]
+PARTY 0.0m FK_ASSIGNED,FK_AURA_a85e35baae65,FKU_steward
+ON OTHER FKB_land_cc93891734f7 ally 1
+CAST Shout_FKX_procession_41299942b836
+ON OTHER FK_RETAINER ally 0
+ON OTHER FK_RETAINER ally 0
+ON OTHER FK_RETAINER ally 0
+ON OTHER FK_RETAINER ally 0
+CHECK passives FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA cast native=Wayfarer/1 loaded=Wayfarer/1 hexes= effects=8 actions=8 misses=0 assigned=true projections=4 mana=0.0 [annex dismiss douse lash off procession rain steward]
+PARTY 0.0m FK_ASSIGNED,FK_AURA_a85e35baae65,FKU_steward,FK_PROCESSION
+CAST Shout_FKX_procession_41299942b836
+CHECK passives FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA cast native=Wayfarer/1 loaded=Wayfarer/1 hexes= effects=8 actions=8 misses=0 assigned=true projections=0 mana=0.0 [annex dismiss douse lash off procession rain steward]
+PARTY 0.0m FK_ASSIGNED,FK_AURA_a85e35baae65,FKU_steward
+QA catalog start 186
+PASS veil annex annex:Voice:4:0:0 spells=1
+MISSING Target_FKX_annex_a281a2803c91
+MISSING Target_FKX_border_65038f8b69ba
+FAIL veil annex annex:Voice:4:7:1 spells=2
+MISSING Target_FKX_war_1fb0883875b6
+FAIL veil war war:Voice:4:0:0 spells=1
+MISSING Target_FKX_war_f1248e89f5bc
+MISSING Target_FKX_hound_7fa37a75dcfc
+FAIL veil war war:Voice:4:7:1 spells=2
+MISSING Target_FKX_interdict_abe14d90acae
+FAIL veil interdict interdict:Voice:4:0:0 spells=1
+MISSING Target_FKX_interdict_421d6076f473
+MISSING Target_FKX_interdictB_3035fb984145
+FAIL veil interdict interdict:Voice:4:7:1 spells=2
+MISSING Target_FKX_mandate_60fed5ce9a0f
+MISSING Target_FKX_mandate_dbd9d087a4dd
+FAIL veil mandate mandate:Voice:4:0:0 spells=2
+MISSING Target_FKX_mandate_a39eaa31309f
+MISSING Target_FKX_mandate_5ec6bd41b411
+MISSING Target_FKX_mandate_c87776ec90a2
+FAIL veil mandate mandate:Voice:4:7:1 spells=3
+MISSING Target_FKX_overture_e678dfdb2e4a
+FAIL veil overture overture:Voice:4:0:0 spells=1
+MISSING Target_FKX_overture_dc83af4c9546
+MISSING Shout_FKX_parley_f2197b37cd5d
+FAIL veil overture overture:Voice:4:7:1 spells=2
+MISSING Target_FKX_stay_19601ee9da78
+FAIL veil stay stay:Voice:4:0:0 spells=1
+MISSING Target_FKX_stay_a69d3a4dbd84
+FAIL veil stay stay:Voice:4:7:1 spells=1
+MISSING Target_FKX_patent_e5ca0172dd67
+FAIL veil patent patent:Voice:4:0:0 spells=1
+MISSING Target_FKX_patent_2714e43cacf6
+FAIL veil patent patent:Voice:4:7:1 spells=1
+MISSING Shout_FKX_song_d15dba82a3b2
+FAIL veil song song:Voice:4:0:0 spells=1
+MISSING Shout_FKX_song_5114de3244d7
+FAIL veil song song:Voice:4:7:1 spells=1
+MISSING Target_FKX_spear_4f21e3743a3b
+FAIL veil spear spear:Hands:4:0:0 spells=1
+MISSING Target_FKX_spear_ac7219250275
+MISSING Projectile_FKX_spear_f9b24dee64c9
+FAIL veil spear spear:Hands:4:7:1 spells=2
+MISSING Projectile_FKX_darts_aea098e80fd7
+FAIL veil darts darts:Hands:4:0:0 spells=1
+MISSING Projectile_FKX_darts_1e07569bde2d
+MISSING Projectile_FKX_darts_c7eacadbd3a1
+FAIL veil darts darts:Hands:4:7:1 spells=2
+MISSING Target_FKX_storm_7e66fe87b7f9
+FAIL veil storm storm:Hands:4:0:0 spells=1
+MISSING Target_FKX_storm_fea3b610f104
+MISSING Target_FKX_storm_24322891a1ce
+FAIL veil storm storm:Hands:4:7:1 spells=2
+MISSING Target_FKX_storm_7e66fe87b7f9
+FAIL veil storm storm:Wrist:4:0:0 spells=1
+MISSING Target_FKX_storm_dc05dc3851ed
+MISSING Target_FKX_storm_c552f12badfe
+MISSING Target_FKX_storm_1597f31eed91
+FAIL veil storm storm:Wrist:4:7:1 spells=3
+MISSING Target_FKX_web_b7e02e2b9f3d
+MISSING Target_FKX_web_f368258842ed
+FAIL veil web web:Hands:4:0:0 spells=2
+MISSING Target_FKX_web_809ee90114f7
+MISSING Target_FKX_web_a4d2413f7131
+MISSING Target_FKX_swing_71e918098d28
+FAIL veil web web:Hands:4:7:1 spells=3
+MISSING Target_FKX_web_b7e02e2b9f3d
+MISSING Target_FKX_web_f368258842ed
+FAIL veil web web:Wrist:4:0:0 spells=2
+MISSING Target_FKX_web_809ee90114f7
+MISSING Target_FKX_web_a4d2413f7131
+MISSING Target_FKX_snare_0cdb272d24f3
+FAIL veil web web:Wrist:4:7:1 spells=3
+PASS veil boots boots:Feet:4:0:0 spells=0
+MISSING Shout_FKX_boots_3213389b8b6d
+MISSING Shout_FKX_sprint_239b26382b1c
+FAIL veil boots boots:Feet:4:7:1 spells=2
+PASS veil snow snow:Feet:4:0:0 spells=0
+MISSING Shout_FKX_snow_1e0442126dd1
+FAIL veil snow snow:Feet:4:7:1 spells=1
+MISSING Target_FKX_helm_280f7a2962aa
+FAIL veil helm helm:Head:4:0:0 spells=1
+MISSING Target_FKX_helm_3b11dc84e0e7
+FAIL veil helm helm:Head:4:7:1 spells=1
+MISSING Target_FKX_gaze_27118a636c93
+FAIL veil gaze gaze:Head:4:0:0 spells=1
+MISSING Target_FKX_gaze_431a4026d27b
+MISSING Target_FKX_fear_55b705213866
+FAIL veil gaze gaze:Head:4:7:1 spells=2
+MISSING Target_FKX_earth_7f89aa8a1116
+FAIL veil earth earth:Wrist:4:0:0 spells=1
+MISSING Target_FKX_earth_4e20482fd4c1
+FAIL veil earth earth:Wrist:4:7:1 spells=1
+MISSING Target_FKX_wards_4da01be6b133
+FAIL veil wards wards:Wrist:4:0:0 spells=1
+MISSING Target_FKX_wards_313b44aa2e69
+FAIL veil wards wards:Wrist:4:7:1 spells=1
+PASS veil brooch brooch:Shoulders:4:0:0 spells=0
+MISSING Shout_FKX_brooch_f38d74c4e44a
+FAIL veil brooch brooch:Shoulders:4:7:1 spells=1
+PASS veil brooch brooch:Neck:4:0:0 spells=0
+MISSING Target_FKX_brooch_825f076ce3ef
+FAIL veil brooch brooch:Neck:4:7:1 spells=1
+MISSING Zone_FKX_gorget_4a066dedc46d
+MISSING Zone_FKX_gorget_25ee10a5d168
+MISSING Zone_FKX_gorget_0bbff90ca408
+FAIL veil gorget gorget:Shoulders:4:0:0 spells=3
+MISSING Zone_FKX_gorget_fe6d98467ba1
+MISSING Zone_FKX_gorget_a7ec35566e7c
+MISSING Zone_FKX_gorget_a4618fc1fb80
+FAIL veil gorget gorget:Shoulders:4:7:1 spells=3
+MISSING Zone_FKX_gorget_4a066dedc46d
+MISSING Zone_FKX_gorget_25ee10a5d168
+MISSING Zone_FKX_gorget_0bbff90ca408
+FAIL veil gorget gorget:Neck:4:0:0 spells=3
+MISSING Zone_FKX_gorget_fe6d98467ba1
+MISSING Zone_FKX_gorget_1019de23fccb
+MISSING Zone_FKX_gorget_a7ec35566e7c
+MISSING Zone_FKX_gorget_603439f89810
+MISSING Zone_FKX_gorget_a4618fc1fb80
+MISSING Zone_FKX_gorget_0afd4909e846
+FAIL veil gorget gorget:Neck:4:7:1 spells=6
+MISSING Target_FKX_eye_ebf4f6b5fe5e
+FAIL veil eye eye:Headband:4:0:0 spells=1
+MISSING Target_FKX_eye_c5eac8783aac
+FAIL veil eye eye:Headband:4:7:1 spells=1
+MISSING Target_FKX_crown_a63ef994c348
+FAIL veil crown crown:Headband:4:0:0 spells=1
+MISSING Target_FKX_crown_cf03edf8f649
+MISSING Target_FKX_crush_5ac1f447b6a4
+FAIL veil crown crown:Headband:4:7:1 spells=2
+MISSING Target_FKX_collar_d54228dedb10
+FAIL veil collar collar:Neck:4:0:0 spells=1
+MISSING Target_FKX_collar_65dcb81b9725
+MISSING Target_FKX_collar_cdb665aa2614
+FAIL veil collar collar:Neck:4:7:1 spells=2
+PASS veil pendant pendant:Neck:4:0:0 spells=0
+MISSING Target_FKX_pendant_16e68dcf0e48
+FAIL veil pendant pendant:Neck:4:7:1 spells=1
+PASS veil girdle girdle:Belt:4:0:0 spells=0
+PASS veil girdle girdle:Belt:4:7:1 spells=0
+PASS veil girdle girdle:Body:4:0:0 spells=0
+PASS veil girdle girdle:Body:4:7:1 spells=0
+MISSING Target_FKX_cinch_07deabfad6b8
+FAIL veil cinch cinch:Belt:4:0:0 spells=1
+MISSING Target_FKX_cinch_e3e2c16b035f
+FAIL veil cinch cinch:Belt:4:7:1 spells=1
+PASS veil heart heart:Chest:4:0:0 spells=0
+MISSING Target_FKX_heart_e12ea25a0299
+FAIL veil heart heart:Chest:4:7:1 spells=1
+PASS veil vest vest:Chest:4:0:0 spells=0
+MISSING Shout_FKX_vest_6ec2affb7a44
+FAIL veil vest vest:Chest:4:7:1 spells=1
+PASS veil shroud shroud:Body:4:0:0 spells=0
+MISSING Shout_FKX_shroud_1f5decf83795
+FAIL veil shroud shroud:Body:4:7:1 spells=1
+PASS veil robe robe:Body:4:0:0 spells=0
+MISSING Shout_FKX_robe_c2086dc60748
+FAIL veil robe robe:Body:4:7:1 spells=1
+PASS veil bard bard:Hands:4:0:0 spells=0
+PASS veil bard bard:Hands:4:7:1 spells=0
+PASS veil snake snake:Hands:4:0:0 spells=0
+PASS veil snake snake:Hands:4:7:1 spells=0
+PASS veil horse horse:Feet:4:0:0 spells=0
+MISSING Target_FKX_horse_a5c58d9ed06c
+FAIL veil horse horse:Feet:4:7:1 spells=1
+PASS veil horse horse:Belt:4:0:0 spells=0
+MISSING Target_FKX_horse_a5c58d9ed06c
+FAIL veil horse horse:Belt:4:7:1 spells=1
+PASS veil lava lava:Feet:4:0:0 spells=0
+MISSING Target_FKX_lava_2a898bf55d4f
+FAIL veil lava lava:Feet:4:7:1 spells=1
+MISSING Shout_FKX_pest_252ea4e5d289
+FAIL veil pest pest:Feet:4:0:0 spells=1
+MISSING Shout_FKX_pest_5488cd64f89f
+FAIL veil pest pest:Feet:4:7:1 spells=1
+PASS veil tabi tabi:Feet:4:0:0 spells=0
+MISSING Shout_FKX_tabi_f99378f581d0
+FAIL veil tabi tabi:Feet:4:7:1 spells=1
+PASS veil tabi tabi:Belt:4:0:0 spells=0
+MISSING Shout_FKX_tabi_f99378f581d0
+FAIL veil tabi tabi:Belt:4:7:1 spells=1
+PASS veil taur taur:Feet:4:0:0 spells=0
+MISSING Shout_FKX_taur_0a864c5b2878
+FAIL veil taur taur:Feet:4:7:1 spells=1
+PASS veil taur taur:Belt:4:0:0 spells=0
+MISSING Shout_FKX_taur_0a864c5b2878
+FAIL veil taur taur:Belt:4:7:1 spells=1
+MISSING Target_FKX_horn_aef1e6966e2c
+FAIL veil horn horn:Head:4:0:0 spells=1
+MISSING Target_FKX_horn_4217bebb7a99
+FAIL veil horn horn:Head:4:7:1 spells=1
+MISSING Shout_FKX_bangle_f99542c41e98
+FAIL veil bangle bangle:Wrist:4:0:0 spells=1
+MISSING Shout_FKX_bangle_74bb2c239aba
+FAIL veil bangle bangle:Wrist:4:7:1 spells=1
+MISSING Projectile_FKX_cannon_5cd529b55226
+FAIL veil cannon cannon:Wrist:4:0:0 spells=1
+MISSING Projectile_FKX_cannon_22fe43335c40
+FAIL veil cannon cannon:Wrist:4:7:1 spells=1
+MISSING Target_FKX_tentacle_41f594bd34d7
+FAIL veil tentacle tentacle:Wrist:4:0:0 spells=1
+MISSING Target_FKX_tentacle_77388bd85e9e
+FAIL veil tentacle tentacle:Wrist:4:7:1 spells=1
+MISSING Zone_FKX_mantle_fe746332a25f
+FAIL veil mantle mantle:Shoulders:4:0:0 spells=1
+MISSING Zone_FKX_mantle_bbacdb0db921
+FAIL veil mantle mantle:Shoulders:4:7:1 spells=1
+MISSING Zone_FKX_mantle_fe746332a25f
+FAIL veil mantle mantle:Body:4:0:0 spells=1
+MISSING Zone_FKX_mantle_bbacdb0db921
+FAIL veil mantle mantle:Body:4:7:1 spells=1
+PASS veil spike spike:Shoulders:4:0:0 spells=0
+PASS veil spike spike:Shoulders:4:7:1 spells=0
+PASS veil vorpal vorpal:Shoulders:4:0:0 spells=0
+PASS veil vorpal vorpal:Shoulders:4:7:1 spells=0
+MISSING Projectile_FKX_brass_2fc4f1e409a0
+FAIL veil brass brass:Headband:4:0:0 spells=1
+MISSING Projectile_FKX_brass_54b7fe1779a7
+FAIL veil brass brass:Headband:4:7:1 spells=1
+PASS veil dream dream:Headband:4:0:0 spells=0
+PASS veil dream dream:Headband:4:7:1 spells=0
+PASS veil hawk hawk:Headband:4:0:0 spells=0
+PASS veil hawk hawk:Headband:4:7:1 spells=0
+PASS veil hawk hawk:Body:4:0:0 spells=0
+PASS veil hawk hawk:Body:4:7:1 spells=0
+MISSING Projectile_FKX_frost_8279727fa4a8
+FAIL veil frost frost:Headband:4:0:0 spells=1
+MISSING Projectile_FKX_frost_7d03ae2f0ed9
+FAIL veil frost frost:Headband:4:7:1 spells=1
+PASS veil wealth wealth:Belt:4:0:0 spells=0
+PASS veil wealth wealth:Belt:4:7:1 spells=0
+PASS veil confidence confidence:Chest:4:0:0 spells=0
+PASS veil confidence confidence:Chest:4:7:1 spells=0
+MISSING Target_FKX_evil_d68912dff9be
+FAIL hex evil hex:evil:4:0:none:normal spells=1
+MISSING Target_FKX_evil_4924d6d0b0dd
+MISSING Target_FKX_retry_a171d13d1c56
+FAIL hex evil hex:evil:4:7:low:normal spells=2
+MISSING Target_FKX_evil_571a063784a0
+FAIL hex evil hex:evil:4:7:middle:normal spells=1
+MISSING Target_FKX_evil_7b757334dd14
+FAIL hex evil hex:evil:4:7:high:normal spells=1
+MISSING Target_FKX_fortune_d09a344576b8
+FAIL hex fortune hex:fortune:4:0:none:normal spells=1
+MISSING Target_FKX_fortune_fba7425ef512
+MISSING Target_FKX_retry_a4cc68811fcc
+FAIL hex fortune hex:fortune:4:7:low:normal spells=2
+MISSING Target_FKX_fortune_5d997f66aabe
+FAIL hex fortune hex:fortune:4:7:middle:normal spells=1
+MISSING Target_FKX_fortune_5163aa2389ce
+FAIL hex fortune hex:fortune:4:7:high:normal spells=1
+MISSING Target_FKX_misfortune_12dcaaa635d0
+FAIL hex misfortune hex:misfortune:4:0:none:normal spells=1
+MISSING Target_FKX_misfortune_486af345e207
+MISSING Target_FKX_retry_a38a176ddbf6
+FAIL hex misfortune hex:misfortune:4:7:low:normal spells=2
+MISSING Target_FKX_misfortune_6b3ae0c8f53c
+FAIL hex misfortune hex:misfortune:4:7:middle:normal spells=1
+MISSING Target_FKX_misfortune_a5aeeb0ff501
+FAIL hex misfortune hex:misfortune:4:7:high:normal spells=1
+MISSING Target_FKX_slumber_ab9d4184a72b
+FAIL hex slumber hex:slumber:4:0:none:normal spells=1
+MISSING Target_FKX_slumber_f81da6d4a6a4
+MISSING Target_FKX_retry_0ba9feeea033
+FAIL hex slumber hex:slumber:4:7:low:normal spells=2
+MISSING Target_FKX_slumber_113cb98719aa
+FAIL hex slumber hex:slumber:4:7:middle:normal spells=1
+MISSING Target_FKX_slumber_83be65336fdc
+FAIL hex slumber hex:slumber:4:7:high:normal spells=1
+MISSING Target_FKX_heal_2f6d513d45ce
+FAIL hex heal hex:heal:4:0:none:normal spells=1
+MISSING Target_FKX_heal_cc525335ad87
+MISSING Target_FKX_retry_d25c919a376c
+FAIL hex heal hex:heal:4:7:low:normal spells=2
+MISSING Target_FKX_heal_98d8f7c4176d
+FAIL hex heal hex:heal:4:7:middle:normal spells=1
+MISSING Target_FKX_heal_9ef316d5c96f
+FAIL hex heal hex:heal:4:7:high:normal spells=1
+MISSING Target_FKX_ward_1f954634f53d
+FAIL hex ward hex:ward:4:0:none:normal spells=1
+MISSING Target_FKX_ward_15a7b638346a
+MISSING Target_FKX_retry_7b23370e966e
+FAIL hex ward hex:ward:4:7:low:normal spells=2
+MISSING Target_FKX_ward_0ee4476a9a5e
+FAIL hex ward hex:ward:4:7:middle:normal spells=1
+MISSING Target_FKX_ward_fc5c44d610d5
+FAIL hex ward hex:ward:4:7:high:normal spells=1
+MISSING Shout_FKX_prerog_e693cacc2f89
+FAIL hex prerog hex:prerog:4:0:none:normal spells=1
+MISSING Shout_FKX_flight_f4dc2a298423
+MISSING Shout_FKX_flight_95750ab58589
+FAIL hex flight hex:flight:4:0:none:normal spells=2
+MISSING Target_FKX_cup_39e8d0650e13
+MISSING Target_FKX_cup_a31a64ca1655
+FAIL hex cup hex:cup:4:0:none:normal spells=2
+MISSING Shout_FKX_cackle_a99cddf73f3a
+FAIL hex cackle hex:cackle:4:0:none:normal spells=1
+MISSING Target_FKX_evil_6e04781412f3
+FAIL hex sanction hex:evil:4:0:none:sanction spells=1
+MISSING Target_FKX_lights_54c20c1e4bb4
+MISSING Target_FKX_lamp_6c7cc5b1012b
+FAIL hex servant office:Lamplighter:0 spells=2
+MISSING Target_FKX_castle_ee4d70ca786d
+FAIL hex castle hex:castle:4:0:none:normal spells=1
+MISSING Target_FKX_roads_82cdd16e2cef
+FAIL hex roads hex:roads:4:0:none:normal spells=1
+MISSING Target_FKX_court_fa9577e74b97
+FAIL hex court hex:court:4:0:none:normal spells=1
+MISSING Target_FKX_court_0ed7de326211
+FAIL hex court hex:court:4:7:low:normal spells=1
+MISSING Target_FKX_court_b0fce99bda22
+FAIL hex court hex:court:4:7:middle:normal spells=1
+MISSING Target_FKX_court_1befec524770
+FAIL hex court hex:court:4:7:high:normal spells=1
+MISSING Target_FKX_agony_82697cfdf284
+FAIL hex agony hex:agony:4:0:none:normal spells=1
+MISSING Target_FKX_agony_2b68ff080161
+FAIL hex agony hex:agony:4:7:low:normal spells=1
+MISSING Target_FKX_agony_a9bb473a8699
+FAIL hex agony hex:agony:4:7:middle:normal spells=1
+MISSING Target_FKX_agony_08c4c942865c
+FAIL hex agony hex:agony:4:7:high:normal spells=1
+MISSING Shout_FKX_dominion_55a31d6c53e2
+FAIL hex dominion hex:dominion:4:0:none:normal spells=1
+MISSING Shout_FKX_mien_c9610970c0ec
+FAIL hex mien hex:mien:4:0:none:normal spells=1
+MISSING Target_FKX_legacy_269a81abfb15
+FAIL hex legacy hex:legacy:4:0:none:normal spells=1
+MISSING Target_FKX_enmity_f9375d61a7d8
+FAIL hex enmity hex:enmity:4:0:none:normal spells=1
+MISSING Target_FKX_coven_ff32637b924a
+FAIL hex coven hex:coven:4:0:none:normal spells=1
+MISSING Target_FKX_heal_0c58b04951b1
+FAIL hex will hex:heal:4:0:none:remote spells=1
+MISSING Target_FKX_rain_b05fbe14db9c
+FAIL office Cupbearer office:Cupbearer:0 spells=2
+MISSING Target_FKX_rain_e851c1eebaee
+MISSING Target_FKX_douse_315efd198053
+FAIL office Cupbearer office:Cupbearer:2 spells=2
+MISSING Target_FKX_rain_b5ebe282219d
+MISSING Target_FKX_douse_f8d1e207dd8d
+FAIL office Cupbearer office:Cupbearer:4 spells=2
+MISSING Target_FKX_rain_5791baf96986
+FAIL office Cupbearer office:Cupbearer:7 spells=2
+MISSING Target_FKX_lights_54c20c1e4bb4
+MISSING Target_FKX_lamp_6c7cc5b1012b
+FAIL office Lamplighter office:Lamplighter:0 spells=2
+MISSING Target_FKX_lights_f72911254b00
+MISSING Target_FKX_lamp_6211d3ec2ac6
+FAIL office Lamplighter office:Lamplighter:2 spells=2
+MISSING Target_FKX_lights_163e3bc133d6
+MISSING Shout_FKX_flare_9df1fd3fa141
+FAIL office Lamplighter office:Lamplighter:4 spells=3
+MISSING Target_FKX_lights_55a48f01e792
+FAIL office Lamplighter office:Lamplighter:7 spells=3
+MISSING Target_FKX_mend_f0ed456702ca
+MISSING Target_FKX_valet_4196943dcaf0
+FAIL office Valet office:Valet:0 spells=2
+PASS office Valet office:Valet:2 spells=2
+MISSING Target_FKX_mend_0150ee6f17a9
+MISSING Target_FKX_valet_f4a506585f74
+FAIL office Valet office:Valet:4 spells=2
+PASS office Valet office:Valet:7 spells=2
+MISSING Target_FKX_groom_b0d76321d60e
+MISSING Target_FKX_stride_2b330e12191d
+FAIL office Groom office:Groom:0 spells=2
+MISSING Target_FKX_groom_65abbe39f56a
+FAIL office Groom office:Groom:2 spells=2
+MISSING Target_FKX_groom_48ccd0a8a77c
+FAIL office Groom office:Groom:4 spells=2
+MISSING Target_FKX_groom_8ea5c5094464
+FAIL office Groom office:Groom:7 spells=2
+MISSING Target_FKX_page_5192808a06dd
+MISSING Target_FKX_mindlink_3e3185fd9098
+FAIL office Mouthpiece office:Mouthpiece:0 spells=2
+PASS office Mouthpiece office:Mouthpiece:2 spells=2
+PASS office Mouthpiece office:Mouthpiece:4 spells=2
+PASS office Mouthpiece office:Mouthpiece:7 spells=2
+QA catalog complete entries=186 spells=19 misses=142
+CHECK passives FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA postcatalog native=Wayfarer/1 loaded=Wayfarer/1 hexes= effects=8 actions=8 misses=0 assigned=true projections=0 mana=0.0 [annex dismiss douse lash off procession rain steward]
+PARTY 0.0m FK_ASSIGNED,FK_AURA_a85e35baae65,FKU_steward
+CAST Target_FKX_fortune_d09a344576b8
+CHECK passives FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA cast native=Wayfarer/1 loaded=Wayfarer/20 hexes=evil,fortune,heal,slumber,castle,mien effects=24 actions=27 misses=0 assigned=true projections=0 mana=0.0 [annex boots border brooch castle collar collar dismiss douse earth evil eye feast fortune heal helm lash mien off procession rain regal slumber spear spear sprint steward]
+PARTY 0.0m FK_ASSIGNED,FKU_steward,FK_RESERVE,FK_AURA_e8a5bc357e38,FK_LUCKY,FK_BLEST
+CAST Target_FKX_heal_2f6d513d45ce
+CHECK passives FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA cast native=Wayfarer/1 loaded=Wayfarer/20 hexes=evil,fortune,heal,slumber,castle,mien effects=24 actions=27 misses=0 assigned=true projections=0 mana=0.0 [annex boots border brooch castle collar collar dismiss douse earth evil eye feast fortune heal helm lash mien off procession rain regal slumber spear spear sprint steward]
+PARTY 0.0m FK_ASSIGNED,FKU_steward,FK_RESERVE,FK_AURA_e8a5bc357e38,FK_LUCKY,FK_BLEST,FK_RESTORED

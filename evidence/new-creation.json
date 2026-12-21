@@ -1,0 +1,25 @@
+{
+  "game": "4.1.1.7854485",
+  "platform": "Steam",
+  "area": "TUT_Avernus_C",
+  "classes": [
+    {
+      "Main": "FK_Fisherking",
+      "Sub": "FK_Wayfarer"
+    }
+  ],
+  "rank": 1,
+  "serialized_references": [
+    "Projectile_FKX_lashAcid_1133e8ce46db",
+    "Projectile_FKX_lashCold_a48007c39517",
+    "Projectile_FKX_lashFire_4ba77871e771",
+    "Projectile_FKX_lash_a36f4ab229ee",
+    "Shout_FKX_dismiss_f2cfc025455a",
+    "Shout_FKX_off_f0a2f017d1b0",
+    "Shout_FK_HoldCourt",
+    "Target_FKX_annex_04d086d2ac0c",
+    "Target_FKX_douse_82f710e647eb",
+    "Target_FKX_hand_14cd4188d3c9"
+  ],
+  "level_cap_package": true
+}

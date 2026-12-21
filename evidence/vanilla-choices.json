@@ -1,0 +1,224 @@
+{
+  "files": 9234,
+  "classes": {
+    "Barbarian": {
+      "choices": 273,
+      "scenes": 194,
+      "lines": 244,
+      "rolls": 186,
+      "chapters": {
+        "Act1": 138,
+        "Act1b": 1,
+        "Act2": 48,
+        "Act3": 55,
+        "Camp": 11,
+        "Companions": 16,
+        "Global": 1,
+        "Tutorial": 3
+      }
+    },
+    "Bard": {
+      "choices": 251,
+      "scenes": 147,
+      "lines": 234,
+      "rolls": 103,
+      "chapters": {
+        "Act1": 88,
+        "Act1b": 1,
+        "Act2": 74,
+        "Act3": 55,
+        "Camp": 17,
+        "Companions": 14,
+        "Tutorial": 2
+      }
+    },
+    "Cleric": {
+      "choices": 97,
+      "scenes": 76,
+      "lines": 90,
+      "rolls": 35,
+      "chapters": {
+        "Act1": 8,
+        "Act2": 35,
+        "Act3": 41,
+        "Camp": 4,
+        "Companions": 8,
+        "Tutorial": 1
+      }
+    },
+    "Druid": {
+      "choices": 120,
+      "scenes": 86,
+      "lines": 111,
+      "rolls": 36,
+      "chapters": {
+        "Act1": 48,
+        "Act2": 37,
+        "Act3": 24,
+        "Camp": 4,
+        "Companions": 6,
+        "Tutorial": 1
+      }
+    },
+    "Fighter": {
+      "choices": 73,
+      "scenes": 66,
+      "lines": 70,
+      "rolls": 20,
+      "chapters": {
+        "Act1": 15,
+        "Act1b": 4,
+        "Act2": 24,
+        "Act3": 24,
+        "Camp": 2,
+        "Companions": 3,
+        "Tutorial": 1
+      }
+    },
+    "Monk": {
+      "choices": 115,
+      "scenes": 91,
+      "lines": 107,
+      "rolls": 44,
+      "chapters": {
+        "Act1": 33,
+        "Act2": 41,
+        "Act3": 31,
+        "Camp": 4,
+        "Companions": 5,
+        "Tutorial": 1
+      }
+    },
+    "Paladin": {
+      "choices": 140,
+      "scenes": 95,
+      "lines": 134,
+      "rolls": 43,
+      "chapters": {
+        "Act1": 84,
+        "Act1b": 3,
+        "Act2": 30,
+        "Act3": 17,
+        "Companions": 5,
+        "Tutorial": 1
+      }
+    },
+    "Ranger": {
+      "choices": 70,
+      "scenes": 63,
+      "lines": 69,
+      "rolls": 25,
+      "chapters": {
+        "Act1": 15,
+        "Act1b": 4,
+        "Act2": 24,
+        "Act3": 23,
+        "Camp": 1,
+        "Companions": 2,
+        "Tutorial": 1
+      }
+    },
+    "Rogue": {
+      "choices": 164,
+      "scenes": 122,
+      "lines": 161,
+      "rolls": 75,
+      "chapters": {
+        "Act1": 42,
+        "Act1b": 2,
+        "Act2": 47,
+        "Act3": 65,
+        "Camp": 3,
+        "Companions": 4,
+        "Tutorial": 1
+      }
+    },
+    "Sorcerer": {
+      "choices": 83,
+      "scenes": 59,
+      "lines": 76,
+      "rolls": 32,
+      "chapters": {
+        "Act1": 17,
+        "Act2": 26,
+        "Act3": 23,
+        "Camp": 9,
+        "Companions": 7,
+        "Tutorial": 1
+      }
+    },
+    "Warlock": {
+      "choices": 77,
+      "scenes": 64,
+      "lines": 71,
+      "rolls": 21,
+      "chapters": {
+        "Act1": 12,
+        "Act1b": 2,
+        "Act2": 16,
+        "Act3": 29,
+        "Camp": 5,
+        "Companions": 12,
+        "Tutorial": 1
+      }
+    },
+    "Wizard": {
+      "choices": 103,
+      "scenes": 69,
+      "lines": 94,
+      "rolls": 29,
+      "chapters": {
+        "Act1": 14,
+        "Act1b": 1,
+        "Act2": 36,
+        "Act3": 21,
+        "Camp": 5,
+        "Companions": 24,
+        "Global": 1,
+        "Tutorial": 1
+      }
+    }
+  },
+  "skipped": {
+    "no single-class path": 18
+  },
+  "previous": {
+    "choices": 88,
+    "scenes": 80,
+    "lines": 85,
+    "rolls": 35,
+    "chapters": {
+      "Act1": 32,
+      "Act1b": 1,
+      "Act2": 20,
+      "Act3": 22,
+      "Camp": 2,
+      "Companions": 2,
+      "Tutorial": 9
+    }
+  },
+  "build": "4.1.1.7854485",
+  "language": "English",
+  "method": "Count TagQuestion and ActiveRoll nodes with a parent, English text and a positive base-class check on the speaker. Follow menu links and jumps from conversation roots, excluding routes requiring another base class. Include all quest and roll outcomes. Lines count distinct first English wordings. The earlier build shows its originally reported totals.",
+  "median": {
+    "choices": 109.0,
+    "scenes": 81.0,
+    "lines": 100.5,
+    "rolls": 35.5
+  },
+  "previousSingleClass": {
+    "choices": 87,
+    "scenes": 79,
+    "lines": 84,
+    "rolls": 34,
+    "chapters": {
+      "Act1": 31,
+      "Act1b": 1,
+      "Act2": 20,
+      "Act3": 22,
+      "Camp": 2,
+      "Companions": 2,
+      "Tutorial": 9
+    }
+  }
+}

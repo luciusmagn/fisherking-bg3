@@ -1,0 +1,34 @@
+[Fisherking] FITTING started
+[Fisherking] FITTING Fordkeeper rolled=3 equipped=3 passives=3
+[Fisherking] FITTING Whisper rolled=3 equipped=3 passives=3
+[Fisherking] FITTING FirstCall rolled=3 equipped=3 passives=3
+[Fisherking] FITTING Hedgewalker rolled=3 equipped=3 passives=3
+[Fisherking] FITTING Turnkey rolled=3 equipped=3 passives=3
+[Fisherking] FITTING WoundedCrown rolled=3 equipped=3 passives=3
+[Fisherking] FITTING LastWord rolled=3 equipped=3 passives=3
+[Fisherking] FITTING WarCry rolled=3 equipped=3 passives=3
+[Fisherking] FITTING ThornGuard rolled=3 equipped=3 passives=3
+[Fisherking] FITTING LivingPrison rolled=3 equipped=3 passives=3
+[Fisherking] FITTING LivingCourt rolled=3 equipped=3 passives=3
+[Fisherking] FITTING SilverTongue rolled=3 equipped=3 passives=3
+[Fisherking] FITTING GoldenHerald rolled=3 equipped=3 passives=3
+[Fisherking] FITTING MayRevel rolled=3 equipped=3 passives=3
+[Fisherking] FITTING HighJustice rolled=3 equipped=3 passives=3
+[Fisherking] FITTING complete
+[Fisherking] FITTING started
+[Fisherking] FITTING Fordkeeper rolled=3 equipped=3 passives=3
+[Fisherking] FITTING Whisper rolled=3 equipped=3 passives=3
+[Fisherking] FITTING FirstCall rolled=3 equipped=3 passives=3
+[Fisherking] FITTING Hedgewalker rolled=3 equipped=3 passives=3
+[Fisherking] FITTING Turnkey rolled=3 equipped=3 passives=3
+[Fisherking] FITTING WoundedCrown rolled=3 equipped=3 passives=3
+[Fisherking] FITTING LastWord rolled=3 equipped=3 passives=3
+[Fisherking] FITTING WarCry rolled=3 equipped=3 passives=3
+[Fisherking] FITTING ThornGuard rolled=3 equipped=3 passives=3
+[Fisherking] FITTING LivingPrison rolled=3 equipped=3 passives=3
+[Fisherking] FITTING LivingCourt rolled=3 equipped=3 passives=3
+[Fisherking] FITTING SilverTongue rolled=3 equipped=3 passives=3
+[Fisherking] FITTING GoldenHerald rolled=3 equipped=3 passives=3
+[Fisherking] FITTING MayRevel rolled=3 equipped=3 passives=3
+[Fisherking] FITTING HighJustice rolled=3 equipped=3 passives=3
+[Fisherking] FITTING complete

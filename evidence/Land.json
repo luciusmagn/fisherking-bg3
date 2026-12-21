@@ -1,0 +1,20 @@
+{
+  "game": "4.1.1.7854485",
+  "platform": "Steam",
+  "area": "TUT_Avernus_C",
+  "character_class": "FK_Fisherking",
+  "level": 1,
+  "experience": 0,
+  "elements": [
+    "Acid",
+    "Cold",
+    "Fire"
+  ],
+  "serialized_references": [
+    "Shout_FK_Move1",
+    "Shout_FK_Shape1",
+    "Target_FK_Annex0",
+    "Target_FK_Douse12",
+    "Target_FK_Lamp12"
+  ]
+}

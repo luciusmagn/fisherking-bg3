@@ -1,0 +1,89 @@
+{
+  "races": {
+    "0eb594cb-8820-4be6-a58d-8be7a1a98fba": "HUMAN",
+    "6c038dcb-7eb5-431d-84f8-cecfaf1c0c5a": "ELF",
+    "4fda6bce-0b91-4427-901f-690c2d091c47": "ELF",
+    "a459ba68-a9ec-4c8e-b127-602615f5b4c0": "ELF",
+    "4f5d1434-5175-4fa9-b7dc-ab24fba37929": "DROWELF",
+    "c5f8ebdd-f4a5-4d2d-9eab-4a8d1b1dd724": "DROWELF",
+    "4d30b4f9-7bb2-4fc2-a7bc-080f116e325a": "DROWELF",
+    "0ab2874d-cfdc-405e-8a97-d37bfbb23c52": "DWARF",
+    "78f5e3e8-a9f8-4249-8007-84dc922640b2": "DWARF",
+    "6e455d3b-293a-420b-baae-74260ed9aebf": "DWARF",
+    "fe584d14-71ea-4bee-8ba0-99f780d4c957": "DWARF",
+    "45f4ac10-3c89-4fb2-b37d-f973bb9110c0": "HALFELF",
+    "30fafb0b-7c8b-4917-bd2a-536233b35d3c": "HALFELF",
+    "76057327-da03-4398-aaf0-c59345ef3a8b": "HALFELF",
+    "e966f47f-998a-41df-ad86-d83b44299efb": "HALFELF",
+    "f1b3f884-4029-4f0f-b158-1f9fe0ae5a0d": "GNOME",
+    "2cf6c770-24ab-4608-9617-d1e46c11ab55": "GNOME",
+    "3560f4a2-c0b8-4f8b-baf8-6b6eaef0c160": "GNOME",
+    "0c6f801e-74fc-492a-ab25-3ca9604156b4": "GNOME",
+    "78cd3bcc-1c43-4a2a-aa80-c34322c16a04": "HALFLING",
+    "a8828cb9-589d-489e-8373-6495eb31ffc1": "HALFLING",
+    "24e075cc-b21e-4639-ac60-fc513083b0e7": "HALFLING",
+    "b6dccbed-30f3-424b-a181-c4540cf38197": "TIEFLING",
+    "3f30547c-248c-4781-b0e3-6ef2ab99426b": "TIEFLING",
+    "b03bdf0f-876d-4567-a0a3-28627319c919": "TIEFLING",
+    "88d0d219-9dcb-462b-aab6-ccf31eeee2e3": "TIEFLING",
+    "bdf9b779-002c-4077-b377-8ea7c1faa795": "GITHYANKI",
+    "9c61a74a-20df-4119-89c5-d996956b6c66": "DRAGONBORN",
+    "fdae09c5-7bfc-47bc-8996-01f797e0c170": "DRAGONBORN",
+    "2103e15a-1eae-4dc0-a9b7-3b96c3a08869": "DRAGONBORN",
+    "32f676f0-41ca-4469-baa6-341d5c95a708": "DRAGONBORN",
+    "48318453-8aa8-4924-827d-173c957ac1de": "DRAGONBORN",
+    "3f7e4753-277e-4259-9b29-423b9149cfb4": "DRAGONBORN",
+    "fe648fc4-3bc9-412c-b692-15fecddc3c69": "DRAGONBORN",
+    "d6eadf47-54f7-4b05-84b3-0a83eb88d016": "DRAGONBORN",
+    "61a2c59d-fe8d-4644-8d04-6fae2b239eaf": "DRAGONBORN",
+    "dff74c31-2ddc-4270-9615-01a1438ee61c": "DRAGONBORN",
+    "cbe10ab9-11a6-450e-844a-175bcca25de7": "DRAGONBORN",
+    "5c39a726-71c8-4748-ba8d-f768b3c11a91": "HALFORC"
+  },
+  "forms": {
+    "HUMAN": {
+      "MALE": "99812de4-8dfc-4a78-80af-9c342c023ade",
+      "FEMALE": "39240785-d534-47fd-85c4-f4a80c00c98b"
+    },
+    "ELF": {
+      "MALE": "e8169a2a-e140-407b-aa4f-1fc0e5d57a5d",
+      "FEMALE": "d58976d5-ab26-41e5-a87a-26b3e27278ba"
+    },
+    "DROWELF": {
+      "MALE": "d726d0f6-370c-4642-908d-f76e6619998e",
+      "FEMALE": "73874d46-00e5-4bd1-91cc-49baf95a8226"
+    },
+    "DWARF": {
+      "MALE": "f33a4f90-f94e-4ed9-a6b1-0912e6b36c59",
+      "FEMALE": "011a64ae-8e3c-40b8-890d-67ae115af451"
+    },
+    "HALFELF": {
+      "MALE": "fe8c3f06-cc26-4f72-baa8-5706fb0140bb",
+      "FEMALE": "93bca9b7-7817-4899-9376-3665bd95d822"
+    },
+    "GNOME": {
+      "MALE": "37ad50dd-f6fd-4962-a32d-15481bacab6d",
+      "FEMALE": "01051ea7-1980-448f-9e24-9951f8b39670"
+    },
+    "HALFLING": {
+      "MALE": "c9d74a0f-4022-4113-ac06-05828dfa85a1",
+      "FEMALE": "9e9fb855-135b-423f-a7ce-0e9c98e6d06f"
+    },
+    "TIEFLING": {
+      "MALE": "f2c424e6-86e6-44e2-b04e-928482e9a76f",
+      "FEMALE": "5f3c0946-affb-4e95-a5b3-fd0a78d2dec8"
+    },
+    "GITHYANKI": {
+      "MALE": "c7f03941-b89c-4aa3-b74a-ad358b000331",
+      "FEMALE": "bdefb0d5-4cec-4878-9230-7d7dba7b62cf"
+    },
+    "DRAGONBORN": {
+      "MALE": "6c737cbd-3a0a-4ac9-a1d2-7794291e9951",
+      "FEMALE": "cc908c12-5f3f-42ae-b28c-c215c396b4bf"
+    },
+    "HALFORC": {
+      "MALE": "f1b30e64-6f44-484f-8f90-f9d0c34a6e8c",
+      "FEMALE": "4a54b4a2-8500-4207-964f-4ecfb9cdb778"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+COMMAND seat
+PASS spirit Target_Help
+PASS spirit Throw_Throw
+PASS spirit Projectile_Jump
+PASS spirit Shout_Dash
+PASS spirit Shout_Disengage
+CAST Target_FKX_steward_d343749f37b7
+COMMAND seats
+CHECK serving=0 nextSeat=2
+COMMAND seat
+PASS spirit Target_Help
+PASS spirit Throw_Throw
+PASS spirit Projectile_Jump
+PASS spirit Shout_Dash
+PASS spirit Shout_Disengage
+CAST Target_FKX_steward2_a042aec51285
+COMMAND seats
+CHECK spirit seat=2 str=10 ally=1 summon=1
+CHECK serving=1 nextSeat=3
+COMMAND seats
+CHECK serving=0 nextSeat=3

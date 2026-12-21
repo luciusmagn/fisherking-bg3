@@ -1,0 +1,11902 @@
+[
+  {
+    "name": "FK_Fordkeeper_DGB_F",
+    "level": 0,
+    "points": 13658,
+    "inside": 0,
+    "minMm": 12.54,
+    "at": [
+      6,
+      73
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_DGB_F",
+    "level": 1,
+    "points": 13661,
+    "inside": 0,
+    "minMm": 14.27,
+    "at": [
+      8,
+      75
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_DGB_F",
+    "level": 2,
+    "points": 13660,
+    "inside": 0,
+    "minMm": 16.72,
+    "at": [
+      8,
+      79
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_DGB_F",
+    "level": 3,
+    "points": 13735,
+    "inside": 0,
+    "minMm": 15.12,
+    "at": [
+      6,
+      75
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_DGB_F",
+    "level": 4,
+    "points": 13733,
+    "inside": 0,
+    "minMm": 17.81,
+    "at": [
+      0,
+      64
+    ]
+  },
+  {
+    "name": "FK_Whisper_DGB_F",
+    "level": 0,
+    "points": 13636,
+    "inside": 0,
+    "minMm": 12.99,
+    "at": [
+      -14,
+      71
+    ]
+  },
+  {
+    "name": "FK_Whisper_DGB_F",
+    "level": 1,
+    "points": 13647,
+    "inside": 0,
+    "minMm": 14.35,
+    "at": [
+      5,
+      79
+    ]
+  },
+  {
+    "name": "FK_Whisper_DGB_F",
+    "level": 2,
+    "points": 13647,
+    "inside": 0,
+    "minMm": 17.31,
+    "at": [
+      2,
+      79
+    ]
+  },
+  {
+    "name": "FK_Whisper_DGB_F",
+    "level": 3,
+    "points": 13722,
+    "inside": 0,
+    "minMm": 16.31,
+    "at": [
+      -15,
+      69
+    ]
+  },
+  {
+    "name": "FK_Whisper_DGB_F",
+    "level": 4,
+    "points": 13698,
+    "inside": 0,
+    "minMm": 17.39,
+    "at": [
+      0,
+      73
+    ]
+  },
+  {
+    "name": "FK_FirstCall_DGB_F",
+    "level": 0,
+    "points": 13696,
+    "inside": 0,
+    "minMm": 12.9,
+    "at": [
+      14,
+      69
+    ]
+  },
+  {
+    "name": "FK_FirstCall_DGB_F",
+    "level": 1,
+    "points": 13695,
+    "inside": 0,
+    "minMm": 14.65,
+    "at": [
+      27,
+      77
+    ]
+  },
+  {
+    "name": "FK_FirstCall_DGB_F",
+    "level": 2,
+    "points": 13697,
+    "inside": 0,
+    "minMm": 17.32,
+    "at": [
+      -26,
+      78
+    ]
+  },
+  {
+    "name": "FK_FirstCall_DGB_F",
+    "level": 3,
+    "points": 13726,
+    "inside": 0,
+    "minMm": 18.84,
+    "at": [
+      22,
+      74
+    ]
+  },
+  {
+    "name": "FK_FirstCall_DGB_F",
+    "level": 4,
+    "points": 13726,
+    "inside": 0,
+    "minMm": 21.7,
+    "at": [
+      30,
+      78
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_DGB_F",
+    "level": 0,
+    "points": 13605,
+    "inside": 0,
+    "minMm": 11.05,
+    "at": [
+      4,
+      70
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_DGB_F",
+    "level": 1,
+    "points": 13612,
+    "inside": 0,
+    "minMm": 3.24,
+    "at": [
+      9,
+      71
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_DGB_F",
+    "level": 2,
+    "points": 13618,
+    "inside": 0,
+    "minMm": 14.4,
+    "at": [
+      22,
+      78
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_DGB_F",
+    "level": 3,
+    "points": 13645,
+    "inside": 0,
+    "minMm": 8.75,
+    "at": [
+      6,
+      64
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_DGB_F",
+    "level": 4,
+    "points": 13622,
+    "inside": 0,
+    "minMm": 20.8,
+    "at": [
+      0,
+      74
+    ]
+  },
+  {
+    "name": "FK_Turnkey_DGB_F",
+    "level": 0,
+    "points": 13603,
+    "inside": 0,
+    "minMm": 13.35,
+    "at": [
+      -14,
+      72
+    ]
+  },
+  {
+    "name": "FK_Turnkey_DGB_F",
+    "level": 1,
+    "points": 13611,
+    "inside": 0,
+    "minMm": 14.31,
+    "at": [
+      0,
+      78
+    ]
+  },
+  {
+    "name": "FK_Turnkey_DGB_F",
+    "level": 2,
+    "points": 13618,
+    "inside": 0,
+    "minMm": 16.49,
+    "at": [
+      0,
+      79
+    ]
+  },
+  {
+    "name": "FK_Turnkey_DGB_F",
+    "level": 3,
+    "points": 13645,
+    "inside": 0,
+    "minMm": 15.81,
+    "at": [
+      -14,
+      71
+    ]
+  },
+  {
+    "name": "FK_Turnkey_DGB_F",
+    "level": 4,
+    "points": 13622,
+    "inside": 0,
+    "minMm": 20.57,
+    "at": [
+      0,
+      74
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_DGB_F",
+    "level": 0,
+    "points": 13736,
+    "inside": 0,
+    "minMm": 12.22,
+    "at": [
+      11,
+      77
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_DGB_F",
+    "level": 1,
+    "points": 13744,
+    "inside": 0,
+    "minMm": 15.03,
+    "at": [
+      0,
+      79
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_DGB_F",
+    "level": 2,
+    "points": 13769,
+    "inside": 0,
+    "minMm": 15.45,
+    "at": [
+      6,
+      79
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_DGB_F",
+    "level": 3,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 14.23,
+    "at": [
+      7,
+      79
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_DGB_F",
+    "level": 4,
+    "points": 13788,
+    "inside": 0,
+    "minMm": 21.68,
+    "at": [
+      5,
+      79
+    ]
+  },
+  {
+    "name": "FK_LastWord_DGB_F",
+    "level": 0,
+    "tails": 2
+  },
+  {
+    "name": "FK_LastWord_DGB_F",
+    "level": 1,
+    "tails": 2
+  },
+  {
+    "name": "FK_LastWord_DGB_F",
+    "level": 2,
+    "tails": 2
+  },
+  {
+    "name": "FK_LastWord_DGB_F",
+    "level": 3,
+    "tails": 2
+  },
+  {
+    "name": "FK_LastWord_DGB_F",
+    "level": 4,
+    "tails": 2
+  },
+  {
+    "name": "FK_WarCry_DGB_F",
+    "level": 0,
+    "points": 12198,
+    "inside": 0,
+    "minMm": 14.83,
+    "at": [
+      -6,
+      69
+    ]
+  },
+  {
+    "name": "FK_WarCry_DGB_F",
+    "level": 1,
+    "points": 12198,
+    "inside": 0,
+    "minMm": 16.0,
+    "at": [
+      -12,
+      77
+    ]
+  },
+  {
+    "name": "FK_WarCry_DGB_F",
+    "level": 2,
+    "points": 12126,
+    "inside": 0,
+    "minMm": 18.35,
+    "at": [
+      -7,
+      79
+    ]
+  },
+  {
+    "name": "FK_WarCry_DGB_F",
+    "level": 3,
+    "points": 11868,
+    "inside": 0,
+    "minMm": 18.32,
+    "at": [
+      -16,
+      74
+    ]
+  },
+  {
+    "name": "FK_WarCry_DGB_F",
+    "level": 4,
+    "points": 11868,
+    "inside": 0,
+    "minMm": 23.27,
+    "at": [
+      -8,
+      73
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_DGB_F",
+    "level": 0,
+    "points": 13714,
+    "inside": 0,
+    "minMm": 14.61,
+    "at": [
+      -9,
+      78
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_DGB_F",
+    "level": 1,
+    "points": 13718,
+    "inside": 0,
+    "minMm": 15.4,
+    "at": [
+      -11,
+      73
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_DGB_F",
+    "level": 2,
+    "points": 13731,
+    "inside": 0,
+    "minMm": 16.72,
+    "at": [
+      0,
+      79
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_DGB_F",
+    "level": 3,
+    "points": 13740,
+    "inside": 0,
+    "minMm": 18.63,
+    "at": [
+      1,
+      78
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_DGB_F",
+    "level": 4,
+    "points": 13738,
+    "inside": 0,
+    "minMm": 21.4,
+    "at": [
+      0,
+      79
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_DGB_F",
+    "level": 0,
+    "points": 13787,
+    "inside": 0,
+    "minMm": 12.51,
+    "at": [
+      -11,
+      79
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_DGB_F",
+    "level": 1,
+    "points": 13776,
+    "inside": 0,
+    "minMm": 16.82,
+    "at": [
+      -11,
+      74
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_DGB_F",
+    "level": 2,
+    "points": 13767,
+    "inside": 0,
+    "minMm": 15.22,
+    "at": [
+      -23,
+      79
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_DGB_F",
+    "level": 3,
+    "points": 13794,
+    "inside": 0,
+    "minMm": 18.05,
+    "at": [
+      2,
+      76
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_DGB_F",
+    "level": 4,
+    "points": 13802,
+    "inside": 0,
+    "minMm": 19.27,
+    "at": [
+      0,
+      77
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_DGB_F",
+    "level": 0,
+    "points": 13605,
+    "inside": 0,
+    "minMm": 13.64,
+    "at": [
+      32,
+      74
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_DGB_F",
+    "level": 1,
+    "points": 13612,
+    "inside": 0,
+    "minMm": 15.48,
+    "at": [
+      32,
+      66
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_DGB_F",
+    "level": 2,
+    "points": 13618,
+    "inside": 0,
+    "minMm": 17.39,
+    "at": [
+      -21,
+      78
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_DGB_F",
+    "level": 3,
+    "points": 13645,
+    "inside": 0,
+    "minMm": 17.82,
+    "at": [
+      33,
+      74
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_DGB_F",
+    "level": 4,
+    "points": 13623,
+    "inside": 0,
+    "minMm": 21.27,
+    "at": [
+      -13,
+      75
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_DGB_F",
+    "level": 0,
+    "points": 13605,
+    "inside": 0,
+    "minMm": 13.4,
+    "at": [
+      32,
+      73
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_DGB_F",
+    "level": 1,
+    "points": 13612,
+    "inside": 0,
+    "minMm": 16.22,
+    "at": [
+      31,
+      65
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_DGB_F",
+    "level": 2,
+    "points": 13618,
+    "inside": 0,
+    "minMm": 17.19,
+    "at": [
+      -22,
+      78
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_DGB_F",
+    "level": 3,
+    "points": 13645,
+    "inside": 0,
+    "minMm": 18.77,
+    "at": [
+      33,
+      74
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_DGB_F",
+    "level": 4,
+    "points": 13623,
+    "inside": 0,
+    "minMm": 22.14,
+    "at": [
+      -20,
+      75
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_DGB_F",
+    "level": 0,
+    "points": 8033,
+    "inside": 0,
+    "minMm": 11.89,
+    "at": [
+      -6,
+      79
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_DGB_F",
+    "level": 1,
+    "points": 8046,
+    "inside": 0,
+    "minMm": 15.17,
+    "at": [
+      -25,
+      68
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_DGB_F",
+    "level": 2,
+    "points": 8113,
+    "inside": 0,
+    "minMm": 12.83,
+    "at": [
+      -27,
+      66
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_DGB_F",
+    "level": 3,
+    "points": 8041,
+    "inside": 0,
+    "minMm": 17.02,
+    "at": [
+      -17,
+      74
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_DGB_F",
+    "level": 4,
+    "points": 8183,
+    "inside": 0,
+    "minMm": 20.18,
+    "at": [
+      0,
+      75
+    ]
+  },
+  {
+    "name": "FK_MayRevel_DGB_F",
+    "level": 0,
+    "points": 13605,
+    "inside": 0,
+    "minMm": 12.61,
+    "at": [
+      32,
+      73
+    ]
+  },
+  {
+    "name": "FK_MayRevel_DGB_F",
+    "level": 1,
+    "points": 13612,
+    "inside": 0,
+    "minMm": 16.25,
+    "at": [
+      36,
+      75
+    ]
+  },
+  {
+    "name": "FK_MayRevel_DGB_F",
+    "level": 2,
+    "points": 13618,
+    "inside": 0,
+    "minMm": 15.56,
+    "at": [
+      37,
+      78
+    ]
+  },
+  {
+    "name": "FK_MayRevel_DGB_F",
+    "level": 3,
+    "points": 13645,
+    "inside": 0,
+    "minMm": 20.74,
+    "at": [
+      30,
+      75
+    ]
+  },
+  {
+    "name": "FK_MayRevel_DGB_F",
+    "level": 4,
+    "points": 13623,
+    "inside": 0,
+    "minMm": 20.37,
+    "at": [
+      0,
+      75
+    ]
+  },
+  {
+    "name": "FK_HighJustice_DGB_F",
+    "level": 0,
+    "points": 13604,
+    "inside": 0,
+    "minMm": 12.4,
+    "at": [
+      32,
+      73
+    ]
+  },
+  {
+    "name": "FK_HighJustice_DGB_F",
+    "level": 1,
+    "points": 13612,
+    "inside": 0,
+    "minMm": 16.23,
+    "at": [
+      36,
+      75
+    ]
+  },
+  {
+    "name": "FK_HighJustice_DGB_F",
+    "level": 2,
+    "points": 13618,
+    "inside": 0,
+    "minMm": 15.05,
+    "at": [
+      -16,
+      78
+    ]
+  },
+  {
+    "name": "FK_HighJustice_DGB_F",
+    "level": 3,
+    "points": 13645,
+    "inside": 0,
+    "minMm": 20.78,
+    "at": [
+      30,
+      75
+    ]
+  },
+  {
+    "name": "FK_HighJustice_DGB_F",
+    "level": 4,
+    "points": 13622,
+    "inside": 0,
+    "minMm": 20.3,
+    "at": [
+      0,
+      75
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_DGB_F",
+    "level": 0,
+    "points": 13610,
+    "inside": 0,
+    "minMm": 42.43,
+    "at": [
+      -28,
+      69
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_DGB_F",
+    "level": 1,
+    "points": 13607,
+    "inside": 0,
+    "minMm": 45.4,
+    "at": [
+      -27,
+      71
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_DGB_F",
+    "level": 2,
+    "points": 13638,
+    "inside": 0,
+    "minMm": 51.45,
+    "at": [
+      -29,
+      69
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_DGB_F",
+    "level": 3,
+    "points": 13671,
+    "inside": 0,
+    "minMm": 55.92,
+    "at": [
+      -26,
+      74
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_DGB_F",
+    "level": 4,
+    "points": 13663,
+    "inside": 0,
+    "minMm": 57.85,
+    "at": [
+      -28,
+      70
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_DGB_M",
+    "level": 0,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 13.54,
+    "at": [
+      24,
+      27
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_DGB_M",
+    "level": 1,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 15.4,
+    "at": [
+      -12,
+      65
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_DGB_M",
+    "level": 2,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 17.8,
+    "at": [
+      -11,
+      60
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_DGB_M",
+    "level": 3,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 16.43,
+    "at": [
+      -15,
+      62
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_DGB_M",
+    "level": 4,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 18.54,
+    "at": [
+      -46,
+      30
+    ]
+  },
+  {
+    "name": "FK_Whisper_DGB_M",
+    "level": 0,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 11.34,
+    "at": [
+      7,
+      41
+    ]
+  },
+  {
+    "name": "FK_Whisper_DGB_M",
+    "level": 1,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 14.24,
+    "at": [
+      6,
+      41
+    ]
+  },
+  {
+    "name": "FK_Whisper_DGB_M",
+    "level": 2,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 17.0,
+    "at": [
+      6,
+      41
+    ]
+  },
+  {
+    "name": "FK_Whisper_DGB_M",
+    "level": 3,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 18.15,
+    "at": [
+      2,
+      38
+    ]
+  },
+  {
+    "name": "FK_Whisper_DGB_M",
+    "level": 4,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 7.9,
+    "at": [
+      3,
+      40
+    ]
+  },
+  {
+    "name": "FK_FirstCall_DGB_M",
+    "level": 0,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 12.91,
+    "at": [
+      13,
+      68
+    ]
+  },
+  {
+    "name": "FK_FirstCall_DGB_M",
+    "level": 1,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 16.47,
+    "at": [
+      26,
+      76
+    ]
+  },
+  {
+    "name": "FK_FirstCall_DGB_M",
+    "level": 2,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 18.29,
+    "at": [
+      -9,
+      53
+    ]
+  },
+  {
+    "name": "FK_FirstCall_DGB_M",
+    "level": 3,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 18.17,
+    "at": [
+      9,
+      65
+    ]
+  },
+  {
+    "name": "FK_FirstCall_DGB_M",
+    "level": 4,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 20.24,
+    "at": [
+      -30,
+      39
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_DGB_M",
+    "level": 0,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 11.02,
+    "at": [
+      4,
+      70
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_DGB_M",
+    "level": 1,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 1.83,
+    "at": [
+      9,
+      71
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_DGB_M",
+    "level": 2,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 12.84,
+    "at": [
+      22,
+      78
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_DGB_M",
+    "level": 3,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 7.97,
+    "at": [
+      7,
+      60
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_DGB_M",
+    "level": 4,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 21.68,
+    "at": [
+      0,
+      60
+    ]
+  },
+  {
+    "name": "FK_Turnkey_DGB_M",
+    "level": 0,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 11.82,
+    "at": [
+      1,
+      42
+    ]
+  },
+  {
+    "name": "FK_Turnkey_DGB_M",
+    "level": 1,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 14.48,
+    "at": [
+      14,
+      44
+    ]
+  },
+  {
+    "name": "FK_Turnkey_DGB_M",
+    "level": 2,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 16.81,
+    "at": [
+      7,
+      43
+    ]
+  },
+  {
+    "name": "FK_Turnkey_DGB_M",
+    "level": 3,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 19.76,
+    "at": [
+      5,
+      43
+    ]
+  },
+  {
+    "name": "FK_Turnkey_DGB_M",
+    "level": 4,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 8.11,
+    "at": [
+      0,
+      41
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_DGB_M",
+    "level": 0,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 10.48,
+    "at": [
+      11,
+      45
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_DGB_M",
+    "level": 1,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 14.65,
+    "at": [
+      -16,
+      54
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_DGB_M",
+    "level": 2,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 17.55,
+    "at": [
+      5,
+      47
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_DGB_M",
+    "level": 3,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 14.47,
+    "at": [
+      11,
+      47
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_DGB_M",
+    "level": 4,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 16.28,
+    "at": [
+      2,
+      47
+    ]
+  },
+  {
+    "name": "FK_LastWord_DGB_M",
+    "level": 0,
+    "tails": 2
+  },
+  {
+    "name": "FK_LastWord_DGB_M",
+    "level": 1,
+    "tails": 2
+  },
+  {
+    "name": "FK_LastWord_DGB_M",
+    "level": 2,
+    "tails": 2
+  },
+  {
+    "name": "FK_LastWord_DGB_M",
+    "level": 3,
+    "tails": 2
+  },
+  {
+    "name": "FK_LastWord_DGB_M",
+    "level": 4,
+    "tails": 2
+  },
+  {
+    "name": "FK_WarCry_DGB_M",
+    "level": 0,
+    "points": 12642,
+    "inside": 0,
+    "minMm": 15.31,
+    "at": [
+      12,
+      55
+    ]
+  },
+  {
+    "name": "FK_WarCry_DGB_M",
+    "level": 1,
+    "points": 12642,
+    "inside": 0,
+    "minMm": 17.02,
+    "at": [
+      12,
+      58
+    ]
+  },
+  {
+    "name": "FK_WarCry_DGB_M",
+    "level": 2,
+    "points": 12608,
+    "inside": 0,
+    "minMm": 17.55,
+    "at": [
+      12,
+      51
+    ]
+  },
+  {
+    "name": "FK_WarCry_DGB_M",
+    "level": 3,
+    "points": 12376,
+    "inside": 0,
+    "minMm": 20.2,
+    "at": [
+      16,
+      54
+    ]
+  },
+  {
+    "name": "FK_WarCry_DGB_M",
+    "level": 4,
+    "points": 12376,
+    "inside": 0,
+    "minMm": 18.82,
+    "at": [
+      -8,
+      45
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_DGB_M",
+    "level": 0,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 14.18,
+    "at": [
+      -10,
+      67
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_DGB_M",
+    "level": 1,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 15.52,
+    "at": [
+      -10,
+      66
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_DGB_M",
+    "level": 2,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 17.36,
+    "at": [
+      0,
+      70
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_DGB_M",
+    "level": 3,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 17.14,
+    "at": [
+      -6,
+      68
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_DGB_M",
+    "level": 4,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 21.1,
+    "at": [
+      0,
+      70
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_DGB_M",
+    "level": 0,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 12.87,
+    "at": [
+      11,
+      47
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_DGB_M",
+    "level": 1,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 14.59,
+    "at": [
+      11,
+      55
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_DGB_M",
+    "level": 2,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 15.95,
+    "at": [
+      24,
+      67
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_DGB_M",
+    "level": 3,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 15.25,
+    "at": [
+      5,
+      49
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_DGB_M",
+    "level": 4,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 22.17,
+    "at": [
+      0,
+      76
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_DGB_M",
+    "level": 0,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 12.52,
+    "at": [
+      13,
+      48
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_DGB_M",
+    "level": 1,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 14.81,
+    "at": [
+      16,
+      54
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_DGB_M",
+    "level": 2,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 18.26,
+    "at": [
+      13,
+      52
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_DGB_M",
+    "level": 3,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 14.37,
+    "at": [
+      15,
+      56
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_DGB_M",
+    "level": 4,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 19.98,
+    "at": [
+      -14,
+      47
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_DGB_M",
+    "level": 0,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 12.32,
+    "at": [
+      13,
+      48
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_DGB_M",
+    "level": 1,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 14.4,
+    "at": [
+      16,
+      54
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_DGB_M",
+    "level": 2,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 17.94,
+    "at": [
+      13,
+      52
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_DGB_M",
+    "level": 3,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 13.71,
+    "at": [
+      15,
+      56
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_DGB_M",
+    "level": 4,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 21.17,
+    "at": [
+      -14,
+      47
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_DGB_M",
+    "level": 0,
+    "points": 8418,
+    "inside": 0,
+    "minMm": 12.32,
+    "at": [
+      13,
+      48
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_DGB_M",
+    "level": 1,
+    "points": 8433,
+    "inside": 0,
+    "minMm": 13.61,
+    "at": [
+      18,
+      56
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_DGB_M",
+    "level": 2,
+    "points": 8511,
+    "inside": 0,
+    "minMm": 15.13,
+    "at": [
+      -26,
+      62
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_DGB_M",
+    "level": 3,
+    "points": 8416,
+    "inside": 0,
+    "minMm": 14.75,
+    "at": [
+      16,
+      56
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_DGB_M",
+    "level": 4,
+    "points": 8573,
+    "inside": 0,
+    "minMm": 18.81,
+    "at": [
+      4,
+      46
+    ]
+  },
+  {
+    "name": "FK_MayRevel_DGB_M",
+    "level": 0,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 13.35,
+    "at": [
+      33,
+      67
+    ]
+  },
+  {
+    "name": "FK_MayRevel_DGB_M",
+    "level": 1,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 14.06,
+    "at": [
+      10,
+      48
+    ]
+  },
+  {
+    "name": "FK_MayRevel_DGB_M",
+    "level": 2,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 16.68,
+    "at": [
+      12,
+      52
+    ]
+  },
+  {
+    "name": "FK_MayRevel_DGB_M",
+    "level": 3,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 13.91,
+    "at": [
+      10,
+      48
+    ]
+  },
+  {
+    "name": "FK_MayRevel_DGB_M",
+    "level": 4,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 22.46,
+    "at": [
+      0,
+      74
+    ]
+  },
+  {
+    "name": "FK_HighJustice_DGB_M",
+    "level": 0,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 13.23,
+    "at": [
+      33,
+      67
+    ]
+  },
+  {
+    "name": "FK_HighJustice_DGB_M",
+    "level": 1,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 13.75,
+    "at": [
+      12,
+      50
+    ]
+  },
+  {
+    "name": "FK_HighJustice_DGB_M",
+    "level": 2,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 16.5,
+    "at": [
+      -26,
+      65
+    ]
+  },
+  {
+    "name": "FK_HighJustice_DGB_M",
+    "level": 3,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 13.59,
+    "at": [
+      10,
+      48
+    ]
+  },
+  {
+    "name": "FK_HighJustice_DGB_M",
+    "level": 4,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 22.45,
+    "at": [
+      0,
+      74
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_DGB_M",
+    "level": 0,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 36.02,
+    "at": [
+      -32,
+      27
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_DGB_M",
+    "level": 1,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 34.09,
+    "at": [
+      -32,
+      29
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_DGB_M",
+    "level": 2,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 48.38,
+    "at": [
+      -33,
+      22
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_DGB_M",
+    "level": 3,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 46.27,
+    "at": [
+      -30,
+      24
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_DGB_M",
+    "level": 4,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 39.58,
+    "at": [
+      -32,
+      33
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_DWR_F",
+    "level": 0,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 10.62,
+    "at": [
+      7,
+      73
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_DWR_F",
+    "level": 1,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 11.6,
+    "at": [
+      6,
+      74
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_DWR_F",
+    "level": 2,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 13.07,
+    "at": [
+      2,
+      70
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_DWR_F",
+    "level": 3,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 13.16,
+    "at": [
+      6,
+      75
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_DWR_F",
+    "level": 4,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 12.79,
+    "at": [
+      1,
+      64
+    ]
+  },
+  {
+    "name": "FK_Whisper_DWR_F",
+    "level": 0,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 10.63,
+    "at": [
+      -13,
+      71
+    ]
+  },
+  {
+    "name": "FK_Whisper_DWR_F",
+    "level": 1,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 11.9,
+    "at": [
+      -12,
+      75
+    ]
+  },
+  {
+    "name": "FK_Whisper_DWR_F",
+    "level": 2,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 13.08,
+    "at": [
+      -12,
+      68
+    ]
+  },
+  {
+    "name": "FK_Whisper_DWR_F",
+    "level": 3,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 13.71,
+    "at": [
+      -16,
+      69
+    ]
+  },
+  {
+    "name": "FK_Whisper_DWR_F",
+    "level": 4,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 14.66,
+    "at": [
+      -14,
+      71
+    ]
+  },
+  {
+    "name": "FK_FirstCall_DWR_F",
+    "level": 0,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 10.37,
+    "at": [
+      29,
+      77
+    ]
+  },
+  {
+    "name": "FK_FirstCall_DWR_F",
+    "level": 1,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 11.57,
+    "at": [
+      33,
+      79
+    ]
+  },
+  {
+    "name": "FK_FirstCall_DWR_F",
+    "level": 2,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 13.68,
+    "at": [
+      -28,
+      78
+    ]
+  },
+  {
+    "name": "FK_FirstCall_DWR_F",
+    "level": 3,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 13.49,
+    "at": [
+      26,
+      75
+    ]
+  },
+  {
+    "name": "FK_FirstCall_DWR_F",
+    "level": 4,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 15.39,
+    "at": [
+      0,
+      59
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_DWR_F",
+    "level": 0,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 3.75,
+    "at": [
+      5,
+      70
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_DWR_F",
+    "level": 1,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 4.61,
+    "at": [
+      -25,
+      71
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_DWR_F",
+    "level": 2,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 11.38,
+    "at": [
+      23,
+      78
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_DWR_F",
+    "level": 3,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 9.04,
+    "at": [
+      -25,
+      61
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_DWR_F",
+    "level": 4,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 15.29,
+    "at": [
+      0,
+      60
+    ]
+  },
+  {
+    "name": "FK_Turnkey_DWR_F",
+    "level": 0,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 10.35,
+    "at": [
+      -14,
+      72
+    ]
+  },
+  {
+    "name": "FK_Turnkey_DWR_F",
+    "level": 1,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 11.81,
+    "at": [
+      -13,
+      73
+    ]
+  },
+  {
+    "name": "FK_Turnkey_DWR_F",
+    "level": 2,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 13.47,
+    "at": [
+      -12,
+      78
+    ]
+  },
+  {
+    "name": "FK_Turnkey_DWR_F",
+    "level": 3,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 13.55,
+    "at": [
+      24,
+      47
+    ]
+  },
+  {
+    "name": "FK_Turnkey_DWR_F",
+    "level": 4,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 10.07,
+    "at": [
+      2,
+      42
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_DWR_F",
+    "level": 0,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 10.31,
+    "at": [
+      33,
+      79
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_DWR_F",
+    "level": 1,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 11.55,
+    "at": [
+      12,
+      77
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_DWR_F",
+    "level": 2,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 13.07,
+    "at": [
+      7,
+      79
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_DWR_F",
+    "level": 3,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 12.32,
+    "at": [
+      7,
+      79
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_DWR_F",
+    "level": 4,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 14.89,
+    "at": [
+      4,
+      47
+    ]
+  },
+  {
+    "name": "FK_LastWord_DWR_F",
+    "level": 0,
+    "tails": 2
+  },
+  {
+    "name": "FK_LastWord_DWR_F",
+    "level": 1,
+    "tails": 2
+  },
+  {
+    "name": "FK_LastWord_DWR_F",
+    "level": 2,
+    "tails": 2
+  },
+  {
+    "name": "FK_LastWord_DWR_F",
+    "level": 3,
+    "tails": 2
+  },
+  {
+    "name": "FK_LastWord_DWR_F",
+    "level": 4,
+    "tails": 2
+  },
+  {
+    "name": "FK_WarCry_DWR_F",
+    "level": 0,
+    "points": 12848,
+    "inside": 0,
+    "minMm": 11.26,
+    "at": [
+      -12,
+      73
+    ]
+  },
+  {
+    "name": "FK_WarCry_DWR_F",
+    "level": 1,
+    "points": 12848,
+    "inside": 0,
+    "minMm": 12.51,
+    "at": [
+      -12,
+      76
+    ]
+  },
+  {
+    "name": "FK_WarCry_DWR_F",
+    "level": 2,
+    "points": 12818,
+    "inside": 0,
+    "minMm": 14.02,
+    "at": [
+      -7,
+      78
+    ]
+  },
+  {
+    "name": "FK_WarCry_DWR_F",
+    "level": 3,
+    "points": 12582,
+    "inside": 0,
+    "minMm": 14.57,
+    "at": [
+      -16,
+      73
+    ]
+  },
+  {
+    "name": "FK_WarCry_DWR_F",
+    "level": 4,
+    "points": 12582,
+    "inside": 0,
+    "minMm": 15.73,
+    "at": [
+      8,
+      73
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_DWR_F",
+    "level": 0,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 10.88,
+    "at": [
+      -7,
+      67
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_DWR_F",
+    "level": 1,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 11.5,
+    "at": [
+      -8,
+      67
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_DWR_F",
+    "level": 2,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 14.33,
+    "at": [
+      0,
+      79
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_DWR_F",
+    "level": 3,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 11.55,
+    "at": [
+      -6,
+      68
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_DWR_F",
+    "level": 4,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 16.43,
+    "at": [
+      0,
+      70
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_DWR_F",
+    "level": 0,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 10.37,
+    "at": [
+      -12,
+      79
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_DWR_F",
+    "level": 1,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 11.6,
+    "at": [
+      -12,
+      74
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_DWR_F",
+    "level": 2,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 12.95,
+    "at": [
+      -25,
+      79
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_DWR_F",
+    "level": 3,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 12.97,
+    "at": [
+      3,
+      76
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_DWR_F",
+    "level": 4,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 16.37,
+    "at": [
+      0,
+      76
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_DWR_F",
+    "level": 0,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 10.3,
+    "at": [
+      33,
+      61
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_DWR_F",
+    "level": 1,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 11.16,
+    "at": [
+      39,
+      66
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_DWR_F",
+    "level": 2,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 13.77,
+    "at": [
+      43,
+      77
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_DWR_F",
+    "level": 3,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 12.05,
+    "at": [
+      37,
+      71
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_DWR_F",
+    "level": 4,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 17.03,
+    "at": [
+      -29,
+      75
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_DWR_F",
+    "level": 0,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 10.4,
+    "at": [
+      33,
+      60
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_DWR_F",
+    "level": 1,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 10.96,
+    "at": [
+      39,
+      65
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_DWR_F",
+    "level": 2,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 13.79,
+    "at": [
+      42,
+      77
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_DWR_F",
+    "level": 3,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 11.89,
+    "at": [
+      36,
+      70
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_DWR_F",
+    "level": 4,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 16.98,
+    "at": [
+      -29,
+      75
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_DWR_F",
+    "level": 0,
+    "points": 8283,
+    "inside": 0,
+    "minMm": 9.16,
+    "at": [
+      -27,
+      71
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_DWR_F",
+    "level": 1,
+    "points": 8297,
+    "inside": 0,
+    "minMm": 11.63,
+    "at": [
+      -27,
+      71
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_DWR_F",
+    "level": 2,
+    "points": 8290,
+    "inside": 0,
+    "minMm": 10.7,
+    "at": [
+      -27,
+      70
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_DWR_F",
+    "level": 3,
+    "points": 8253,
+    "inside": 0,
+    "minMm": 12.94,
+    "at": [
+      41,
+      74
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_DWR_F",
+    "level": 4,
+    "points": 8392,
+    "inside": 0,
+    "minMm": 16.14,
+    "at": [
+      -28,
+      75
+    ]
+  },
+  {
+    "name": "FK_MayRevel_DWR_F",
+    "level": 0,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 10.27,
+    "at": [
+      34,
+      73
+    ]
+  },
+  {
+    "name": "FK_MayRevel_DWR_F",
+    "level": 1,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 10.65,
+    "at": [
+      37,
+      65
+    ]
+  },
+  {
+    "name": "FK_MayRevel_DWR_F",
+    "level": 2,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 12.41,
+    "at": [
+      -29,
+      78
+    ]
+  },
+  {
+    "name": "FK_MayRevel_DWR_F",
+    "level": 3,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 11.14,
+    "at": [
+      33,
+      67
+    ]
+  },
+  {
+    "name": "FK_MayRevel_DWR_F",
+    "level": 4,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 17.39,
+    "at": [
+      29,
+      75
+    ]
+  },
+  {
+    "name": "FK_HighJustice_DWR_F",
+    "level": 0,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 10.23,
+    "at": [
+      34,
+      73
+    ]
+  },
+  {
+    "name": "FK_HighJustice_DWR_F",
+    "level": 1,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 10.54,
+    "at": [
+      37,
+      65
+    ]
+  },
+  {
+    "name": "FK_HighJustice_DWR_F",
+    "level": 2,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 12.13,
+    "at": [
+      -28,
+      78
+    ]
+  },
+  {
+    "name": "FK_HighJustice_DWR_F",
+    "level": 3,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 10.61,
+    "at": [
+      34,
+      60
+    ]
+  },
+  {
+    "name": "FK_HighJustice_DWR_F",
+    "level": 4,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 17.3,
+    "at": [
+      29,
+      75
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_DWR_F",
+    "level": 0,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 33.99,
+    "at": [
+      -29,
+      62
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_DWR_F",
+    "level": 1,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 36.9,
+    "at": [
+      -30,
+      66
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_DWR_F",
+    "level": 2,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 41.29,
+    "at": [
+      28,
+      76
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_DWR_F",
+    "level": 3,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 45.26,
+    "at": [
+      -28,
+      66
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_DWR_F",
+    "level": 4,
+    "points": 14577,
+    "inside": 0,
+    "minMm": 48.16,
+    "at": [
+      -34,
+      33
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_DWR_M",
+    "level": 0,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 12.08,
+    "at": [
+      -17,
+      64
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_DWR_M",
+    "level": 1,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 13.65,
+    "at": [
+      35,
+      31
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_DWR_M",
+    "level": 2,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 15.25,
+    "at": [
+      35,
+      31
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_DWR_M",
+    "level": 3,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 14.54,
+    "at": [
+      -18,
+      62
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_DWR_M",
+    "level": 4,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 17.37,
+    "at": [
+      0,
+      63
+    ]
+  },
+  {
+    "name": "FK_Whisper_DWR_M",
+    "level": 0,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 11.05,
+    "at": [
+      8,
+      41
+    ]
+  },
+  {
+    "name": "FK_Whisper_DWR_M",
+    "level": 1,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 13.61,
+    "at": [
+      -15,
+      71
+    ]
+  },
+  {
+    "name": "FK_Whisper_DWR_M",
+    "level": 2,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 14.27,
+    "at": [
+      1,
+      38
+    ]
+  },
+  {
+    "name": "FK_Whisper_DWR_M",
+    "level": 3,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 15.49,
+    "at": [
+      10,
+      41
+    ]
+  },
+  {
+    "name": "FK_Whisper_DWR_M",
+    "level": 4,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 16.36,
+    "at": [
+      27,
+      47
+    ]
+  },
+  {
+    "name": "FK_FirstCall_DWR_M",
+    "level": 0,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 11.8,
+    "at": [
+      -11,
+      53
+    ]
+  },
+  {
+    "name": "FK_FirstCall_DWR_M",
+    "level": 1,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 13.67,
+    "at": [
+      -11,
+      53
+    ]
+  },
+  {
+    "name": "FK_FirstCall_DWR_M",
+    "level": 2,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 15.36,
+    "at": [
+      -9,
+      54
+    ]
+  },
+  {
+    "name": "FK_FirstCall_DWR_M",
+    "level": 3,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 17.57,
+    "at": [
+      14,
+      50
+    ]
+  },
+  {
+    "name": "FK_FirstCall_DWR_M",
+    "level": 4,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 17.43,
+    "at": [
+      -35,
+      40
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_DWR_M",
+    "level": 0,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 4.01,
+    "at": [
+      7,
+      70
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_DWR_M",
+    "level": 1,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 7.53,
+    "at": [
+      -31,
+      71
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_DWR_M",
+    "level": 2,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 13.52,
+    "at": [
+      26,
+      78
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_DWR_M",
+    "level": 3,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 12.23,
+    "at": [
+      -30,
+      61
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_DWR_M",
+    "level": 4,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 14.75,
+    "at": [
+      0,
+      60
+    ]
+  },
+  {
+    "name": "FK_Turnkey_DWR_M",
+    "level": 0,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 9.87,
+    "at": [
+      13,
+      43
+    ]
+  },
+  {
+    "name": "FK_Turnkey_DWR_M",
+    "level": 1,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 12.42,
+    "at": [
+      -3,
+      36
+    ]
+  },
+  {
+    "name": "FK_Turnkey_DWR_M",
+    "level": 2,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 14.78,
+    "at": [
+      7,
+      41
+    ]
+  },
+  {
+    "name": "FK_Turnkey_DWR_M",
+    "level": 3,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 11.84,
+    "at": [
+      0,
+      39
+    ]
+  },
+  {
+    "name": "FK_Turnkey_DWR_M",
+    "level": 4,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 9.24,
+    "at": [
+      0,
+      41
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_DWR_M",
+    "level": 0,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 12.3,
+    "at": [
+      -16,
+      54
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_DWR_M",
+    "level": 1,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 13.22,
+    "at": [
+      17,
+      45
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_DWR_M",
+    "level": 2,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 13.05,
+    "at": [
+      13,
+      46
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_DWR_M",
+    "level": 3,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 16.18,
+    "at": [
+      -18,
+      55
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_DWR_M",
+    "level": 4,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 11.69,
+    "at": [
+      6,
+      47
+    ]
+  },
+  {
+    "name": "FK_LastWord_DWR_M",
+    "level": 0,
+    "tails": 2
+  },
+  {
+    "name": "FK_LastWord_DWR_M",
+    "level": 1,
+    "tails": 2
+  },
+  {
+    "name": "FK_LastWord_DWR_M",
+    "level": 2,
+    "tails": 2
+  },
+  {
+    "name": "FK_LastWord_DWR_M",
+    "level": 3,
+    "tails": 2
+  },
+  {
+    "name": "FK_LastWord_DWR_M",
+    "level": 4,
+    "tails": 2
+  },
+  {
+    "name": "FK_WarCry_DWR_M",
+    "level": 0,
+    "points": 15296,
+    "inside": 0,
+    "minMm": 13.1,
+    "at": [
+      14,
+      54
+    ]
+  },
+  {
+    "name": "FK_WarCry_DWR_M",
+    "level": 1,
+    "points": 15296,
+    "inside": 0,
+    "minMm": 14.64,
+    "at": [
+      15,
+      54
+    ]
+  },
+  {
+    "name": "FK_WarCry_DWR_M",
+    "level": 2,
+    "points": 15244,
+    "inside": 0,
+    "minMm": 15.93,
+    "at": [
+      15,
+      52
+    ]
+  },
+  {
+    "name": "FK_WarCry_DWR_M",
+    "level": 3,
+    "points": 15026,
+    "inside": 0,
+    "minMm": 17.42,
+    "at": [
+      20,
+      55
+    ]
+  },
+  {
+    "name": "FK_WarCry_DWR_M",
+    "level": 4,
+    "points": 15016,
+    "inside": 0,
+    "minMm": 19.0,
+    "at": [
+      -10,
+      45
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_DWR_M",
+    "level": 0,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 13.33,
+    "at": [
+      -10,
+      36
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_DWR_M",
+    "level": 1,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 14.24,
+    "at": [
+      -9,
+      68
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_DWR_M",
+    "level": 2,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 17.0,
+    "at": [
+      -7,
+      68
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_DWR_M",
+    "level": 3,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 15.53,
+    "at": [
+      -7,
+      68
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_DWR_M",
+    "level": 4,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 13.15,
+    "at": [
+      -1,
+      42
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_DWR_M",
+    "level": 0,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 12.63,
+    "at": [
+      14,
+      54
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_DWR_M",
+    "level": 1,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 13.75,
+    "at": [
+      13,
+      55
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_DWR_M",
+    "level": 2,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 16.05,
+    "at": [
+      29,
+      67
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_DWR_M",
+    "level": 3,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 15.83,
+    "at": [
+      7,
+      58
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_DWR_M",
+    "level": 4,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 16.33,
+    "at": [
+      0,
+      49
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_DWR_M",
+    "level": 0,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 11.9,
+    "at": [
+      39,
+      60
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_DWR_M",
+    "level": 1,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 13.83,
+    "at": [
+      43,
+      63
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_DWR_M",
+    "level": 2,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 14.62,
+    "at": [
+      15,
+      51
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_DWR_M",
+    "level": 3,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 15.18,
+    "at": [
+      17,
+      56
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_DWR_M",
+    "level": 4,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 13.29,
+    "at": [
+      -17,
+      47
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_DWR_M",
+    "level": 0,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 11.94,
+    "at": [
+      39,
+      60
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_DWR_M",
+    "level": 1,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 13.9,
+    "at": [
+      43,
+      63
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_DWR_M",
+    "level": 2,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 14.49,
+    "at": [
+      15,
+      51
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_DWR_M",
+    "level": 3,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 14.82,
+    "at": [
+      17,
+      56
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_DWR_M",
+    "level": 4,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 12.94,
+    "at": [
+      -17,
+      47
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_DWR_M",
+    "level": 0,
+    "points": 9713,
+    "inside": 0,
+    "minMm": 11.57,
+    "at": [
+      -7,
+      47
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_DWR_M",
+    "level": 1,
+    "points": 9730,
+    "inside": 0,
+    "minMm": 13.36,
+    "at": [
+      22,
+      56
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_DWR_M",
+    "level": 2,
+    "points": 9724,
+    "inside": 0,
+    "minMm": 13.42,
+    "at": [
+      -26,
+      66
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_DWR_M",
+    "level": 3,
+    "points": 9692,
+    "inside": 0,
+    "minMm": 14.4,
+    "at": [
+      23,
+      56
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_DWR_M",
+    "level": 4,
+    "points": 9844,
+    "inside": 0,
+    "minMm": 14.5,
+    "at": [
+      9,
+      47
+    ]
+  },
+  {
+    "name": "FK_MayRevel_DWR_M",
+    "level": 0,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 12.38,
+    "at": [
+      39,
+      59
+    ]
+  },
+  {
+    "name": "FK_MayRevel_DWR_M",
+    "level": 1,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 13.92,
+    "at": [
+      45,
+      57
+    ]
+  },
+  {
+    "name": "FK_MayRevel_DWR_M",
+    "level": 2,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 14.82,
+    "at": [
+      49,
+      65
+    ]
+  },
+  {
+    "name": "FK_MayRevel_DWR_M",
+    "level": 3,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 14.91,
+    "at": [
+      31,
+      56
+    ]
+  },
+  {
+    "name": "FK_MayRevel_DWR_M",
+    "level": 4,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 19.01,
+    "at": [
+      -9,
+      47
+    ]
+  },
+  {
+    "name": "FK_HighJustice_DWR_M",
+    "level": 0,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 12.03,
+    "at": [
+      15,
+      48
+    ]
+  },
+  {
+    "name": "FK_HighJustice_DWR_M",
+    "level": 1,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 13.83,
+    "at": [
+      45,
+      56
+    ]
+  },
+  {
+    "name": "FK_HighJustice_DWR_M",
+    "level": 2,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 14.67,
+    "at": [
+      15,
+      39
+    ]
+  },
+  {
+    "name": "FK_HighJustice_DWR_M",
+    "level": 3,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 14.86,
+    "at": [
+      22,
+      56
+    ]
+  },
+  {
+    "name": "FK_HighJustice_DWR_M",
+    "level": 4,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 19.38,
+    "at": [
+      -9,
+      47
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_DWR_M",
+    "level": 0,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 31.95,
+    "at": [
+      -40,
+      24
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_DWR_M",
+    "level": 1,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 27.16,
+    "at": [
+      -41,
+      29
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_DWR_M",
+    "level": 2,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 40.19,
+    "at": [
+      -43,
+      24
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_DWR_M",
+    "level": 3,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 38.19,
+    "at": [
+      -39,
+      24
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_DWR_M",
+    "level": 4,
+    "points": 17415,
+    "inside": 0,
+    "minMm": 31.31,
+    "at": [
+      -41,
+      33
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_GNO_F",
+    "level": 0,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 8.84,
+    "at": [
+      9,
+      76
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_GNO_F",
+    "level": 1,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 9.88,
+    "at": [
+      8,
+      75
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_GNO_F",
+    "level": 2,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 11.35,
+    "at": [
+      10,
+      79
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_GNO_F",
+    "level": 3,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 11.26,
+    "at": [
+      6,
+      75
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_GNO_F",
+    "level": 4,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 12.23,
+    "at": [
+      1,
+      64
+    ]
+  },
+  {
+    "name": "FK_Whisper_GNO_F",
+    "level": 0,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 8.84,
+    "at": [
+      -13,
+      73
+    ]
+  },
+  {
+    "name": "FK_Whisper_GNO_F",
+    "level": 1,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 10.09,
+    "at": [
+      -12,
+      75
+    ]
+  },
+  {
+    "name": "FK_Whisper_GNO_F",
+    "level": 2,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 11.76,
+    "at": [
+      6,
+      79
+    ]
+  },
+  {
+    "name": "FK_Whisper_GNO_F",
+    "level": 3,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 11.73,
+    "at": [
+      -15,
+      69
+    ]
+  },
+  {
+    "name": "FK_Whisper_GNO_F",
+    "level": 4,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 13.01,
+    "at": [
+      -15,
+      71
+    ]
+  },
+  {
+    "name": "FK_FirstCall_GNO_F",
+    "level": 0,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 8.9,
+    "at": [
+      28,
+      77
+    ]
+  },
+  {
+    "name": "FK_FirstCall_GNO_F",
+    "level": 1,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 9.81,
+    "at": [
+      26,
+      76
+    ]
+  },
+  {
+    "name": "FK_FirstCall_GNO_F",
+    "level": 2,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 11.56,
+    "at": [
+      -27,
+      78
+    ]
+  },
+  {
+    "name": "FK_FirstCall_GNO_F",
+    "level": 3,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 12.61,
+    "at": [
+      25,
+      75
+    ]
+  },
+  {
+    "name": "FK_FirstCall_GNO_F",
+    "level": 4,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 14.18,
+    "at": [
+      31,
+      78
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_GNO_F",
+    "level": 0,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 5.56,
+    "at": [
+      5,
+      70
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_GNO_F",
+    "level": 1,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 5.57,
+    "at": [
+      9,
+      71
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_GNO_F",
+    "level": 2,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 10.1,
+    "at": [
+      23,
+      78
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_GNO_F",
+    "level": 3,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 8.33,
+    "at": [
+      -7,
+      61
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_GNO_F",
+    "level": 4,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 14.43,
+    "at": [
+      7,
+      74
+    ]
+  },
+  {
+    "name": "FK_Turnkey_GNO_F",
+    "level": 0,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 8.7,
+    "at": [
+      -14,
+      72
+    ]
+  },
+  {
+    "name": "FK_Turnkey_GNO_F",
+    "level": 1,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 10.11,
+    "at": [
+      -12,
+      76
+    ]
+  },
+  {
+    "name": "FK_Turnkey_GNO_F",
+    "level": 2,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 11.25,
+    "at": [
+      -12,
+      78
+    ]
+  },
+  {
+    "name": "FK_Turnkey_GNO_F",
+    "level": 3,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 11.61,
+    "at": [
+      -11,
+      74
+    ]
+  },
+  {
+    "name": "FK_Turnkey_GNO_F",
+    "level": 4,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 11.87,
+    "at": [
+      23,
+      48
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_GNO_F",
+    "level": 0,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 8.78,
+    "at": [
+      11,
+      79
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_GNO_F",
+    "level": 1,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 9.54,
+    "at": [
+      11,
+      77
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_GNO_F",
+    "level": 2,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 10.88,
+    "at": [
+      7,
+      79
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_GNO_F",
+    "level": 3,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 10.82,
+    "at": [
+      12,
+      78
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_GNO_F",
+    "level": 4,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 14.19,
+    "at": [
+      5,
+      79
+    ]
+  },
+  {
+    "name": "FK_LastWord_GNO_F",
+    "level": 0,
+    "tails": 2
+  },
+  {
+    "name": "FK_LastWord_GNO_F",
+    "level": 1,
+    "tails": 2
+  },
+  {
+    "name": "FK_LastWord_GNO_F",
+    "level": 2,
+    "tails": 2
+  },
+  {
+    "name": "FK_LastWord_GNO_F",
+    "level": 3,
+    "tails": 2
+  },
+  {
+    "name": "FK_LastWord_GNO_F",
+    "level": 4,
+    "tails": 2
+  },
+  {
+    "name": "FK_WarCry_GNO_F",
+    "level": 0,
+    "points": 12158,
+    "inside": 0,
+    "minMm": 9.41,
+    "at": [
+      -12,
+      74
+    ]
+  },
+  {
+    "name": "FK_WarCry_GNO_F",
+    "level": 1,
+    "points": 12158,
+    "inside": 0,
+    "minMm": 10.52,
+    "at": [
+      -12,
+      76
+    ]
+  },
+  {
+    "name": "FK_WarCry_GNO_F",
+    "level": 2,
+    "points": 12126,
+    "inside": 0,
+    "minMm": 11.96,
+    "at": [
+      -14,
+      78
+    ]
+  },
+  {
+    "name": "FK_WarCry_GNO_F",
+    "level": 3,
+    "points": 11868,
+    "inside": 0,
+    "minMm": 12.59,
+    "at": [
+      -17,
+      73
+    ]
+  },
+  {
+    "name": "FK_WarCry_GNO_F",
+    "level": 4,
+    "points": 11868,
+    "inside": 0,
+    "minMm": 15.53,
+    "at": [
+      -8,
+      73
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_GNO_F",
+    "level": 0,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 9.5,
+    "at": [
+      -11,
+      75
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_GNO_F",
+    "level": 1,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 10.19,
+    "at": [
+      -11,
+      77
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_GNO_F",
+    "level": 2,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 12.18,
+    "at": [
+      -7,
+      74
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_GNO_F",
+    "level": 3,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 13.77,
+    "at": [
+      -7,
+      71
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_GNO_F",
+    "level": 4,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 14.05,
+    "at": [
+      0,
+      70
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_GNO_F",
+    "level": 0,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 8.87,
+    "at": [
+      -12,
+      79
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_GNO_F",
+    "level": 1,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 10.26,
+    "at": [
+      -12,
+      74
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_GNO_F",
+    "level": 2,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 11.65,
+    "at": [
+      24,
+      79
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_GNO_F",
+    "level": 3,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 12.45,
+    "at": [
+      -11,
+      76
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_GNO_F",
+    "level": 4,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 14.16,
+    "at": [
+      0,
+      76
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_GNO_F",
+    "level": 0,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 9.41,
+    "at": [
+      32,
+      73
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_GNO_F",
+    "level": 1,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 10.44,
+    "at": [
+      33,
+      70
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_GNO_F",
+    "level": 2,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 12.68,
+    "at": [
+      11,
+      78
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_GNO_F",
+    "level": 3,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 12.36,
+    "at": [
+      34,
+      74
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_GNO_F",
+    "level": 4,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 14.59,
+    "at": [
+      -28,
+      75
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_GNO_F",
+    "level": 0,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 9.41,
+    "at": [
+      32,
+      73
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_GNO_F",
+    "level": 1,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 10.44,
+    "at": [
+      33,
+      70
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_GNO_F",
+    "level": 2,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 13.02,
+    "at": [
+      40,
+      78
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_GNO_F",
+    "level": 3,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 13.07,
+    "at": [
+      34,
+      74
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_GNO_F",
+    "level": 4,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 15.84,
+    "at": [
+      -28,
+      75
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_GNO_F",
+    "level": 0,
+    "points": 7940,
+    "inside": 0,
+    "minMm": 8.01,
+    "at": [
+      -26,
+      74
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_GNO_F",
+    "level": 1,
+    "points": 7950,
+    "inside": 0,
+    "minMm": 9.77,
+    "at": [
+      -29,
+      75
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_GNO_F",
+    "level": 2,
+    "points": 8016,
+    "inside": 0,
+    "minMm": 9.55,
+    "at": [
+      -26,
+      68
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_GNO_F",
+    "level": 3,
+    "points": 7916,
+    "inside": 0,
+    "minMm": 11.1,
+    "at": [
+      -16,
+      75
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_GNO_F",
+    "level": 4,
+    "points": 8053,
+    "inside": 0,
+    "minMm": 12.96,
+    "at": [
+      -28,
+      75
+    ]
+  },
+  {
+    "name": "FK_MayRevel_GNO_F",
+    "level": 0,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 9.09,
+    "at": [
+      32,
+      73
+    ]
+  },
+  {
+    "name": "FK_MayRevel_GNO_F",
+    "level": 1,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 10.48,
+    "at": [
+      34,
+      66
+    ]
+  },
+  {
+    "name": "FK_MayRevel_GNO_F",
+    "level": 2,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 11.91,
+    "at": [
+      39,
+      78
+    ]
+  },
+  {
+    "name": "FK_MayRevel_GNO_F",
+    "level": 3,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 13.37,
+    "at": [
+      31,
+      74
+    ]
+  },
+  {
+    "name": "FK_MayRevel_GNO_F",
+    "level": 4,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 16.22,
+    "at": [
+      29,
+      75
+    ]
+  },
+  {
+    "name": "FK_HighJustice_GNO_F",
+    "level": 0,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 9.06,
+    "at": [
+      32,
+      73
+    ]
+  },
+  {
+    "name": "FK_HighJustice_GNO_F",
+    "level": 1,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 10.54,
+    "at": [
+      34,
+      66
+    ]
+  },
+  {
+    "name": "FK_HighJustice_GNO_F",
+    "level": 2,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 11.67,
+    "at": [
+      11,
+      78
+    ]
+  },
+  {
+    "name": "FK_HighJustice_GNO_F",
+    "level": 3,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 13.39,
+    "at": [
+      31,
+      74
+    ]
+  },
+  {
+    "name": "FK_HighJustice_GNO_F",
+    "level": 4,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 16.15,
+    "at": [
+      29,
+      75
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_GNO_F",
+    "level": 0,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 27.36,
+    "at": [
+      -28,
+      69
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_GNO_F",
+    "level": 1,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 30.74,
+    "at": [
+      -28,
+      70
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_GNO_F",
+    "level": 2,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 34.73,
+    "at": [
+      -29,
+      69
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_GNO_F",
+    "level": 3,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 35.67,
+    "at": [
+      -27,
+      73
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_GNO_F",
+    "level": 4,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 39.09,
+    "at": [
+      -28,
+      70
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_GNO_M",
+    "level": 0,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 9.97,
+    "at": [
+      8,
+      74
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_GNO_M",
+    "level": 1,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 10.98,
+    "at": [
+      6,
+      75
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_GNO_M",
+    "level": 2,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 12.14,
+    "at": [
+      2,
+      70
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_GNO_M",
+    "level": 3,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 12.54,
+    "at": [
+      7,
+      75
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_GNO_M",
+    "level": 4,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 12.1,
+    "at": [
+      1,
+      64
+    ]
+  },
+  {
+    "name": "FK_Whisper_GNO_M",
+    "level": 0,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 10.11,
+    "at": [
+      -14,
+      72
+    ]
+  },
+  {
+    "name": "FK_Whisper_GNO_M",
+    "level": 1,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 11.32,
+    "at": [
+      -12,
+      75
+    ]
+  },
+  {
+    "name": "FK_Whisper_GNO_M",
+    "level": 2,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 12.31,
+    "at": [
+      -12,
+      68
+    ]
+  },
+  {
+    "name": "FK_Whisper_GNO_M",
+    "level": 3,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 13.15,
+    "at": [
+      -16,
+      69
+    ]
+  },
+  {
+    "name": "FK_Whisper_GNO_M",
+    "level": 4,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 13.7,
+    "at": [
+      -15,
+      71
+    ]
+  },
+  {
+    "name": "FK_FirstCall_GNO_M",
+    "level": 0,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 9.68,
+    "at": [
+      28,
+      76
+    ]
+  },
+  {
+    "name": "FK_FirstCall_GNO_M",
+    "level": 1,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 10.97,
+    "at": [
+      33,
+      79
+    ]
+  },
+  {
+    "name": "FK_FirstCall_GNO_M",
+    "level": 2,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 12.95,
+    "at": [
+      -29,
+      78
+    ]
+  },
+  {
+    "name": "FK_FirstCall_GNO_M",
+    "level": 3,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 13.2,
+    "at": [
+      27,
+      75
+    ]
+  },
+  {
+    "name": "FK_FirstCall_GNO_M",
+    "level": 4,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 15.28,
+    "at": [
+      0,
+      59
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_GNO_M",
+    "level": 0,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 4.06,
+    "at": [
+      6,
+      70
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_GNO_M",
+    "level": 1,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 5.98,
+    "at": [
+      -26,
+      71
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_GNO_M",
+    "level": 2,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 11.18,
+    "at": [
+      24,
+      78
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_GNO_M",
+    "level": 3,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 10.21,
+    "at": [
+      -26,
+      61
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_GNO_M",
+    "level": 4,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 16.14,
+    "at": [
+      8,
+      74
+    ]
+  },
+  {
+    "name": "FK_Turnkey_GNO_M",
+    "level": 0,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 9.78,
+    "at": [
+      -15,
+      72
+    ]
+  },
+  {
+    "name": "FK_Turnkey_GNO_M",
+    "level": 1,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 11.29,
+    "at": [
+      -13,
+      74
+    ]
+  },
+  {
+    "name": "FK_Turnkey_GNO_M",
+    "level": 2,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 12.8,
+    "at": [
+      -13,
+      70
+    ]
+  },
+  {
+    "name": "FK_Turnkey_GNO_M",
+    "level": 3,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 13.08,
+    "at": [
+      -15,
+      71
+    ]
+  },
+  {
+    "name": "FK_Turnkey_GNO_M",
+    "level": 4,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 13.33,
+    "at": [
+      30,
+      50
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_GNO_M",
+    "level": 0,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 9.84,
+    "at": [
+      31,
+      79
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_GNO_M",
+    "level": 1,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 10.52,
+    "at": [
+      12,
+      77
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_GNO_M",
+    "level": 2,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 12.52,
+    "at": [
+      8,
+      79
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_GNO_M",
+    "level": 3,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 11.36,
+    "at": [
+      12,
+      78
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_GNO_M",
+    "level": 4,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 15.88,
+    "at": [
+      6,
+      79
+    ]
+  },
+  {
+    "name": "FK_LastWord_GNO_M",
+    "level": 0,
+    "tails": 2
+  },
+  {
+    "name": "FK_LastWord_GNO_M",
+    "level": 1,
+    "tails": 2
+  },
+  {
+    "name": "FK_LastWord_GNO_M",
+    "level": 2,
+    "tails": 2
+  },
+  {
+    "name": "FK_LastWord_GNO_M",
+    "level": 3,
+    "tails": 2
+  },
+  {
+    "name": "FK_LastWord_GNO_M",
+    "level": 4,
+    "tails": 2
+  },
+  {
+    "name": "FK_WarCry_GNO_M",
+    "level": 0,
+    "points": 13046,
+    "inside": 0,
+    "minMm": 10.61,
+    "at": [
+      -12,
+      74
+    ]
+  },
+  {
+    "name": "FK_WarCry_GNO_M",
+    "level": 1,
+    "points": 13046,
+    "inside": 0,
+    "minMm": 11.81,
+    "at": [
+      -13,
+      76
+    ]
+  },
+  {
+    "name": "FK_WarCry_GNO_M",
+    "level": 2,
+    "points": 13018,
+    "inside": 0,
+    "minMm": 13.36,
+    "at": [
+      -15,
+      78
+    ]
+  },
+  {
+    "name": "FK_WarCry_GNO_M",
+    "level": 3,
+    "points": 12782,
+    "inside": 0,
+    "minMm": 13.9,
+    "at": [
+      -17,
+      73
+    ]
+  },
+  {
+    "name": "FK_WarCry_GNO_M",
+    "level": 4,
+    "points": 12782,
+    "inside": 0,
+    "minMm": 15.06,
+    "at": [
+      -8,
+      73
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_GNO_M",
+    "level": 0,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 10.08,
+    "at": [
+      -7,
+      67
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_GNO_M",
+    "level": 1,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 11.05,
+    "at": [
+      5,
+      72
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_GNO_M",
+    "level": 2,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 13.28,
+    "at": [
+      0,
+      79
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_GNO_M",
+    "level": 3,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 11.17,
+    "at": [
+      -6,
+      68
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_GNO_M",
+    "level": 4,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 15.59,
+    "at": [
+      0,
+      70
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_GNO_M",
+    "level": 0,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 9.8,
+    "at": [
+      -12,
+      79
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_GNO_M",
+    "level": 1,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 10.55,
+    "at": [
+      -12,
+      74
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_GNO_M",
+    "level": 2,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 12.31,
+    "at": [
+      25,
+      79
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_GNO_M",
+    "level": 3,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 12.22,
+    "at": [
+      3,
+      76
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_GNO_M",
+    "level": 4,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 15.38,
+    "at": [
+      0,
+      76
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_GNO_M",
+    "level": 0,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 9.65,
+    "at": [
+      34,
+      66
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_GNO_M",
+    "level": 1,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 10.67,
+    "at": [
+      41,
+      74
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_GNO_M",
+    "level": 2,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 12.98,
+    "at": [
+      43,
+      78
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_GNO_M",
+    "level": 3,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 11.73,
+    "at": [
+      -15,
+      75
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_GNO_M",
+    "level": 4,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 15.71,
+    "at": [
+      -30,
+      75
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_GNO_M",
+    "level": 0,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 9.97,
+    "at": [
+      34,
+      66
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_GNO_M",
+    "level": 1,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 10.64,
+    "at": [
+      36,
+      66
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_GNO_M",
+    "level": 2,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 12.96,
+    "at": [
+      43,
+      78
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_GNO_M",
+    "level": 3,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 11.56,
+    "at": [
+      -15,
+      75
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_GNO_M",
+    "level": 4,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 15.66,
+    "at": [
+      -30,
+      75
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_GNO_M",
+    "level": 0,
+    "points": 8376,
+    "inside": 0,
+    "minMm": 9.2,
+    "at": [
+      -28,
+      78
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_GNO_M",
+    "level": 1,
+    "points": 8392,
+    "inside": 0,
+    "minMm": 10.52,
+    "at": [
+      -29,
+      75
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_GNO_M",
+    "level": 2,
+    "points": 8384,
+    "inside": 0,
+    "minMm": 9.7,
+    "at": [
+      -28,
+      72
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_GNO_M",
+    "level": 3,
+    "points": 8350,
+    "inside": 0,
+    "minMm": 12.43,
+    "at": [
+      -13,
+      75
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_GNO_M",
+    "level": 4,
+    "points": 8484,
+    "inside": 0,
+    "minMm": 14.99,
+    "at": [
+      -27,
+      75
+    ]
+  },
+  {
+    "name": "FK_MayRevel_GNO_M",
+    "level": 0,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 9.82,
+    "at": [
+      35,
+      73
+    ]
+  },
+  {
+    "name": "FK_MayRevel_GNO_M",
+    "level": 1,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 10.23,
+    "at": [
+      38,
+      66
+    ]
+  },
+  {
+    "name": "FK_MayRevel_GNO_M",
+    "level": 2,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 12.02,
+    "at": [
+      42,
+      77
+    ]
+  },
+  {
+    "name": "FK_MayRevel_GNO_M",
+    "level": 3,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 11.98,
+    "at": [
+      34,
+      69
+    ]
+  },
+  {
+    "name": "FK_MayRevel_GNO_M",
+    "level": 4,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 16.29,
+    "at": [
+      -30,
+      75
+    ]
+  },
+  {
+    "name": "FK_HighJustice_GNO_M",
+    "level": 0,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 9.77,
+    "at": [
+      35,
+      73
+    ]
+  },
+  {
+    "name": "FK_HighJustice_GNO_M",
+    "level": 1,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 10.17,
+    "at": [
+      38,
+      65
+    ]
+  },
+  {
+    "name": "FK_HighJustice_GNO_M",
+    "level": 2,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 11.53,
+    "at": [
+      -28,
+      78
+    ]
+  },
+  {
+    "name": "FK_HighJustice_GNO_M",
+    "level": 3,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 11.95,
+    "at": [
+      34,
+      69
+    ]
+  },
+  {
+    "name": "FK_HighJustice_GNO_M",
+    "level": 4,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 16.12,
+    "at": [
+      -30,
+      75
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_GNO_M",
+    "level": 0,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 33.21,
+    "at": [
+      -30,
+      67
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_GNO_M",
+    "level": 1,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 34.97,
+    "at": [
+      -31,
+      69
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_GNO_M",
+    "level": 2,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 38.12,
+    "at": [
+      -33,
+      62
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_GNO_M",
+    "level": 3,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 39.64,
+    "at": [
+      -28,
+      68
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_GNO_M",
+    "level": 4,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 45.51,
+    "at": [
+      31,
+      66
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_GTY_F",
+    "level": 0,
+    "points": 11590,
+    "inside": 0,
+    "minMm": 8.85,
+    "at": [
+      -11,
+      64
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_GTY_F",
+    "level": 1,
+    "points": 11593,
+    "inside": 0,
+    "minMm": 11.03,
+    "at": [
+      -10,
+      68
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_GTY_F",
+    "level": 2,
+    "points": 11592,
+    "inside": 0,
+    "minMm": 13.89,
+    "at": [
+      5,
+      75
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_GTY_F",
+    "level": 3,
+    "points": 11644,
+    "inside": 0,
+    "minMm": 10.04,
+    "at": [
+      -13,
+      62
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_GTY_F",
+    "level": 4,
+    "points": 11612,
+    "inside": 0,
+    "minMm": 16.7,
+    "at": [
+      0,
+      64
+    ]
+  },
+  {
+    "name": "FK_Whisper_GTY_F",
+    "level": 0,
+    "points": 11559,
+    "inside": 0,
+    "minMm": 9.09,
+    "at": [
+      -13,
+      66
+    ]
+  },
+  {
+    "name": "FK_Whisper_GTY_F",
+    "level": 1,
+    "points": 11571,
+    "inside": 0,
+    "minMm": 11.04,
+    "at": [
+      -11,
+      69
+    ]
+  },
+  {
+    "name": "FK_Whisper_GTY_F",
+    "level": 2,
+    "points": 11579,
+    "inside": 0,
+    "minMm": 13.93,
+    "at": [
+      -9,
+      77
+    ]
+  },
+  {
+    "name": "FK_Whisper_GTY_F",
+    "level": 3,
+    "points": 11647,
+    "inside": 0,
+    "minMm": 9.94,
+    "at": [
+      -13,
+      69
+    ]
+  },
+  {
+    "name": "FK_Whisper_GTY_F",
+    "level": 4,
+    "points": 11627,
+    "inside": 0,
+    "minMm": 14.2,
+    "at": [
+      40,
+      66
+    ]
+  },
+  {
+    "name": "FK_FirstCall_GTY_F",
+    "level": 0,
+    "points": 11606,
+    "inside": 0,
+    "minMm": 10.19,
+    "at": [
+      10,
+      67
+    ]
+  },
+  {
+    "name": "FK_FirstCall_GTY_F",
+    "level": 1,
+    "points": 11612,
+    "inside": 0,
+    "minMm": 11.55,
+    "at": [
+      23,
+      76
+    ]
+  },
+  {
+    "name": "FK_FirstCall_GTY_F",
+    "level": 2,
+    "points": 11641,
+    "inside": 0,
+    "minMm": 13.97,
+    "at": [
+      -24,
+      78
+    ]
+  },
+  {
+    "name": "FK_FirstCall_GTY_F",
+    "level": 3,
+    "points": 11661,
+    "inside": 0,
+    "minMm": 13.95,
+    "at": [
+      20,
+      74
+    ]
+  },
+  {
+    "name": "FK_FirstCall_GTY_F",
+    "level": 4,
+    "points": 11634,
+    "inside": 0,
+    "minMm": 16.94,
+    "at": [
+      28,
+      79
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_GTY_F",
+    "level": 0,
+    "points": 11462,
+    "inside": 0,
+    "minMm": 8.41,
+    "at": [
+      22,
+      78
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_GTY_F",
+    "level": 1,
+    "points": 11467,
+    "inside": 0,
+    "minMm": 1.97,
+    "at": [
+      7,
+      71
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_GTY_F",
+    "level": 2,
+    "points": 11498,
+    "inside": 0,
+    "minMm": 8.95,
+    "at": [
+      -21,
+      71
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_GTY_F",
+    "level": 3,
+    "points": 11533,
+    "inside": 0,
+    "minMm": 8.13,
+    "at": [
+      19,
+      69
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_GTY_F",
+    "level": 4,
+    "points": 11524,
+    "inside": 0,
+    "minMm": 17.88,
+    "at": [
+      6,
+      74
+    ]
+  },
+  {
+    "name": "FK_Turnkey_GTY_F",
+    "level": 0,
+    "points": 11462,
+    "inside": 0,
+    "minMm": 9.76,
+    "at": [
+      -13,
+      68
+    ]
+  },
+  {
+    "name": "FK_Turnkey_GTY_F",
+    "level": 1,
+    "points": 11467,
+    "inside": 0,
+    "minMm": 11.03,
+    "at": [
+      -12,
+      71
+    ]
+  },
+  {
+    "name": "FK_Turnkey_GTY_F",
+    "level": 2,
+    "points": 11498,
+    "inside": 0,
+    "minMm": 12.58,
+    "at": [
+      -10,
+      78
+    ]
+  },
+  {
+    "name": "FK_Turnkey_GTY_F",
+    "level": 3,
+    "points": 11533,
+    "inside": 0,
+    "minMm": 11.64,
+    "at": [
+      -12,
+      71
+    ]
+  },
+  {
+    "name": "FK_Turnkey_GTY_F",
+    "level": 4,
+    "points": 11524,
+    "inside": 0,
+    "minMm": 17.07,
+    "at": [
+      0,
+      74
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_GTY_F",
+    "level": 0,
+    "points": 11718,
+    "inside": 0,
+    "minMm": 9.04,
+    "at": [
+      9,
+      78
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_GTY_F",
+    "level": 1,
+    "points": 11719,
+    "inside": 0,
+    "minMm": 13.01,
+    "at": [
+      9,
+      79
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_GTY_F",
+    "level": 2,
+    "points": 11718,
+    "inside": 0,
+    "minMm": 12.53,
+    "at": [
+      5,
+      79
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_GTY_F",
+    "level": 3,
+    "points": 11726,
+    "inside": 0,
+    "minMm": 14.31,
+    "at": [
+      10,
+      78
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_GTY_F",
+    "level": 4,
+    "points": 11733,
+    "inside": 0,
+    "minMm": 16.58,
+    "at": [
+      5,
+      79
+    ]
+  },
+  {
+    "name": "FK_LastWord_GTY_F",
+    "level": 0,
+    "tails": 2
+  },
+  {
+    "name": "FK_LastWord_GTY_F",
+    "level": 1,
+    "tails": 2
+  },
+  {
+    "name": "FK_LastWord_GTY_F",
+    "level": 2,
+    "tails": 2
+  },
+  {
+    "name": "FK_LastWord_GTY_F",
+    "level": 3,
+    "tails": 2
+  },
+  {
+    "name": "FK_LastWord_GTY_F",
+    "level": 4,
+    "tails": 2
+  },
+  {
+    "name": "FK_WarCry_GTY_F",
+    "level": 0,
+    "points": 10376,
+    "inside": 0,
+    "minMm": 10.21,
+    "at": [
+      -10,
+      67
+    ]
+  },
+  {
+    "name": "FK_WarCry_GTY_F",
+    "level": 1,
+    "points": 10376,
+    "inside": 0,
+    "minMm": 11.98,
+    "at": [
+      -11,
+      68
+    ]
+  },
+  {
+    "name": "FK_WarCry_GTY_F",
+    "level": 2,
+    "points": 10320,
+    "inside": 0,
+    "minMm": 13.94,
+    "at": [
+      -6,
+      78
+    ]
+  },
+  {
+    "name": "FK_WarCry_GTY_F",
+    "level": 3,
+    "points": 10062,
+    "inside": 0,
+    "minMm": 12.95,
+    "at": [
+      -15,
+      73
+    ]
+  },
+  {
+    "name": "FK_WarCry_GTY_F",
+    "level": 4,
+    "points": 10062,
+    "inside": 0,
+    "minMm": 18.62,
+    "at": [
+      7,
+      73
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_GTY_F",
+    "level": 0,
+    "points": 11697,
+    "inside": 0,
+    "minMm": 10.03,
+    "at": [
+      -9,
+      65
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_GTY_F",
+    "level": 1,
+    "points": 11697,
+    "inside": 0,
+    "minMm": 12.41,
+    "at": [
+      -9,
+      66
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_GTY_F",
+    "level": 2,
+    "points": 11706,
+    "inside": 0,
+    "minMm": 13.51,
+    "at": [
+      0,
+      70
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_GTY_F",
+    "level": 3,
+    "points": 11723,
+    "inside": 0,
+    "minMm": 17.98,
+    "at": [
+      1,
+      76
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_GTY_F",
+    "level": 4,
+    "points": 11702,
+    "inside": 0,
+    "minMm": 16.46,
+    "at": [
+      0,
+      70
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_GTY_F",
+    "level": 0,
+    "points": 11739,
+    "inside": 0,
+    "minMm": 9.25,
+    "at": [
+      33,
+      67
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_GTY_F",
+    "level": 1,
+    "points": 11739,
+    "inside": 0,
+    "minMm": 13.23,
+    "at": [
+      -10,
+      74
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_GTY_F",
+    "level": 2,
+    "points": 11739,
+    "inside": 0,
+    "minMm": 11.62,
+    "at": [
+      34,
+      67
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_GTY_F",
+    "level": 3,
+    "points": 11735,
+    "inside": 0,
+    "minMm": 16.64,
+    "at": [
+      1,
+      76
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_GTY_F",
+    "level": 4,
+    "points": 11739,
+    "inside": 0,
+    "minMm": 16.14,
+    "at": [
+      0,
+      76
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_GTY_F",
+    "level": 0,
+    "points": 11462,
+    "inside": 0,
+    "minMm": 10.54,
+    "at": [
+      29,
+      73
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_GTY_F",
+    "level": 1,
+    "points": 11467,
+    "inside": 0,
+    "minMm": 12.95,
+    "at": [
+      28,
+      66
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_GTY_F",
+    "level": 2,
+    "points": 11498,
+    "inside": 0,
+    "minMm": 13.61,
+    "at": [
+      28,
+      70
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_GTY_F",
+    "level": 3,
+    "points": 11533,
+    "inside": 0,
+    "minMm": 15.89,
+    "at": [
+      29,
+      75
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_GTY_F",
+    "level": 4,
+    "points": 11524,
+    "inside": 0,
+    "minMm": 17.43,
+    "at": [
+      -18,
+      75
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_GTY_F",
+    "level": 0,
+    "points": 11462,
+    "inside": 0,
+    "minMm": 9.95,
+    "at": [
+      28,
+      67
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_GTY_F",
+    "level": 1,
+    "points": 11467,
+    "inside": 0,
+    "minMm": 13.32,
+    "at": [
+      33,
+      74
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_GTY_F",
+    "level": 2,
+    "points": 11498,
+    "inside": 0,
+    "minMm": 12.83,
+    "at": [
+      28,
+      65
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_GTY_F",
+    "level": 3,
+    "points": 11533,
+    "inside": 0,
+    "minMm": 16.2,
+    "at": [
+      29,
+      75
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_GTY_F",
+    "level": 4,
+    "points": 11524,
+    "inside": 0,
+    "minMm": 17.23,
+    "at": [
+      -19,
+      75
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_GTY_F",
+    "level": 0,
+    "points": 6959,
+    "inside": 0,
+    "minMm": 7.44,
+    "at": [
+      -22,
+      60
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_GTY_F",
+    "level": 1,
+    "points": 6971,
+    "inside": 0,
+    "minMm": 9.82,
+    "at": [
+      -23,
+      63
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_GTY_F",
+    "level": 2,
+    "points": 7068,
+    "inside": 0,
+    "minMm": 6.78,
+    "at": [
+      -25,
+      66
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_GTY_F",
+    "level": 3,
+    "points": 6992,
+    "inside": 0,
+    "minMm": 13.26,
+    "at": [
+      -17,
+      75
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_GTY_F",
+    "level": 4,
+    "points": 7096,
+    "inside": 0,
+    "minMm": 15.71,
+    "at": [
+      -24,
+      75
+    ]
+  },
+  {
+    "name": "FK_MayRevel_GTY_F",
+    "level": 0,
+    "points": 11462,
+    "inside": 0,
+    "minMm": 8.29,
+    "at": [
+      28,
+      67
+    ]
+  },
+  {
+    "name": "FK_MayRevel_GTY_F",
+    "level": 1,
+    "points": 11467,
+    "inside": 0,
+    "minMm": 13.17,
+    "at": [
+      33,
+      74
+    ]
+  },
+  {
+    "name": "FK_MayRevel_GTY_F",
+    "level": 2,
+    "points": 11498,
+    "inside": 0,
+    "minMm": 11.32,
+    "at": [
+      30,
+      65
+    ]
+  },
+  {
+    "name": "FK_MayRevel_GTY_F",
+    "level": 3,
+    "points": 11533,
+    "inside": 0,
+    "minMm": 16.26,
+    "at": [
+      27,
+      75
+    ]
+  },
+  {
+    "name": "FK_MayRevel_GTY_F",
+    "level": 4,
+    "points": 11524,
+    "inside": 0,
+    "minMm": 17.53,
+    "at": [
+      24,
+      75
+    ]
+  },
+  {
+    "name": "FK_HighJustice_GTY_F",
+    "level": 0,
+    "points": 11462,
+    "inside": 0,
+    "minMm": 8.02,
+    "at": [
+      28,
+      67
+    ]
+  },
+  {
+    "name": "FK_HighJustice_GTY_F",
+    "level": 1,
+    "points": 11467,
+    "inside": 0,
+    "minMm": 13.18,
+    "at": [
+      33,
+      74
+    ]
+  },
+  {
+    "name": "FK_HighJustice_GTY_F",
+    "level": 2,
+    "points": 11498,
+    "inside": 0,
+    "minMm": 11.57,
+    "at": [
+      30,
+      65
+    ]
+  },
+  {
+    "name": "FK_HighJustice_GTY_F",
+    "level": 3,
+    "points": 11533,
+    "inside": 0,
+    "minMm": 16.13,
+    "at": [
+      34,
+      75
+    ]
+  },
+  {
+    "name": "FK_HighJustice_GTY_F",
+    "level": 4,
+    "points": 11524,
+    "inside": 0,
+    "minMm": 17.73,
+    "at": [
+      24,
+      75
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_GTY_F",
+    "level": 0,
+    "points": 11569,
+    "inside": 0,
+    "minMm": 33.8,
+    "at": [
+      25,
+      79
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_GTY_F",
+    "level": 1,
+    "points": 11564,
+    "inside": 0,
+    "minMm": 37.04,
+    "at": [
+      25,
+      79
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_GTY_F",
+    "level": 2,
+    "points": 11542,
+    "inside": 0,
+    "minMm": 41.85,
+    "at": [
+      24,
+      79
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_GTY_F",
+    "level": 3,
+    "points": 11534,
+    "inside": 0,
+    "minMm": 46.62,
+    "at": [
+      -25,
+      76
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_GTY_F",
+    "level": 4,
+    "points": 11584,
+    "inside": 0,
+    "minMm": 44.67,
+    "at": [
+      -25,
+      73
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_GTY_M",
+    "level": 0,
+    "points": 12880,
+    "inside": 0,
+    "minMm": 12.24,
+    "at": [
+      8,
+      75
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_GTY_M",
+    "level": 1,
+    "points": 12879,
+    "inside": 0,
+    "minMm": 13.93,
+    "at": [
+      9,
+      76
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_GTY_M",
+    "level": 2,
+    "points": 12861,
+    "inside": 0,
+    "minMm": 16.21,
+    "at": [
+      9,
+      79
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_GTY_M",
+    "level": 3,
+    "points": 12951,
+    "inside": 0,
+    "minMm": 14.27,
+    "at": [
+      6,
+      75
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_GTY_M",
+    "level": 4,
+    "points": 12909,
+    "inside": 0,
+    "minMm": 20.72,
+    "at": [
+      15,
+      79
+    ]
+  },
+  {
+    "name": "FK_Whisper_GTY_M",
+    "level": 0,
+    "points": 12874,
+    "inside": 0,
+    "minMm": 12.47,
+    "at": [
+      -13,
+      71
+    ]
+  },
+  {
+    "name": "FK_Whisper_GTY_M",
+    "level": 1,
+    "points": 12871,
+    "inside": 0,
+    "minMm": 13.97,
+    "at": [
+      5,
+      79
+    ]
+  },
+  {
+    "name": "FK_Whisper_GTY_M",
+    "level": 2,
+    "points": 12860,
+    "inside": 0,
+    "minMm": 16.45,
+    "at": [
+      5,
+      79
+    ]
+  },
+  {
+    "name": "FK_Whisper_GTY_M",
+    "level": 3,
+    "points": 12944,
+    "inside": 0,
+    "minMm": 15.11,
+    "at": [
+      -14,
+      69
+    ]
+  },
+  {
+    "name": "FK_Whisper_GTY_M",
+    "level": 4,
+    "points": 12902,
+    "inside": 0,
+    "minMm": 19.48,
+    "at": [
+      0,
+      73
+    ]
+  },
+  {
+    "name": "FK_FirstCall_GTY_M",
+    "level": 0,
+    "points": 12984,
+    "inside": 0,
+    "minMm": 13.11,
+    "at": [
+      13,
+      69
+    ]
+  },
+  {
+    "name": "FK_FirstCall_GTY_M",
+    "level": 1,
+    "points": 12972,
+    "inside": 0,
+    "minMm": 14.04,
+    "at": [
+      26,
+      77
+    ]
+  },
+  {
+    "name": "FK_FirstCall_GTY_M",
+    "level": 2,
+    "points": 12951,
+    "inside": 0,
+    "minMm": 17.11,
+    "at": [
+      28,
+      78
+    ]
+  },
+  {
+    "name": "FK_FirstCall_GTY_M",
+    "level": 3,
+    "points": 13002,
+    "inside": 0,
+    "minMm": 18.62,
+    "at": [
+      26,
+      77
+    ]
+  },
+  {
+    "name": "FK_FirstCall_GTY_M",
+    "level": 4,
+    "points": 12896,
+    "inside": 0,
+    "minMm": 21.37,
+    "at": [
+      30,
+      79
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_GTY_M",
+    "level": 0,
+    "points": 12783,
+    "inside": 0,
+    "minMm": 11.09,
+    "at": [
+      26,
+      79
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_GTY_M",
+    "level": 1,
+    "points": 12775,
+    "inside": 0,
+    "minMm": 4.54,
+    "at": [
+      8,
+      71
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_GTY_M",
+    "level": 2,
+    "points": 12775,
+    "inside": 0,
+    "minMm": 13.28,
+    "at": [
+      21,
+      78
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_GTY_M",
+    "level": 3,
+    "points": 12815,
+    "inside": 0,
+    "minMm": 12.47,
+    "at": [
+      22,
+      69
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_GTY_M",
+    "level": 4,
+    "points": 12730,
+    "inside": 0,
+    "minMm": 20.71,
+    "at": [
+      7,
+      74
+    ]
+  },
+  {
+    "name": "FK_Turnkey_GTY_M",
+    "level": 0,
+    "points": 12799,
+    "inside": 0,
+    "minMm": 12.73,
+    "at": [
+      -14,
+      72
+    ]
+  },
+  {
+    "name": "FK_Turnkey_GTY_M",
+    "level": 1,
+    "points": 12792,
+    "inside": 0,
+    "minMm": 14.09,
+    "at": [
+      -12,
+      76
+    ]
+  },
+  {
+    "name": "FK_Turnkey_GTY_M",
+    "level": 2,
+    "points": 12795,
+    "inside": 0,
+    "minMm": 15.63,
+    "at": [
+      -11,
+      78
+    ]
+  },
+  {
+    "name": "FK_Turnkey_GTY_M",
+    "level": 3,
+    "points": 12840,
+    "inside": 0,
+    "minMm": 15.57,
+    "at": [
+      -11,
+      73
+    ]
+  },
+  {
+    "name": "FK_Turnkey_GTY_M",
+    "level": 4,
+    "points": 12762,
+    "inside": 0,
+    "minMm": 20.16,
+    "at": [
+      0,
+      74
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_GTY_M",
+    "level": 0,
+    "points": 13120,
+    "inside": 0,
+    "minMm": 10.83,
+    "at": [
+      11,
+      77
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_GTY_M",
+    "level": 1,
+    "points": 13120,
+    "inside": 0,
+    "minMm": 14.81,
+    "at": [
+      15,
+      77
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_GTY_M",
+    "level": 2,
+    "points": 13115,
+    "inside": 0,
+    "minMm": 14.45,
+    "at": [
+      6,
+      79
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_GTY_M",
+    "level": 3,
+    "points": 13170,
+    "inside": 0,
+    "minMm": 16.54,
+    "at": [
+      7,
+      79
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_GTY_M",
+    "level": 4,
+    "points": 13151,
+    "inside": 0,
+    "minMm": 20.4,
+    "at": [
+      5,
+      79
+    ]
+  },
+  {
+    "name": "FK_LastWord_GTY_M",
+    "level": 0,
+    "tails": 2
+  },
+  {
+    "name": "FK_LastWord_GTY_M",
+    "level": 1,
+    "tails": 2
+  },
+  {
+    "name": "FK_LastWord_GTY_M",
+    "level": 2,
+    "tails": 2
+  },
+  {
+    "name": "FK_LastWord_GTY_M",
+    "level": 3,
+    "tails": 2
+  },
+  {
+    "name": "FK_LastWord_GTY_M",
+    "level": 4,
+    "tails": 2
+  },
+  {
+    "name": "FK_WarCry_GTY_M",
+    "level": 0,
+    "points": 11921,
+    "inside": 0,
+    "minMm": 12.76,
+    "at": [
+      6,
+      79
+    ]
+  },
+  {
+    "name": "FK_WarCry_GTY_M",
+    "level": 1,
+    "points": 11925,
+    "inside": 0,
+    "minMm": 14.39,
+    "at": [
+      -12,
+      77
+    ]
+  },
+  {
+    "name": "FK_WarCry_GTY_M",
+    "level": 2,
+    "points": 11870,
+    "inside": 0,
+    "minMm": 17.07,
+    "at": [
+      6,
+      79
+    ]
+  },
+  {
+    "name": "FK_WarCry_GTY_M",
+    "level": 3,
+    "points": 11649,
+    "inside": 0,
+    "minMm": 16.43,
+    "at": [
+      -16,
+      74
+    ]
+  },
+  {
+    "name": "FK_WarCry_GTY_M",
+    "level": 4,
+    "points": 11754,
+    "inside": 0,
+    "minMm": 21.93,
+    "at": [
+      7,
+      75
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_GTY_M",
+    "level": 0,
+    "points": 13099,
+    "inside": 0,
+    "minMm": 13.48,
+    "at": [
+      -10,
+      79
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_GTY_M",
+    "level": 1,
+    "points": 13107,
+    "inside": 0,
+    "minMm": 14.62,
+    "at": [
+      -11,
+      76
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_GTY_M",
+    "level": 2,
+    "points": 13098,
+    "inside": 0,
+    "minMm": 17.61,
+    "at": [
+      0,
+      79
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_GTY_M",
+    "level": 3,
+    "points": 13132,
+    "inside": 0,
+    "minMm": 21.68,
+    "at": [
+      1,
+      79
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_GTY_M",
+    "level": 4,
+    "points": 13124,
+    "inside": 0,
+    "minMm": 20.74,
+    "at": [
+      0,
+      70
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_GTY_M",
+    "level": 0,
+    "points": 13189,
+    "inside": 0,
+    "minMm": 11.39,
+    "at": [
+      -11,
+      79
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_GTY_M",
+    "level": 1,
+    "points": 13144,
+    "inside": 0,
+    "minMm": 16.2,
+    "at": [
+      -11,
+      79
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_GTY_M",
+    "level": 2,
+    "points": 13133,
+    "inside": 0,
+    "minMm": 15.95,
+    "at": [
+      23,
+      79
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_GTY_M",
+    "level": 3,
+    "points": 13207,
+    "inside": 0,
+    "minMm": 19.4,
+    "at": [
+      -10,
+      77
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_GTY_M",
+    "level": 4,
+    "points": 13283,
+    "inside": 0,
+    "minMm": 19.33,
+    "at": [
+      0,
+      76
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_GTY_M",
+    "level": 0,
+    "points": 12774,
+    "inside": 0,
+    "minMm": 13.74,
+    "at": [
+      12,
+      79
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_GTY_M",
+    "level": 1,
+    "points": 12765,
+    "inside": 0,
+    "minMm": 16.44,
+    "at": [
+      34,
+      75
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_GTY_M",
+    "level": 2,
+    "points": 12769,
+    "inside": 0,
+    "minMm": 17.58,
+    "at": [
+      9,
+      78
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_GTY_M",
+    "level": 3,
+    "points": 12801,
+    "inside": 0,
+    "minMm": 19.95,
+    "at": [
+      -14,
+      79
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_GTY_M",
+    "level": 4,
+    "points": 12713,
+    "inside": 0,
+    "minMm": 20.72,
+    "at": [
+      -18,
+      75
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_GTY_M",
+    "level": 0,
+    "points": 12774,
+    "inside": 0,
+    "minMm": 13.65,
+    "at": [
+      12,
+      79
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_GTY_M",
+    "level": 1,
+    "points": 12765,
+    "inside": 0,
+    "minMm": 16.36,
+    "at": [
+      34,
+      75
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_GTY_M",
+    "level": 2,
+    "points": 12769,
+    "inside": 0,
+    "minMm": 17.57,
+    "at": [
+      9,
+      78
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_GTY_M",
+    "level": 3,
+    "points": 12801,
+    "inside": 0,
+    "minMm": 20.14,
+    "at": [
+      -14,
+      79
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_GTY_M",
+    "level": 4,
+    "points": 12713,
+    "inside": 0,
+    "minMm": 20.72,
+    "at": [
+      -19,
+      75
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_GTY_M",
+    "level": 0,
+    "points": 7667,
+    "inside": 0,
+    "minMm": 11.83,
+    "at": [
+      -24,
+      75
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_GTY_M",
+    "level": 1,
+    "points": 7670,
+    "inside": 0,
+    "minMm": 13.68,
+    "at": [
+      -24,
+      66
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_GTY_M",
+    "level": 2,
+    "points": 7670,
+    "inside": 0,
+    "minMm": 11.02,
+    "at": [
+      -27,
+      66
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_GTY_M",
+    "level": 3,
+    "points": 7658,
+    "inside": 0,
+    "minMm": 15.13,
+    "at": [
+      -15,
+      75
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_GTY_M",
+    "level": 4,
+    "points": 7724,
+    "inside": 0,
+    "minMm": 18.72,
+    "at": [
+      -26,
+      75
+    ]
+  },
+  {
+    "name": "FK_MayRevel_GTY_M",
+    "level": 0,
+    "points": 12774,
+    "inside": 0,
+    "minMm": 12.92,
+    "at": [
+      29,
+      73
+    ]
+  },
+  {
+    "name": "FK_MayRevel_GTY_M",
+    "level": 1,
+    "points": 12765,
+    "inside": 0,
+    "minMm": 16.06,
+    "at": [
+      34,
+      75
+    ]
+  },
+  {
+    "name": "FK_MayRevel_GTY_M",
+    "level": 2,
+    "points": 12769,
+    "inside": 0,
+    "minMm": 16.36,
+    "at": [
+      10,
+      78
+    ]
+  },
+  {
+    "name": "FK_MayRevel_GTY_M",
+    "level": 3,
+    "points": 12801,
+    "inside": 0,
+    "minMm": 21.08,
+    "at": [
+      -10,
+      79
+    ]
+  },
+  {
+    "name": "FK_MayRevel_GTY_M",
+    "level": 4,
+    "points": 12713,
+    "inside": 0,
+    "minMm": 22.51,
+    "at": [
+      26,
+      75
+    ]
+  },
+  {
+    "name": "FK_HighJustice_GTY_M",
+    "level": 0,
+    "points": 12793,
+    "inside": 0,
+    "minMm": 12.8,
+    "at": [
+      30,
+      73
+    ]
+  },
+  {
+    "name": "FK_HighJustice_GTY_M",
+    "level": 1,
+    "points": 12782,
+    "inside": 0,
+    "minMm": 16.06,
+    "at": [
+      34,
+      75
+    ]
+  },
+  {
+    "name": "FK_HighJustice_GTY_M",
+    "level": 2,
+    "points": 12785,
+    "inside": 0,
+    "minMm": 16.45,
+    "at": [
+      10,
+      78
+    ]
+  },
+  {
+    "name": "FK_HighJustice_GTY_M",
+    "level": 3,
+    "points": 12818,
+    "inside": 0,
+    "minMm": 20.98,
+    "at": [
+      -10,
+      79
+    ]
+  },
+  {
+    "name": "FK_HighJustice_GTY_M",
+    "level": 4,
+    "points": 12730,
+    "inside": 0,
+    "minMm": 22.63,
+    "at": [
+      26,
+      75
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_GTY_M",
+    "level": 0,
+    "points": 12782,
+    "inside": 0,
+    "minMm": 39.76,
+    "at": [
+      -28,
+      69
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_GTY_M",
+    "level": 1,
+    "points": 12778,
+    "inside": 0,
+    "minMm": 42.83,
+    "at": [
+      -27,
+      71
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_GTY_M",
+    "level": 2,
+    "points": 12782,
+    "inside": 0,
+    "minMm": 48.94,
+    "at": [
+      -29,
+      69
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_GTY_M",
+    "level": 3,
+    "points": 12814,
+    "inside": 0,
+    "minMm": 53.08,
+    "at": [
+      -26,
+      74
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_GTY_M",
+    "level": 4,
+    "points": 12824,
+    "inside": 0,
+    "minMm": 54.69,
+    "at": [
+      30,
+      71
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_HFL_F",
+    "level": 0,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 8.72,
+    "at": [
+      9,
+      77
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_HFL_F",
+    "level": 1,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 10.21,
+    "at": [
+      12,
+      79
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_HFL_F",
+    "level": 2,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 11.48,
+    "at": [
+      10,
+      79
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_HFL_F",
+    "level": 3,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 11.38,
+    "at": [
+      7,
+      75
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_HFL_F",
+    "level": 4,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 14.41,
+    "at": [
+      9,
+      73
+    ]
+  },
+  {
+    "name": "FK_Whisper_HFL_F",
+    "level": 0,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 8.96,
+    "at": [
+      -13,
+      74
+    ]
+  },
+  {
+    "name": "FK_Whisper_HFL_F",
+    "level": 1,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 10.41,
+    "at": [
+      5,
+      79
+    ]
+  },
+  {
+    "name": "FK_Whisper_HFL_F",
+    "level": 2,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 11.91,
+    "at": [
+      6,
+      79
+    ]
+  },
+  {
+    "name": "FK_Whisper_HFL_F",
+    "level": 3,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 11.95,
+    "at": [
+      6,
+      79
+    ]
+  },
+  {
+    "name": "FK_Whisper_HFL_F",
+    "level": 4,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 12.89,
+    "at": [
+      0,
+      73
+    ]
+  },
+  {
+    "name": "FK_FirstCall_HFL_F",
+    "level": 0,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 8.65,
+    "at": [
+      28,
+      77
+    ]
+  },
+  {
+    "name": "FK_FirstCall_HFL_F",
+    "level": 1,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 9.65,
+    "at": [
+      31,
+      79
+    ]
+  },
+  {
+    "name": "FK_FirstCall_HFL_F",
+    "level": 2,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 11.56,
+    "at": [
+      30,
+      78
+    ]
+  },
+  {
+    "name": "FK_FirstCall_HFL_F",
+    "level": 3,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 12.73,
+    "at": [
+      30,
+      78
+    ]
+  },
+  {
+    "name": "FK_FirstCall_HFL_F",
+    "level": 4,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 13.78,
+    "at": [
+      32,
+      79
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_HFL_F",
+    "level": 0,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 6.0,
+    "at": [
+      9,
+      71
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_HFL_F",
+    "level": 1,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 6.16,
+    "at": [
+      9,
+      71
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_HFL_F",
+    "level": 2,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 10.52,
+    "at": [
+      23,
+      79
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_HFL_F",
+    "level": 3,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 9.73,
+    "at": [
+      10,
+      69
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_HFL_F",
+    "level": 4,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 14.81,
+    "at": [
+      7,
+      74
+    ]
+  },
+  {
+    "name": "FK_Turnkey_HFL_F",
+    "level": 0,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 8.86,
+    "at": [
+      -14,
+      73
+    ]
+  },
+  {
+    "name": "FK_Turnkey_HFL_F",
+    "level": 1,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 10.36,
+    "at": [
+      -12,
+      77
+    ]
+  },
+  {
+    "name": "FK_Turnkey_HFL_F",
+    "level": 2,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 11.53,
+    "at": [
+      -12,
+      78
+    ]
+  },
+  {
+    "name": "FK_Turnkey_HFL_F",
+    "level": 3,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 11.77,
+    "at": [
+      -11,
+      74
+    ]
+  },
+  {
+    "name": "FK_Turnkey_HFL_F",
+    "level": 4,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 14.29,
+    "at": [
+      2,
+      76
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_HFL_F",
+    "level": 0,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 9.08,
+    "at": [
+      34,
+      78
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_HFL_F",
+    "level": 1,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 9.32,
+    "at": [
+      11,
+      77
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_HFL_F",
+    "level": 2,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 11.05,
+    "at": [
+      8,
+      79
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_HFL_F",
+    "level": 3,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 10.25,
+    "at": [
+      8,
+      79
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_HFL_F",
+    "level": 4,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 14.33,
+    "at": [
+      5,
+      79
+    ]
+  },
+  {
+    "name": "FK_LastWord_HFL_F",
+    "level": 0,
+    "tails": 2
+  },
+  {
+    "name": "FK_LastWord_HFL_F",
+    "level": 1,
+    "tails": 2
+  },
+  {
+    "name": "FK_LastWord_HFL_F",
+    "level": 2,
+    "tails": 2
+  },
+  {
+    "name": "FK_LastWord_HFL_F",
+    "level": 3,
+    "tails": 2
+  },
+  {
+    "name": "FK_LastWord_HFL_F",
+    "level": 4,
+    "tails": 2
+  },
+  {
+    "name": "FK_WarCry_HFL_F",
+    "level": 0,
+    "points": 12128,
+    "inside": 0,
+    "minMm": 9.52,
+    "at": [
+      -12,
+      79
+    ]
+  },
+  {
+    "name": "FK_WarCry_HFL_F",
+    "level": 1,
+    "points": 12128,
+    "inside": 0,
+    "minMm": 10.77,
+    "at": [
+      -13,
+      79
+    ]
+  },
+  {
+    "name": "FK_WarCry_HFL_F",
+    "level": 2,
+    "points": 12126,
+    "inside": 0,
+    "minMm": 12.36,
+    "at": [
+      -14,
+      79
+    ]
+  },
+  {
+    "name": "FK_WarCry_HFL_F",
+    "level": 3,
+    "points": 11868,
+    "inside": 0,
+    "minMm": 12.9,
+    "at": [
+      -17,
+      74
+    ]
+  },
+  {
+    "name": "FK_WarCry_HFL_F",
+    "level": 4,
+    "points": 11868,
+    "inside": 0,
+    "minMm": 15.49,
+    "at": [
+      8,
+      79
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_HFL_F",
+    "level": 0,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 9.92,
+    "at": [
+      -11,
+      79
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_HFL_F",
+    "level": 1,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 10.45,
+    "at": [
+      -11,
+      77
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_HFL_F",
+    "level": 2,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 12.82,
+    "at": [
+      0,
+      79
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_HFL_F",
+    "level": 3,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 15.31,
+    "at": [
+      -7,
+      79
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_HFL_F",
+    "level": 4,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 15.0,
+    "at": [
+      0,
+      79
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_HFL_F",
+    "level": 0,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 9.11,
+    "at": [
+      -12,
+      79
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_HFL_F",
+    "level": 1,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 10.92,
+    "at": [
+      -12,
+      79
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_HFL_F",
+    "level": 2,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 11.66,
+    "at": [
+      24,
+      79
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_HFL_F",
+    "level": 3,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 13.09,
+    "at": [
+      2,
+      78
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_HFL_F",
+    "level": 4,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 14.21,
+    "at": [
+      0,
+      77
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_HFL_F",
+    "level": 0,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 9.53,
+    "at": [
+      33,
+      79
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_HFL_F",
+    "level": 1,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 11.11,
+    "at": [
+      33,
+      74
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_HFL_F",
+    "level": 2,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 12.2,
+    "at": [
+      41,
+      78
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_HFL_F",
+    "level": 3,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 12.82,
+    "at": [
+      35,
+      75
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_HFL_F",
+    "level": 4,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 14.6,
+    "at": [
+      -20,
+      79
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_HFL_F",
+    "level": 0,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 9.5,
+    "at": [
+      33,
+      79
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_HFL_F",
+    "level": 1,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 11.28,
+    "at": [
+      38,
+      79
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_HFL_F",
+    "level": 2,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 12.44,
+    "at": [
+      41,
+      78
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_HFL_F",
+    "level": 3,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 13.53,
+    "at": [
+      35,
+      75
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_HFL_F",
+    "level": 4,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 15.9,
+    "at": [
+      -19,
+      75
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_HFL_F",
+    "level": 0,
+    "points": 7940,
+    "inside": 0,
+    "minMm": 8.37,
+    "at": [
+      -26,
+      79
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_HFL_F",
+    "level": 1,
+    "points": 7950,
+    "inside": 0,
+    "minMm": 10.51,
+    "at": [
+      -28,
+      79
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_HFL_F",
+    "level": 2,
+    "points": 8016,
+    "inside": 0,
+    "minMm": 10.02,
+    "at": [
+      -29,
+      73
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_HFL_F",
+    "level": 3,
+    "points": 7916,
+    "inside": 0,
+    "minMm": 11.8,
+    "at": [
+      -17,
+      75
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_HFL_F",
+    "level": 4,
+    "points": 8053,
+    "inside": 0,
+    "minMm": 13.05,
+    "at": [
+      -28,
+      75
+    ]
+  },
+  {
+    "name": "FK_MayRevel_HFL_F",
+    "level": 0,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 9.16,
+    "at": [
+      33,
+      79
+    ]
+  },
+  {
+    "name": "FK_MayRevel_HFL_F",
+    "level": 1,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 11.16,
+    "at": [
+      38,
+      79
+    ]
+  },
+  {
+    "name": "FK_MayRevel_HFL_F",
+    "level": 2,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 11.22,
+    "at": [
+      37,
+      78
+    ]
+  },
+  {
+    "name": "FK_MayRevel_HFL_F",
+    "level": 3,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 14.57,
+    "at": [
+      39,
+      79
+    ]
+  },
+  {
+    "name": "FK_MayRevel_HFL_F",
+    "level": 4,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 16.36,
+    "at": [
+      29,
+      76
+    ]
+  },
+  {
+    "name": "FK_HighJustice_HFL_F",
+    "level": 0,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 9.1,
+    "at": [
+      33,
+      79
+    ]
+  },
+  {
+    "name": "FK_HighJustice_HFL_F",
+    "level": 1,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 11.15,
+    "at": [
+      38,
+      79
+    ]
+  },
+  {
+    "name": "FK_HighJustice_HFL_F",
+    "level": 2,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 11.15,
+    "at": [
+      37,
+      78
+    ]
+  },
+  {
+    "name": "FK_HighJustice_HFL_F",
+    "level": 3,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 14.6,
+    "at": [
+      39,
+      79
+    ]
+  },
+  {
+    "name": "FK_HighJustice_HFL_F",
+    "level": 4,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 16.24,
+    "at": [
+      29,
+      75
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_HFL_F",
+    "level": 0,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 27.26,
+    "at": [
+      -28,
+      69
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_HFL_F",
+    "level": 1,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 30.64,
+    "at": [
+      -28,
+      70
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_HFL_F",
+    "level": 2,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 34.68,
+    "at": [
+      -29,
+      69
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_HFL_F",
+    "level": 3,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 35.63,
+    "at": [
+      -27,
+      73
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_HFL_F",
+    "level": 4,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 39.07,
+    "at": [
+      -28,
+      70
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_HFL_M",
+    "level": 0,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 9.98,
+    "at": [
+      -14,
+      66
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_HFL_M",
+    "level": 1,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 11.19,
+    "at": [
+      6,
+      73
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_HFL_M",
+    "level": 2,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 12.42,
+    "at": [
+      -13,
+      61
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_HFL_M",
+    "level": 3,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 12.28,
+    "at": [
+      7,
+      74
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_HFL_M",
+    "level": 4,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 12.79,
+    "at": [
+      1,
+      64
+    ]
+  },
+  {
+    "name": "FK_Whisper_HFL_M",
+    "level": 0,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 9.74,
+    "at": [
+      -15,
+      70
+    ]
+  },
+  {
+    "name": "FK_Whisper_HFL_M",
+    "level": 1,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 10.83,
+    "at": [
+      -13,
+      71
+    ]
+  },
+  {
+    "name": "FK_Whisper_HFL_M",
+    "level": 2,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 12.12,
+    "at": [
+      -12,
+      68
+    ]
+  },
+  {
+    "name": "FK_Whisper_HFL_M",
+    "level": 3,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 12.23,
+    "at": [
+      -16,
+      69
+    ]
+  },
+  {
+    "name": "FK_Whisper_HFL_M",
+    "level": 4,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 14.47,
+    "at": [
+      -16,
+      71
+    ]
+  },
+  {
+    "name": "FK_FirstCall_HFL_M",
+    "level": 0,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 9.7,
+    "at": [
+      28,
+      76
+    ]
+  },
+  {
+    "name": "FK_FirstCall_HFL_M",
+    "level": 1,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 11.12,
+    "at": [
+      32,
+      78
+    ]
+  },
+  {
+    "name": "FK_FirstCall_HFL_M",
+    "level": 2,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 12.96,
+    "at": [
+      11,
+      66
+    ]
+  },
+  {
+    "name": "FK_FirstCall_HFL_M",
+    "level": 3,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 13.14,
+    "at": [
+      27,
+      75
+    ]
+  },
+  {
+    "name": "FK_FirstCall_HFL_M",
+    "level": 4,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 14.61,
+    "at": [
+      0,
+      59
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_HFL_M",
+    "level": 0,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 4.26,
+    "at": [
+      6,
+      70
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_HFL_M",
+    "level": 1,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 5.95,
+    "at": [
+      -28,
+      70
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_HFL_M",
+    "level": 2,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 10.85,
+    "at": [
+      25,
+      79
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_HFL_M",
+    "level": 3,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 9.12,
+    "at": [
+      -27,
+      61
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_HFL_M",
+    "level": 4,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 14.51,
+    "at": [
+      25,
+      60
+    ]
+  },
+  {
+    "name": "FK_Turnkey_HFL_M",
+    "level": 0,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 9.83,
+    "at": [
+      -15,
+      70
+    ]
+  },
+  {
+    "name": "FK_Turnkey_HFL_M",
+    "level": 1,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 10.77,
+    "at": [
+      -14,
+      71
+    ]
+  },
+  {
+    "name": "FK_Turnkey_HFL_M",
+    "level": 2,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 12.46,
+    "at": [
+      -13,
+      69
+    ]
+  },
+  {
+    "name": "FK_Turnkey_HFL_M",
+    "level": 3,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 11.53,
+    "at": [
+      25,
+      47
+    ]
+  },
+  {
+    "name": "FK_Turnkey_HFL_M",
+    "level": 4,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 10.61,
+    "at": [
+      24,
+      48
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_HFL_M",
+    "level": 0,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 9.62,
+    "at": [
+      33,
+      79
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_HFL_M",
+    "level": 1,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 11.25,
+    "at": [
+      17,
+      77
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_HFL_M",
+    "level": 2,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 12.43,
+    "at": [
+      12,
+      78
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_HFL_M",
+    "level": 3,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 12.75,
+    "at": [
+      13,
+      78
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_HFL_M",
+    "level": 4,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 13.41,
+    "at": [
+      -23,
+      55
+    ]
+  },
+  {
+    "name": "FK_LastWord_HFL_M",
+    "level": 0,
+    "tails": 2
+  },
+  {
+    "name": "FK_LastWord_HFL_M",
+    "level": 1,
+    "tails": 2
+  },
+  {
+    "name": "FK_LastWord_HFL_M",
+    "level": 2,
+    "tails": 2
+  },
+  {
+    "name": "FK_LastWord_HFL_M",
+    "level": 3,
+    "tails": 2
+  },
+  {
+    "name": "FK_LastWord_HFL_M",
+    "level": 4,
+    "tails": 2
+  },
+  {
+    "name": "FK_WarCry_HFL_M",
+    "level": 0,
+    "points": 13046,
+    "inside": 0,
+    "minMm": 10.69,
+    "at": [
+      -12,
+      67
+    ]
+  },
+  {
+    "name": "FK_WarCry_HFL_M",
+    "level": 1,
+    "points": 13046,
+    "inside": 0,
+    "minMm": 11.98,
+    "at": [
+      -13,
+      68
+    ]
+  },
+  {
+    "name": "FK_WarCry_HFL_M",
+    "level": 2,
+    "points": 13018,
+    "inside": 0,
+    "minMm": 13.2,
+    "at": [
+      15,
+      64
+    ]
+  },
+  {
+    "name": "FK_WarCry_HFL_M",
+    "level": 3,
+    "points": 12782,
+    "inside": 0,
+    "minMm": 13.71,
+    "at": [
+      -18,
+      73
+    ]
+  },
+  {
+    "name": "FK_WarCry_HFL_M",
+    "level": 4,
+    "points": 12782,
+    "inside": 0,
+    "minMm": 15.79,
+    "at": [
+      -8,
+      73
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_HFL_M",
+    "level": 0,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 10.51,
+    "at": [
+      -7,
+      67
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_HFL_M",
+    "level": 1,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 11.19,
+    "at": [
+      -8,
+      67
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_HFL_M",
+    "level": 2,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 13.68,
+    "at": [
+      -7,
+      70
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_HFL_M",
+    "level": 3,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 11.42,
+    "at": [
+      -6,
+      68
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_HFL_M",
+    "level": 4,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 15.2,
+    "at": [
+      0,
+      70
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_HFL_M",
+    "level": 0,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 9.57,
+    "at": [
+      12,
+      54
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_HFL_M",
+    "level": 1,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 11.15,
+    "at": [
+      40,
+      65
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_HFL_M",
+    "level": 2,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 12.25,
+    "at": [
+      25,
+      67
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_HFL_M",
+    "level": 3,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 12.47,
+    "at": [
+      6,
+      58
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_HFL_M",
+    "level": 4,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 15.49,
+    "at": [
+      0,
+      76
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_HFL_M",
+    "level": 0,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 9.31,
+    "at": [
+      34,
+      60
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_HFL_M",
+    "level": 1,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 10.71,
+    "at": [
+      38,
+      65
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_HFL_M",
+    "level": 2,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 12.51,
+    "at": [
+      11,
+      52
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_HFL_M",
+    "level": 3,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 12.46,
+    "at": [
+      15,
+      56
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_HFL_M",
+    "level": 4,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 15.78,
+    "at": [
+      -30,
+      75
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_HFL_M",
+    "level": 0,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 9.19,
+    "at": [
+      34,
+      60
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_HFL_M",
+    "level": 1,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 10.52,
+    "at": [
+      40,
+      65
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_HFL_M",
+    "level": 2,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 12.91,
+    "at": [
+      11,
+      52
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_HFL_M",
+    "level": 3,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 11.81,
+    "at": [
+      15,
+      56
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_HFL_M",
+    "level": 4,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 15.74,
+    "at": [
+      -30,
+      75
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_HFL_M",
+    "level": 0,
+    "points": 8366,
+    "inside": 0,
+    "minMm": 9.34,
+    "at": [
+      -28,
+      74
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_HFL_M",
+    "level": 1,
+    "points": 8378,
+    "inside": 0,
+    "minMm": 10.8,
+    "at": [
+      19,
+      65
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_HFL_M",
+    "level": 2,
+    "points": 8430,
+    "inside": 0,
+    "minMm": 11.12,
+    "at": [
+      -29,
+      74
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_HFL_M",
+    "level": 3,
+    "points": 8336,
+    "inside": 0,
+    "minMm": 12.14,
+    "at": [
+      19,
+      56
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_HFL_M",
+    "level": 4,
+    "points": 8467,
+    "inside": 0,
+    "minMm": 14.4,
+    "at": [
+      6,
+      47
+    ]
+  },
+  {
+    "name": "FK_MayRevel_HFL_M",
+    "level": 0,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 9.82,
+    "at": [
+      35,
+      67
+    ]
+  },
+  {
+    "name": "FK_MayRevel_HFL_M",
+    "level": 1,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 10.08,
+    "at": [
+      40,
+      65
+    ]
+  },
+  {
+    "name": "FK_MayRevel_HFL_M",
+    "level": 2,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 11.79,
+    "at": [
+      43,
+      65
+    ]
+  },
+  {
+    "name": "FK_MayRevel_HFL_M",
+    "level": 3,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 11.03,
+    "at": [
+      27,
+      56
+    ]
+  },
+  {
+    "name": "FK_MayRevel_HFL_M",
+    "level": 4,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 16.53,
+    "at": [
+      7,
+      74
+    ]
+  },
+  {
+    "name": "FK_HighJustice_HFL_M",
+    "level": 0,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 9.19,
+    "at": [
+      13,
+      54
+    ]
+  },
+  {
+    "name": "FK_HighJustice_HFL_M",
+    "level": 1,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 9.97,
+    "at": [
+      39,
+      65
+    ]
+  },
+  {
+    "name": "FK_HighJustice_HFL_M",
+    "level": 2,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 11.69,
+    "at": [
+      43,
+      65
+    ]
+  },
+  {
+    "name": "FK_HighJustice_HFL_M",
+    "level": 3,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 11.05,
+    "at": [
+      37,
+      56
+    ]
+  },
+  {
+    "name": "FK_HighJustice_HFL_M",
+    "level": 4,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 16.5,
+    "at": [
+      7,
+      74
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_HFL_M",
+    "level": 0,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 33.3,
+    "at": [
+      -30,
+      67
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_HFL_M",
+    "level": 1,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 34.98,
+    "at": [
+      -31,
+      69
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_HFL_M",
+    "level": 2,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 38.14,
+    "at": [
+      -33,
+      62
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_HFL_M",
+    "level": 3,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 39.64,
+    "at": [
+      -28,
+      68
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_HFL_M",
+    "level": 4,
+    "points": 14835,
+    "inside": 0,
+    "minMm": 45.78,
+    "at": [
+      31,
+      66
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_HUM_F",
+    "level": 0,
+    "points": 11700,
+    "inside": 0,
+    "minMm": 10.73,
+    "at": [
+      -11,
+      66
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_HUM_F",
+    "level": 1,
+    "points": 11707,
+    "inside": 0,
+    "minMm": 11.56,
+    "at": [
+      7,
+      75
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_HUM_F",
+    "level": 2,
+    "points": 11727,
+    "inside": 0,
+    "minMm": 13.92,
+    "at": [
+      9,
+      79
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_HUM_F",
+    "level": 3,
+    "points": 11739,
+    "inside": 0,
+    "minMm": 11.64,
+    "at": [
+      5,
+      75
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_HUM_F",
+    "level": 4,
+    "points": 11739,
+    "inside": 0,
+    "minMm": 17.76,
+    "at": [
+      -12,
+      73
+    ]
+  },
+  {
+    "name": "FK_Whisper_HUM_F",
+    "level": 0,
+    "points": 11687,
+    "inside": 0,
+    "minMm": 10.84,
+    "at": [
+      -13,
+      70
+    ]
+  },
+  {
+    "name": "FK_Whisper_HUM_F",
+    "level": 1,
+    "points": 11691,
+    "inside": 0,
+    "minMm": 11.7,
+    "at": [
+      -10,
+      75
+    ]
+  },
+  {
+    "name": "FK_Whisper_HUM_F",
+    "level": 2,
+    "points": 11711,
+    "inside": 0,
+    "minMm": 14.35,
+    "at": [
+      5,
+      79
+    ]
+  },
+  {
+    "name": "FK_Whisper_HUM_F",
+    "level": 3,
+    "points": 11739,
+    "inside": 0,
+    "minMm": 12.28,
+    "at": [
+      -13,
+      69
+    ]
+  },
+  {
+    "name": "FK_Whisper_HUM_F",
+    "level": 4,
+    "points": 11739,
+    "inside": 0,
+    "minMm": 16.86,
+    "at": [
+      41,
+      66
+    ]
+  },
+  {
+    "name": "FK_FirstCall_HUM_F",
+    "level": 0,
+    "points": 11689,
+    "inside": 0,
+    "minMm": 10.74,
+    "at": [
+      23,
+      76
+    ]
+  },
+  {
+    "name": "FK_FirstCall_HUM_F",
+    "level": 1,
+    "points": 11696,
+    "inside": 0,
+    "minMm": 11.58,
+    "at": [
+      26,
+      78
+    ]
+  },
+  {
+    "name": "FK_FirstCall_HUM_F",
+    "level": 2,
+    "points": 11707,
+    "inside": 0,
+    "minMm": 14.31,
+    "at": [
+      26,
+      78
+    ]
+  },
+  {
+    "name": "FK_FirstCall_HUM_F",
+    "level": 3,
+    "points": 11719,
+    "inside": 0,
+    "minMm": 14.94,
+    "at": [
+      22,
+      75
+    ]
+  },
+  {
+    "name": "FK_FirstCall_HUM_F",
+    "level": 4,
+    "points": 11707,
+    "inside": 0,
+    "minMm": 17.42,
+    "at": [
+      28,
+      79
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_HUM_F",
+    "level": 0,
+    "points": 11668,
+    "inside": 0,
+    "minMm": 8.86,
+    "at": [
+      22,
+      78
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_HUM_F",
+    "level": 1,
+    "points": 11661,
+    "inside": 0,
+    "minMm": 3.37,
+    "at": [
+      7,
+      71
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_HUM_F",
+    "level": 2,
+    "points": 11679,
+    "inside": 0,
+    "minMm": 10.36,
+    "at": [
+      19,
+      75
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_HUM_F",
+    "level": 3,
+    "points": 11693,
+    "inside": 0,
+    "minMm": 10.46,
+    "at": [
+      19,
+      69
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_HUM_F",
+    "level": 4,
+    "points": 11692,
+    "inside": 0,
+    "minMm": 18.36,
+    "at": [
+      6,
+      74
+    ]
+  },
+  {
+    "name": "FK_Turnkey_HUM_F",
+    "level": 0,
+    "points": 11668,
+    "inside": 0,
+    "minMm": 11.62,
+    "at": [
+      -13,
+      72
+    ]
+  },
+  {
+    "name": "FK_Turnkey_HUM_F",
+    "level": 1,
+    "points": 11661,
+    "inside": 0,
+    "minMm": 11.61,
+    "at": [
+      -10,
+      74
+    ]
+  },
+  {
+    "name": "FK_Turnkey_HUM_F",
+    "level": 2,
+    "points": 11679,
+    "inside": 0,
+    "minMm": 13.34,
+    "at": [
+      -10,
+      78
+    ]
+  },
+  {
+    "name": "FK_Turnkey_HUM_F",
+    "level": 3,
+    "points": 11693,
+    "inside": 0,
+    "minMm": 13.34,
+    "at": [
+      -25,
+      69
+    ]
+  },
+  {
+    "name": "FK_Turnkey_HUM_F",
+    "level": 4,
+    "points": 11692,
+    "inside": 0,
+    "minMm": 17.56,
+    "at": [
+      0,
+      74
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_HUM_F",
+    "level": 0,
+    "points": 11739,
+    "inside": 0,
+    "minMm": 9.1,
+    "at": [
+      10,
+      77
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_HUM_F",
+    "level": 1,
+    "points": 11739,
+    "inside": 0,
+    "minMm": 13.33,
+    "at": [
+      9,
+      79
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_HUM_F",
+    "level": 2,
+    "points": 11739,
+    "inside": 0,
+    "minMm": 12.51,
+    "at": [
+      5,
+      79
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_HUM_F",
+    "level": 3,
+    "points": 11739,
+    "inside": 0,
+    "minMm": 15.04,
+    "at": [
+      29,
+      79
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_HUM_F",
+    "level": 4,
+    "points": 11739,
+    "inside": 0,
+    "minMm": 16.91,
+    "at": [
+      5,
+      79
+    ]
+  },
+  {
+    "name": "FK_LastWord_HUM_F",
+    "level": 0,
+    "tails": 2
+  },
+  {
+    "name": "FK_LastWord_HUM_F",
+    "level": 1,
+    "tails": 2
+  },
+  {
+    "name": "FK_LastWord_HUM_F",
+    "level": 2,
+    "tails": 2
+  },
+  {
+    "name": "FK_LastWord_HUM_F",
+    "level": 3,
+    "tails": 2
+  },
+  {
+    "name": "FK_LastWord_HUM_F",
+    "level": 4,
+    "tails": 2
+  },
+  {
+    "name": "FK_WarCry_HUM_F",
+    "level": 0,
+    "points": 10414,
+    "inside": 0,
+    "minMm": 11.57,
+    "at": [
+      5,
+      75
+    ]
+  },
+  {
+    "name": "FK_WarCry_HUM_F",
+    "level": 1,
+    "points": 10414,
+    "inside": 0,
+    "minMm": 12.42,
+    "at": [
+      -11,
+      76
+    ]
+  },
+  {
+    "name": "FK_WarCry_HUM_F",
+    "level": 2,
+    "points": 10320,
+    "inside": 0,
+    "minMm": 14.82,
+    "at": [
+      -12,
+      78
+    ]
+  },
+  {
+    "name": "FK_WarCry_HUM_F",
+    "level": 3,
+    "points": 10062,
+    "inside": 0,
+    "minMm": 14.19,
+    "at": [
+      -14,
+      74
+    ]
+  },
+  {
+    "name": "FK_WarCry_HUM_F",
+    "level": 4,
+    "points": 10076,
+    "inside": 0,
+    "minMm": 18.69,
+    "at": [
+      6,
+      74
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_HUM_F",
+    "level": 0,
+    "points": 11728,
+    "inside": 0,
+    "minMm": 11.12,
+    "at": [
+      -9,
+      74
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_HUM_F",
+    "level": 1,
+    "points": 11734,
+    "inside": 0,
+    "minMm": 13.68,
+    "at": [
+      -8,
+      78
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_HUM_F",
+    "level": 2,
+    "points": 11739,
+    "inside": 0,
+    "minMm": 15.23,
+    "at": [
+      0,
+      79
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_HUM_F",
+    "level": 3,
+    "points": 11739,
+    "inside": 0,
+    "minMm": 17.45,
+    "at": [
+      1,
+      79
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_HUM_F",
+    "level": 4,
+    "points": 11739,
+    "inside": 0,
+    "minMm": 17.49,
+    "at": [
+      0,
+      70
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_HUM_F",
+    "level": 0,
+    "points": 11739,
+    "inside": 0,
+    "minMm": 10.19,
+    "at": [
+      -10,
+      79
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_HUM_F",
+    "level": 1,
+    "points": 11739,
+    "inside": 0,
+    "minMm": 13.55,
+    "at": [
+      -10,
+      79
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_HUM_F",
+    "level": 2,
+    "points": 11739,
+    "inside": 0,
+    "minMm": 13.55,
+    "at": [
+      -36,
+      79
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_HUM_F",
+    "level": 3,
+    "points": 11739,
+    "inside": 0,
+    "minMm": 17.07,
+    "at": [
+      -9,
+      77
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_HUM_F",
+    "level": 4,
+    "points": 11739,
+    "inside": 0,
+    "minMm": 16.61,
+    "at": [
+      36,
+      76
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_HUM_F",
+    "level": 0,
+    "points": 11668,
+    "inside": 0,
+    "minMm": 11.19,
+    "at": [
+      29,
+      74
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_HUM_F",
+    "level": 1,
+    "points": 11661,
+    "inside": 0,
+    "minMm": 13.55,
+    "at": [
+      33,
+      75
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_HUM_F",
+    "level": 2,
+    "points": 11679,
+    "inside": 0,
+    "minMm": 14.35,
+    "at": [
+      36,
+      78
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_HUM_F",
+    "level": 3,
+    "points": 11693,
+    "inside": 0,
+    "minMm": 16.17,
+    "at": [
+      29,
+      75
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_HUM_F",
+    "level": 4,
+    "points": 11692,
+    "inside": 0,
+    "minMm": 17.96,
+    "at": [
+      -18,
+      75
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_HUM_F",
+    "level": 0,
+    "points": 11668,
+    "inside": 0,
+    "minMm": 10.89,
+    "at": [
+      29,
+      73
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_HUM_F",
+    "level": 1,
+    "points": 11661,
+    "inside": 0,
+    "minMm": 13.58,
+    "at": [
+      33,
+      75
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_HUM_F",
+    "level": 2,
+    "points": 11679,
+    "inside": 0,
+    "minMm": 14.44,
+    "at": [
+      36,
+      78
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_HUM_F",
+    "level": 3,
+    "points": 11693,
+    "inside": 0,
+    "minMm": 16.42,
+    "at": [
+      29,
+      75
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_HUM_F",
+    "level": 4,
+    "points": 11692,
+    "inside": 0,
+    "minMm": 18.1,
+    "at": [
+      -19,
+      75
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_HUM_F",
+    "level": 0,
+    "points": 7038,
+    "inside": 0,
+    "minMm": 10.38,
+    "at": [
+      -23,
+      79
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_HUM_F",
+    "level": 1,
+    "points": 7055,
+    "inside": 0,
+    "minMm": 12.65,
+    "at": [
+      -25,
+      79
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_HUM_F",
+    "level": 2,
+    "points": 7133,
+    "inside": 0,
+    "minMm": 10.16,
+    "at": [
+      -25,
+      66
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_HUM_F",
+    "level": 3,
+    "points": 7049,
+    "inside": 0,
+    "minMm": 14.29,
+    "at": [
+      -17,
+      75
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_HUM_F",
+    "level": 4,
+    "points": 7170,
+    "inside": 0,
+    "minMm": 16.02,
+    "at": [
+      -24,
+      75
+    ]
+  },
+  {
+    "name": "FK_MayRevel_HUM_F",
+    "level": 0,
+    "points": 11668,
+    "inside": 0,
+    "minMm": 10.41,
+    "at": [
+      29,
+      73
+    ]
+  },
+  {
+    "name": "FK_MayRevel_HUM_F",
+    "level": 1,
+    "points": 11661,
+    "inside": 0,
+    "minMm": 13.57,
+    "at": [
+      33,
+      75
+    ]
+  },
+  {
+    "name": "FK_MayRevel_HUM_F",
+    "level": 2,
+    "points": 11679,
+    "inside": 0,
+    "minMm": 13.54,
+    "at": [
+      30,
+      78
+    ]
+  },
+  {
+    "name": "FK_MayRevel_HUM_F",
+    "level": 3,
+    "points": 11693,
+    "inside": 0,
+    "minMm": 16.42,
+    "at": [
+      34,
+      75
+    ]
+  },
+  {
+    "name": "FK_MayRevel_HUM_F",
+    "level": 4,
+    "points": 11692,
+    "inside": 0,
+    "minMm": 18.99,
+    "at": [
+      24,
+      75
+    ]
+  },
+  {
+    "name": "FK_HighJustice_HUM_F",
+    "level": 0,
+    "points": 11668,
+    "inside": 0,
+    "minMm": 10.38,
+    "at": [
+      29,
+      73
+    ]
+  },
+  {
+    "name": "FK_HighJustice_HUM_F",
+    "level": 1,
+    "points": 11661,
+    "inside": 0,
+    "minMm": 13.58,
+    "at": [
+      33,
+      75
+    ]
+  },
+  {
+    "name": "FK_HighJustice_HUM_F",
+    "level": 2,
+    "points": 11679,
+    "inside": 0,
+    "minMm": 13.7,
+    "at": [
+      30,
+      78
+    ]
+  },
+  {
+    "name": "FK_HighJustice_HUM_F",
+    "level": 3,
+    "points": 11693,
+    "inside": 0,
+    "minMm": 16.29,
+    "at": [
+      34,
+      75
+    ]
+  },
+  {
+    "name": "FK_HighJustice_HUM_F",
+    "level": 4,
+    "points": 11692,
+    "inside": 0,
+    "minMm": 19.17,
+    "at": [
+      24,
+      75
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_HUM_F",
+    "level": 0,
+    "points": 11656,
+    "inside": 0,
+    "minMm": 33.75,
+    "at": [
+      25,
+      79
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_HUM_F",
+    "level": 1,
+    "points": 11655,
+    "inside": 0,
+    "minMm": 37.02,
+    "at": [
+      25,
+      79
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_HUM_F",
+    "level": 2,
+    "points": 11693,
+    "inside": 0,
+    "minMm": 41.87,
+    "at": [
+      24,
+      79
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_HUM_F",
+    "level": 3,
+    "points": 11681,
+    "inside": 0,
+    "minMm": 46.78,
+    "at": [
+      -25,
+      76
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_HUM_F",
+    "level": 4,
+    "points": 11692,
+    "inside": 0,
+    "minMm": 44.76,
+    "at": [
+      -25,
+      73
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_HUM_FS",
+    "level": 0,
+    "points": 13538,
+    "inside": 0,
+    "minMm": 12.38,
+    "at": [
+      -13,
+      66
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_HUM_FS",
+    "level": 1,
+    "points": 13532,
+    "inside": 0,
+    "minMm": 14.72,
+    "at": [
+      7,
+      74
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_HUM_FS",
+    "level": 2,
+    "points": 13522,
+    "inside": 0,
+    "minMm": 17.08,
+    "at": [
+      6,
+      75
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_HUM_FS",
+    "level": 3,
+    "points": 13589,
+    "inside": 0,
+    "minMm": 15.63,
+    "at": [
+      6,
+      75
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_HUM_FS",
+    "level": 4,
+    "points": 13567,
+    "inside": 0,
+    "minMm": 19.6,
+    "at": [
+      0,
+      64
+    ]
+  },
+  {
+    "name": "FK_Whisper_HUM_FS",
+    "level": 0,
+    "points": 13514,
+    "inside": 0,
+    "minMm": 12.29,
+    "at": [
+      -13,
+      70
+    ]
+  },
+  {
+    "name": "FK_Whisper_HUM_FS",
+    "level": 1,
+    "points": 13516,
+    "inside": 0,
+    "minMm": 14.77,
+    "at": [
+      -11,
+      73
+    ]
+  },
+  {
+    "name": "FK_Whisper_HUM_FS",
+    "level": 2,
+    "points": 13510,
+    "inside": 0,
+    "minMm": 17.0,
+    "at": [
+      44,
+      64
+    ]
+  },
+  {
+    "name": "FK_Whisper_HUM_FS",
+    "level": 3,
+    "points": 13567,
+    "inside": 0,
+    "minMm": 15.11,
+    "at": [
+      -15,
+      69
+    ]
+  },
+  {
+    "name": "FK_Whisper_HUM_FS",
+    "level": 4,
+    "points": 13531,
+    "inside": 0,
+    "minMm": 16.32,
+    "at": [
+      45,
+      59
+    ]
+  },
+  {
+    "name": "FK_FirstCall_HUM_FS",
+    "level": 0,
+    "points": 13619,
+    "inside": 0,
+    "minMm": 12.98,
+    "at": [
+      14,
+      69
+    ]
+  },
+  {
+    "name": "FK_FirstCall_HUM_FS",
+    "level": 1,
+    "points": 13614,
+    "inside": 0,
+    "minMm": 13.84,
+    "at": [
+      26,
+      76
+    ]
+  },
+  {
+    "name": "FK_FirstCall_HUM_FS",
+    "level": 2,
+    "points": 13605,
+    "inside": 0,
+    "minMm": 16.95,
+    "at": [
+      -27,
+      78
+    ]
+  },
+  {
+    "name": "FK_FirstCall_HUM_FS",
+    "level": 3,
+    "points": 13643,
+    "inside": 0,
+    "minMm": 17.89,
+    "at": [
+      24,
+      74
+    ]
+  },
+  {
+    "name": "FK_FirstCall_HUM_FS",
+    "level": 4,
+    "points": 13588,
+    "inside": 0,
+    "minMm": 20.94,
+    "at": [
+      32,
+      79
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_HUM_FS",
+    "level": 0,
+    "points": 13466,
+    "inside": 0,
+    "minMm": 11.55,
+    "at": [
+      27,
+      79
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_HUM_FS",
+    "level": 1,
+    "points": 13466,
+    "inside": 0,
+    "minMm": 3.81,
+    "at": [
+      8,
+      71
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_HUM_FS",
+    "level": 2,
+    "points": 13469,
+    "inside": 0,
+    "minMm": 13.69,
+    "at": [
+      22,
+      78
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_HUM_FS",
+    "level": 3,
+    "points": 13501,
+    "inside": 0,
+    "minMm": 10.85,
+    "at": [
+      22,
+      68
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_HUM_FS",
+    "level": 4,
+    "points": 13433,
+    "inside": 0,
+    "minMm": 21.64,
+    "at": [
+      7,
+      74
+    ]
+  },
+  {
+    "name": "FK_Turnkey_HUM_FS",
+    "level": 0,
+    "points": 13465,
+    "inside": 0,
+    "minMm": 12.35,
+    "at": [
+      -14,
+      69
+    ]
+  },
+  {
+    "name": "FK_Turnkey_HUM_FS",
+    "level": 1,
+    "points": 13465,
+    "inside": 0,
+    "minMm": 14.59,
+    "at": [
+      -12,
+      73
+    ]
+  },
+  {
+    "name": "FK_Turnkey_HUM_FS",
+    "level": 2,
+    "points": 13469,
+    "inside": 0,
+    "minMm": 16.06,
+    "at": [
+      -11,
+      78
+    ]
+  },
+  {
+    "name": "FK_Turnkey_HUM_FS",
+    "level": 3,
+    "points": 13501,
+    "inside": 0,
+    "minMm": 15.63,
+    "at": [
+      -14,
+      71
+    ]
+  },
+  {
+    "name": "FK_Turnkey_HUM_FS",
+    "level": 4,
+    "points": 13433,
+    "inside": 0,
+    "minMm": 18.23,
+    "at": [
+      44,
+      57
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_HUM_FS",
+    "level": 0,
+    "points": 13652,
+    "inside": 0,
+    "minMm": 11.59,
+    "at": [
+      11,
+      77
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_HUM_FS",
+    "level": 1,
+    "points": 13658,
+    "inside": 0,
+    "minMm": 14.03,
+    "at": [
+      29,
+      60
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_HUM_FS",
+    "level": 2,
+    "points": 13664,
+    "inside": 0,
+    "minMm": 15.97,
+    "at": [
+      6,
+      79
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_HUM_FS",
+    "level": 3,
+    "points": 13721,
+    "inside": 0,
+    "minMm": 16.65,
+    "at": [
+      25,
+      78
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_HUM_FS",
+    "level": 4,
+    "points": 13689,
+    "inside": 0,
+    "minMm": 21.16,
+    "at": [
+      5,
+      79
+    ]
+  },
+  {
+    "name": "FK_LastWord_HUM_FS",
+    "level": 0,
+    "tails": 2
+  },
+  {
+    "name": "FK_LastWord_HUM_FS",
+    "level": 1,
+    "tails": 2
+  },
+  {
+    "name": "FK_LastWord_HUM_FS",
+    "level": 2,
+    "tails": 2
+  },
+  {
+    "name": "FK_LastWord_HUM_FS",
+    "level": 3,
+    "tails": 2
+  },
+  {
+    "name": "FK_LastWord_HUM_FS",
+    "level": 4,
+    "tails": 2
+  },
+  {
+    "name": "FK_WarCry_HUM_FS",
+    "level": 0,
+    "points": 12218,
+    "inside": 0,
+    "minMm": 13.5,
+    "at": [
+      -11,
+      73
+    ]
+  },
+  {
+    "name": "FK_WarCry_HUM_FS",
+    "level": 1,
+    "points": 12218,
+    "inside": 0,
+    "minMm": 15.43,
+    "at": [
+      -12,
+      76
+    ]
+  },
+  {
+    "name": "FK_WarCry_HUM_FS",
+    "level": 2,
+    "points": 12162,
+    "inside": 0,
+    "minMm": 17.53,
+    "at": [
+      -13,
+      78
+    ]
+  },
+  {
+    "name": "FK_WarCry_HUM_FS",
+    "level": 3,
+    "points": 11950,
+    "inside": 0,
+    "minMm": 17.2,
+    "at": [
+      -16,
+      73
+    ]
+  },
+  {
+    "name": "FK_WarCry_HUM_FS",
+    "level": 4,
+    "points": 11932,
+    "inside": 0,
+    "minMm": 22.35,
+    "at": [
+      -7,
+      74
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_HUM_FS",
+    "level": 0,
+    "points": 13638,
+    "inside": 0,
+    "minMm": 13.6,
+    "at": [
+      -11,
+      74
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_HUM_FS",
+    "level": 1,
+    "points": 13640,
+    "inside": 0,
+    "minMm": 14.38,
+    "at": [
+      -11,
+      75
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_HUM_FS",
+    "level": 2,
+    "points": 13637,
+    "inside": 0,
+    "minMm": 17.54,
+    "at": [
+      0,
+      79
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_HUM_FS",
+    "level": 3,
+    "points": 13650,
+    "inside": 0,
+    "minMm": 21.71,
+    "at": [
+      1,
+      79
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_HUM_FS",
+    "level": 4,
+    "points": 13645,
+    "inside": 0,
+    "minMm": 20.77,
+    "at": [
+      0,
+      70
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_HUM_FS",
+    "level": 0,
+    "points": 13738,
+    "inside": 0,
+    "minMm": 12.73,
+    "at": [
+      -39,
+      73
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_HUM_FS",
+    "level": 1,
+    "points": 13722,
+    "inside": 0,
+    "minMm": 14.72,
+    "at": [
+      -11,
+      71
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_HUM_FS",
+    "level": 2,
+    "points": 13697,
+    "inside": 0,
+    "minMm": 16.09,
+    "at": [
+      40,
+      67
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_HUM_FS",
+    "level": 3,
+    "points": 13745,
+    "inside": 0,
+    "minMm": 19.91,
+    "at": [
+      2,
+      76
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_HUM_FS",
+    "level": 4,
+    "points": 13777,
+    "inside": 0,
+    "minMm": 20.29,
+    "at": [
+      0,
+      76
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_HUM_FS",
+    "level": 0,
+    "points": 13466,
+    "inside": 0,
+    "minMm": 13.27,
+    "at": [
+      33,
+      73
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_HUM_FS",
+    "level": 1,
+    "points": 13466,
+    "inside": 0,
+    "minMm": 14.77,
+    "at": [
+      31,
+      66
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_HUM_FS",
+    "level": 2,
+    "points": 13470,
+    "inside": 0,
+    "minMm": 17.96,
+    "at": [
+      41,
+      78
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_HUM_FS",
+    "level": 3,
+    "points": 13501,
+    "inside": 0,
+    "minMm": 18.77,
+    "at": [
+      32,
+      74
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_HUM_FS",
+    "level": 4,
+    "points": 13434,
+    "inside": 0,
+    "minMm": 21.56,
+    "at": [
+      -28,
+      75
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_HUM_FS",
+    "level": 0,
+    "points": 13466,
+    "inside": 0,
+    "minMm": 13.12,
+    "at": [
+      33,
+      73
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_HUM_FS",
+    "level": 1,
+    "points": 13466,
+    "inside": 0,
+    "minMm": 15.61,
+    "at": [
+      31,
+      66
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_HUM_FS",
+    "level": 2,
+    "points": 13470,
+    "inside": 0,
+    "minMm": 17.71,
+    "at": [
+      31,
+      65
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_HUM_FS",
+    "level": 3,
+    "points": 13501,
+    "inside": 0,
+    "minMm": 19.3,
+    "at": [
+      33,
+      75
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_HUM_FS",
+    "level": 4,
+    "points": 13434,
+    "inside": 0,
+    "minMm": 21.6,
+    "at": [
+      -28,
+      75
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_HUM_FS",
+    "level": 0,
+    "points": 7990,
+    "inside": 0,
+    "minMm": 11.3,
+    "at": [
+      -25,
+      64
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_HUM_FS",
+    "level": 1,
+    "points": 8000,
+    "inside": 0,
+    "minMm": 13.44,
+    "at": [
+      -26,
+      66
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_HUM_FS",
+    "level": 2,
+    "points": 8056,
+    "inside": 0,
+    "minMm": 10.76,
+    "at": [
+      -27,
+      66
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_HUM_FS",
+    "level": 3,
+    "points": 7990,
+    "inside": 0,
+    "minMm": 15.67,
+    "at": [
+      -16,
+      75
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_HUM_FS",
+    "level": 4,
+    "points": 8094,
+    "inside": 0,
+    "minMm": 19.41,
+    "at": [
+      -28,
+      75
+    ]
+  },
+  {
+    "name": "FK_MayRevel_HUM_FS",
+    "level": 0,
+    "points": 13466,
+    "inside": 0,
+    "minMm": 12.49,
+    "at": [
+      32,
+      67
+    ]
+  },
+  {
+    "name": "FK_MayRevel_HUM_FS",
+    "level": 1,
+    "points": 13466,
+    "inside": 0,
+    "minMm": 15.97,
+    "at": [
+      38,
+      74
+    ]
+  },
+  {
+    "name": "FK_MayRevel_HUM_FS",
+    "level": 2,
+    "points": 13470,
+    "inside": 0,
+    "minMm": 15.07,
+    "at": [
+      34,
+      65
+    ]
+  },
+  {
+    "name": "FK_MayRevel_HUM_FS",
+    "level": 3,
+    "points": 13501,
+    "inside": 0,
+    "minMm": 20.21,
+    "at": [
+      29,
+      75
+    ]
+  },
+  {
+    "name": "FK_MayRevel_HUM_FS",
+    "level": 4,
+    "points": 13434,
+    "inside": 0,
+    "minMm": 21.63,
+    "at": [
+      28,
+      75
+    ]
+  },
+  {
+    "name": "FK_HighJustice_HUM_FS",
+    "level": 0,
+    "points": 13465,
+    "inside": 0,
+    "minMm": 12.19,
+    "at": [
+      32,
+      67
+    ]
+  },
+  {
+    "name": "FK_HighJustice_HUM_FS",
+    "level": 1,
+    "points": 13465,
+    "inside": 0,
+    "minMm": 15.97,
+    "at": [
+      38,
+      74
+    ]
+  },
+  {
+    "name": "FK_HighJustice_HUM_FS",
+    "level": 2,
+    "points": 13469,
+    "inside": 0,
+    "minMm": 14.83,
+    "at": [
+      34,
+      65
+    ]
+  },
+  {
+    "name": "FK_HighJustice_HUM_FS",
+    "level": 3,
+    "points": 13501,
+    "inside": 0,
+    "minMm": 20.17,
+    "at": [
+      39,
+      75
+    ]
+  },
+  {
+    "name": "FK_HighJustice_HUM_FS",
+    "level": 4,
+    "points": 13433,
+    "inside": 0,
+    "minMm": 21.61,
+    "at": [
+      28,
+      75
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_HUM_FS",
+    "level": 0,
+    "points": 13498,
+    "inside": 0,
+    "minMm": 41.86,
+    "at": [
+      -28,
+      69
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_HUM_FS",
+    "level": 1,
+    "points": 13487,
+    "inside": 0,
+    "minMm": 45.08,
+    "at": [
+      -27,
+      71
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_HUM_FS",
+    "level": 2,
+    "points": 13518,
+    "inside": 0,
+    "minMm": 51.41,
+    "at": [
+      -29,
+      69
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_HUM_FS",
+    "level": 3,
+    "points": 13545,
+    "inside": 0,
+    "minMm": 55.72,
+    "at": [
+      -26,
+      74
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_HUM_FS",
+    "level": 4,
+    "points": 13513,
+    "inside": 0,
+    "minMm": 57.46,
+    "at": [
+      30,
+      71
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_HUM_M",
+    "level": 0,
+    "points": 13785,
+    "inside": 0,
+    "minMm": 12.17,
+    "at": [
+      -13,
+      64
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_HUM_M",
+    "level": 1,
+    "points": 13788,
+    "inside": 0,
+    "minMm": 14.07,
+    "at": [
+      -11,
+      68
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_HUM_M",
+    "level": 2,
+    "points": 13782,
+    "inside": 0,
+    "minMm": 16.35,
+    "at": [
+      -11,
+      61
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_HUM_M",
+    "level": 3,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 14.95,
+    "at": [
+      -15,
+      62
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_HUM_M",
+    "level": 4,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 17.88,
+    "at": [
+      0,
+      64
+    ]
+  },
+  {
+    "name": "FK_Whisper_HUM_M",
+    "level": 0,
+    "points": 13779,
+    "inside": 0,
+    "minMm": 12.06,
+    "at": [
+      -13,
+      70
+    ]
+  },
+  {
+    "name": "FK_Whisper_HUM_M",
+    "level": 1,
+    "points": 13782,
+    "inside": 0,
+    "minMm": 13.84,
+    "at": [
+      -13,
+      70
+    ]
+  },
+  {
+    "name": "FK_Whisper_HUM_M",
+    "level": 2,
+    "points": 13791,
+    "inside": 0,
+    "minMm": 16.23,
+    "at": [
+      -11,
+      76
+    ]
+  },
+  {
+    "name": "FK_Whisper_HUM_M",
+    "level": 3,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 14.8,
+    "at": [
+      -15,
+      69
+    ]
+  },
+  {
+    "name": "FK_Whisper_HUM_M",
+    "level": 4,
+    "points": 13802,
+    "inside": 0,
+    "minMm": 15.83,
+    "at": [
+      25,
+      51
+    ]
+  },
+  {
+    "name": "FK_FirstCall_HUM_M",
+    "level": 0,
+    "points": 13787,
+    "inside": 0,
+    "minMm": 12.03,
+    "at": [
+      13,
+      68
+    ]
+  },
+  {
+    "name": "FK_FirstCall_HUM_M",
+    "level": 1,
+    "points": 13780,
+    "inside": 0,
+    "minMm": 13.4,
+    "at": [
+      26,
+      76
+    ]
+  },
+  {
+    "name": "FK_FirstCall_HUM_M",
+    "level": 2,
+    "points": 13777,
+    "inside": 0,
+    "minMm": 16.53,
+    "at": [
+      -27,
+      78
+    ]
+  },
+  {
+    "name": "FK_FirstCall_HUM_M",
+    "level": 3,
+    "points": 13794,
+    "inside": 0,
+    "minMm": 16.62,
+    "at": [
+      9,
+      65
+    ]
+  },
+  {
+    "name": "FK_FirstCall_HUM_M",
+    "level": 4,
+    "points": 13778,
+    "inside": 0,
+    "minMm": 20.52,
+    "at": [
+      -29,
+      75
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_HUM_M",
+    "level": 0,
+    "points": 13761,
+    "inside": 0,
+    "minMm": 10.98,
+    "at": [
+      25,
+      78
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_HUM_M",
+    "level": 1,
+    "points": 13758,
+    "inside": 0,
+    "minMm": 4.01,
+    "at": [
+      8,
+      71
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_HUM_M",
+    "level": 2,
+    "points": 13761,
+    "inside": 0,
+    "minMm": 12.48,
+    "at": [
+      22,
+      78
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_HUM_M",
+    "level": 3,
+    "points": 13775,
+    "inside": 0,
+    "minMm": 10.24,
+    "at": [
+      6,
+      63
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_HUM_M",
+    "level": 4,
+    "points": 13741,
+    "inside": 0,
+    "minMm": 20.11,
+    "at": [
+      7,
+      64
+    ]
+  },
+  {
+    "name": "FK_Turnkey_HUM_M",
+    "level": 0,
+    "points": 13761,
+    "inside": 0,
+    "minMm": 11.94,
+    "at": [
+      26,
+      49
+    ]
+  },
+  {
+    "name": "FK_Turnkey_HUM_M",
+    "level": 1,
+    "points": 13757,
+    "inside": 0,
+    "minMm": 13.75,
+    "at": [
+      -14,
+      71
+    ]
+  },
+  {
+    "name": "FK_Turnkey_HUM_M",
+    "level": 2,
+    "points": 13761,
+    "inside": 0,
+    "minMm": 15.19,
+    "at": [
+      -12,
+      77
+    ]
+  },
+  {
+    "name": "FK_Turnkey_HUM_M",
+    "level": 3,
+    "points": 13775,
+    "inside": 0,
+    "minMm": 15.74,
+    "at": [
+      -14,
+      71
+    ]
+  },
+  {
+    "name": "FK_Turnkey_HUM_M",
+    "level": 4,
+    "points": 13741,
+    "inside": 0,
+    "minMm": 17.91,
+    "at": [
+      25,
+      49
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_HUM_M",
+    "level": 0,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 10.75,
+    "at": [
+      11,
+      79
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_HUM_M",
+    "level": 1,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 12.99,
+    "at": [
+      29,
+      60
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_HUM_M",
+    "level": 2,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 15.68,
+    "at": [
+      6,
+      79
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_HUM_M",
+    "level": 3,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 15.85,
+    "at": [
+      12,
+      78
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_HUM_M",
+    "level": 4,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 20.12,
+    "at": [
+      5,
+      79
+    ]
+  },
+  {
+    "name": "FK_LastWord_HUM_M",
+    "level": 0,
+    "tails": 2
+  },
+  {
+    "name": "FK_LastWord_HUM_M",
+    "level": 1,
+    "tails": 2
+  },
+  {
+    "name": "FK_LastWord_HUM_M",
+    "level": 2,
+    "tails": 2
+  },
+  {
+    "name": "FK_LastWord_HUM_M",
+    "level": 3,
+    "tails": 2
+  },
+  {
+    "name": "FK_LastWord_HUM_M",
+    "level": 4,
+    "tails": 2
+  },
+  {
+    "name": "FK_WarCry_HUM_M",
+    "level": 0,
+    "points": 12218,
+    "inside": 0,
+    "minMm": 12.86,
+    "at": [
+      -6,
+      74
+    ]
+  },
+  {
+    "name": "FK_WarCry_HUM_M",
+    "level": 1,
+    "points": 12218,
+    "inside": 0,
+    "minMm": 15.09,
+    "at": [
+      -12,
+      68
+    ]
+  },
+  {
+    "name": "FK_WarCry_HUM_M",
+    "level": 2,
+    "points": 12126,
+    "inside": 0,
+    "minMm": 16.75,
+    "at": [
+      -14,
+      77
+    ]
+  },
+  {
+    "name": "FK_WarCry_HUM_M",
+    "level": 3,
+    "points": 11930,
+    "inside": 0,
+    "minMm": 17.55,
+    "at": [
+      -16,
+      73
+    ]
+  },
+  {
+    "name": "FK_WarCry_HUM_M",
+    "level": 4,
+    "points": 11908,
+    "inside": 0,
+    "minMm": 21.71,
+    "at": [
+      -7,
+      73
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_HUM_M",
+    "level": 0,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 12.74,
+    "at": [
+      -10,
+      66
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_HUM_M",
+    "level": 1,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 14.03,
+    "at": [
+      -10,
+      67
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_HUM_M",
+    "level": 2,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 16.29,
+    "at": [
+      -7,
+      69
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_HUM_M",
+    "level": 3,
+    "points": 13795,
+    "inside": 0,
+    "minMm": 20.53,
+    "at": [
+      -5,
+      68
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_HUM_M",
+    "level": 4,
+    "points": 13795,
+    "inside": 0,
+    "minMm": 19.27,
+    "at": [
+      0,
+      70
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_HUM_M",
+    "level": 0,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 12.62,
+    "at": [
+      -12,
+      73
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_HUM_M",
+    "level": 1,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 13.28,
+    "at": [
+      11,
+      56
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_HUM_M",
+    "level": 2,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 15.66,
+    "at": [
+      23,
+      67
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_HUM_M",
+    "level": 3,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 18.25,
+    "at": [
+      24,
+      59
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_HUM_M",
+    "level": 4,
+    "points": 13803,
+    "inside": 0,
+    "minMm": 19.92,
+    "at": [
+      0,
+      76
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_HUM_M",
+    "level": 0,
+    "points": 13761,
+    "inside": 0,
+    "minMm": 12.91,
+    "at": [
+      32,
+      67
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_HUM_M",
+    "level": 1,
+    "points": 13757,
+    "inside": 0,
+    "minMm": 14.02,
+    "at": [
+      32,
+      65
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_HUM_M",
+    "level": 2,
+    "points": 13762,
+    "inside": 0,
+    "minMm": 17.85,
+    "at": [
+      10,
+      65
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_HUM_M",
+    "level": 3,
+    "points": 13775,
+    "inside": 0,
+    "minMm": 18.32,
+    "at": [
+      33,
+      69
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_HUM_M",
+    "level": 4,
+    "points": 13742,
+    "inside": 0,
+    "minMm": 20.44,
+    "at": [
+      -28,
+      75
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_HUM_M",
+    "level": 0,
+    "points": 13761,
+    "inside": 0,
+    "minMm": 12.68,
+    "at": [
+      32,
+      67
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_HUM_M",
+    "level": 1,
+    "points": 13757,
+    "inside": 0,
+    "minMm": 14.44,
+    "at": [
+      32,
+      65
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_HUM_M",
+    "level": 2,
+    "points": 13762,
+    "inside": 0,
+    "minMm": 17.69,
+    "at": [
+      32,
+      65
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_HUM_M",
+    "level": 3,
+    "points": 13775,
+    "inside": 0,
+    "minMm": 18.76,
+    "at": [
+      -14,
+      75
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_HUM_M",
+    "level": 4,
+    "points": 13742,
+    "inside": 0,
+    "minMm": 20.46,
+    "at": [
+      -20,
+      75
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_HUM_M",
+    "level": 0,
+    "points": 8099,
+    "inside": 0,
+    "minMm": 10.66,
+    "at": [
+      -25,
+      64
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_HUM_M",
+    "level": 1,
+    "points": 8106,
+    "inside": 0,
+    "minMm": 12.91,
+    "at": [
+      17,
+      56
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_HUM_M",
+    "level": 2,
+    "points": 8173,
+    "inside": 0,
+    "minMm": 11.55,
+    "at": [
+      -26,
+      64
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_HUM_M",
+    "level": 3,
+    "points": 8094,
+    "inside": 0,
+    "minMm": 14.8,
+    "at": [
+      -9,
+      56
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_HUM_M",
+    "level": 4,
+    "points": 8228,
+    "inside": 0,
+    "minMm": 18.56,
+    "at": [
+      -28,
+      75
+    ]
+  },
+  {
+    "name": "FK_MayRevel_HUM_M",
+    "level": 0,
+    "points": 13761,
+    "inside": 0,
+    "minMm": 12.19,
+    "at": [
+      32,
+      67
+    ]
+  },
+  {
+    "name": "FK_MayRevel_HUM_M",
+    "level": 1,
+    "points": 13757,
+    "inside": 0,
+    "minMm": 15.22,
+    "at": [
+      34,
+      65
+    ]
+  },
+  {
+    "name": "FK_MayRevel_HUM_M",
+    "level": 2,
+    "points": 13762,
+    "inside": 0,
+    "minMm": 15.84,
+    "at": [
+      35,
+      65
+    ]
+  },
+  {
+    "name": "FK_MayRevel_HUM_M",
+    "level": 3,
+    "points": 13775,
+    "inside": 0,
+    "minMm": 20.27,
+    "at": [
+      30,
+      74
+    ]
+  },
+  {
+    "name": "FK_MayRevel_HUM_M",
+    "level": 4,
+    "points": 13742,
+    "inside": 0,
+    "minMm": 21.75,
+    "at": [
+      28,
+      75
+    ]
+  },
+  {
+    "name": "FK_HighJustice_HUM_M",
+    "level": 0,
+    "points": 13761,
+    "inside": 0,
+    "minMm": 12.03,
+    "at": [
+      32,
+      67
+    ]
+  },
+  {
+    "name": "FK_HighJustice_HUM_M",
+    "level": 1,
+    "points": 13757,
+    "inside": 0,
+    "minMm": 15.39,
+    "at": [
+      34,
+      65
+    ]
+  },
+  {
+    "name": "FK_HighJustice_HUM_M",
+    "level": 2,
+    "points": 13761,
+    "inside": 0,
+    "minMm": 15.63,
+    "at": [
+      35,
+      65
+    ]
+  },
+  {
+    "name": "FK_HighJustice_HUM_M",
+    "level": 3,
+    "points": 13775,
+    "inside": 0,
+    "minMm": 20.28,
+    "at": [
+      30,
+      74
+    ]
+  },
+  {
+    "name": "FK_HighJustice_HUM_M",
+    "level": 4,
+    "points": 13741,
+    "inside": 0,
+    "minMm": 21.73,
+    "at": [
+      28,
+      75
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_HUM_M",
+    "level": 0,
+    "points": 13762,
+    "inside": 0,
+    "minMm": 39.91,
+    "at": [
+      -28,
+      69
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_HUM_M",
+    "level": 1,
+    "points": 13759,
+    "inside": 0,
+    "minMm": 43.01,
+    "at": [
+      -27,
+      71
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_HUM_M",
+    "level": 2,
+    "points": 13778,
+    "inside": 0,
+    "minMm": 48.98,
+    "at": [
+      -29,
+      69
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_HUM_M",
+    "level": 3,
+    "points": 13794,
+    "inside": 0,
+    "minMm": 52.95,
+    "at": [
+      -26,
+      74
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_HUM_M",
+    "level": 4,
+    "points": 13776,
+    "inside": 0,
+    "minMm": 54.75,
+    "at": [
+      30,
+      71
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_HUM_MS",
+    "level": 0,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 13.18,
+    "at": [
+      -14,
+      64
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_HUM_MS",
+    "level": 1,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 14.43,
+    "at": [
+      -12,
+      68
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_HUM_MS",
+    "level": 2,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 17.33,
+    "at": [
+      -12,
+      60
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_HUM_MS",
+    "level": 3,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 15.3,
+    "at": [
+      -15,
+      62
+    ]
+  },
+  {
+    "name": "FK_Fordkeeper_HUM_MS",
+    "level": 4,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 17.9,
+    "at": [
+      0,
+      63
+    ]
+  },
+  {
+    "name": "FK_Whisper_HUM_MS",
+    "level": 0,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 11.71,
+    "at": [
+      24,
+      45
+    ]
+  },
+  {
+    "name": "FK_Whisper_HUM_MS",
+    "level": 1,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 14.19,
+    "at": [
+      22,
+      47
+    ]
+  },
+  {
+    "name": "FK_Whisper_HUM_MS",
+    "level": 2,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 17.11,
+    "at": [
+      25,
+      48
+    ]
+  },
+  {
+    "name": "FK_Whisper_HUM_MS",
+    "level": 3,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 15.08,
+    "at": [
+      -15,
+      69
+    ]
+  },
+  {
+    "name": "FK_Whisper_HUM_MS",
+    "level": 4,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 9.67,
+    "at": [
+      4,
+      41
+    ]
+  },
+  {
+    "name": "FK_FirstCall_HUM_MS",
+    "level": 0,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 12.11,
+    "at": [
+      12,
+      67
+    ]
+  },
+  {
+    "name": "FK_FirstCall_HUM_MS",
+    "level": 1,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 15.01,
+    "at": [
+      27,
+      76
+    ]
+  },
+  {
+    "name": "FK_FirstCall_HUM_MS",
+    "level": 2,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 18.4,
+    "at": [
+      12,
+      67
+    ]
+  },
+  {
+    "name": "FK_FirstCall_HUM_MS",
+    "level": 3,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 16.85,
+    "at": [
+      11,
+      66
+    ]
+  },
+  {
+    "name": "FK_FirstCall_HUM_MS",
+    "level": 4,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 20.14,
+    "at": [
+      0,
+      59
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_HUM_MS",
+    "level": 0,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 10.06,
+    "at": [
+      49,
+      67
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_HUM_MS",
+    "level": 1,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 1.37,
+    "at": [
+      9,
+      71
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_HUM_MS",
+    "level": 2,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 11.42,
+    "at": [
+      -26,
+      73
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_HUM_MS",
+    "level": 3,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 6.64,
+    "at": [
+      6,
+      62
+    ]
+  },
+  {
+    "name": "FK_Hedgewalker_HUM_MS",
+    "level": 4,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 21.77,
+    "at": [
+      7,
+      64
+    ]
+  },
+  {
+    "name": "FK_Turnkey_HUM_MS",
+    "level": 0,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 11.9,
+    "at": [
+      28,
+      47
+    ]
+  },
+  {
+    "name": "FK_Turnkey_HUM_MS",
+    "level": 1,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 14.28,
+    "at": [
+      -14,
+      71
+    ]
+  },
+  {
+    "name": "FK_Turnkey_HUM_MS",
+    "level": 2,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 16.98,
+    "at": [
+      -12,
+      70
+    ]
+  },
+  {
+    "name": "FK_Turnkey_HUM_MS",
+    "level": 3,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 16.85,
+    "at": [
+      -16,
+      70
+    ]
+  },
+  {
+    "name": "FK_Turnkey_HUM_MS",
+    "level": 4,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 10.82,
+    "at": [
+      23,
+      46
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_HUM_MS",
+    "level": 0,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 10.06,
+    "at": [
+      11,
+      45
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_HUM_MS",
+    "level": 1,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 13.16,
+    "at": [
+      -16,
+      54
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_HUM_MS",
+    "level": 2,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 16.96,
+    "at": [
+      -12,
+      72
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_HUM_MS",
+    "level": 3,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 13.06,
+    "at": [
+      -16,
+      55
+    ]
+  },
+  {
+    "name": "FK_WoundedCrown_HUM_MS",
+    "level": 4,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 20.86,
+    "at": [
+      3,
+      47
+    ]
+  },
+  {
+    "name": "FK_LastWord_HUM_MS",
+    "level": 0,
+    "tails": 2
+  },
+  {
+    "name": "FK_LastWord_HUM_MS",
+    "level": 1,
+    "tails": 2
+  },
+  {
+    "name": "FK_LastWord_HUM_MS",
+    "level": 2,
+    "tails": 2
+  },
+  {
+    "name": "FK_LastWord_HUM_MS",
+    "level": 3,
+    "tails": 2
+  },
+  {
+    "name": "FK_LastWord_HUM_MS",
+    "level": 4,
+    "tails": 2
+  },
+  {
+    "name": "FK_WarCry_HUM_MS",
+    "level": 0,
+    "points": 12642,
+    "inside": 0,
+    "minMm": 14.12,
+    "at": [
+      -7,
+      73
+    ]
+  },
+  {
+    "name": "FK_WarCry_HUM_MS",
+    "level": 1,
+    "points": 12642,
+    "inside": 0,
+    "minMm": 15.85,
+    "at": [
+      -13,
+      67
+    ]
+  },
+  {
+    "name": "FK_WarCry_HUM_MS",
+    "level": 2,
+    "points": 12608,
+    "inside": 0,
+    "minMm": 17.48,
+    "at": [
+      12,
+      52
+    ]
+  },
+  {
+    "name": "FK_WarCry_HUM_MS",
+    "level": 3,
+    "points": 12376,
+    "inside": 0,
+    "minMm": 18.57,
+    "at": [
+      -17,
+      73
+    ]
+  },
+  {
+    "name": "FK_WarCry_HUM_MS",
+    "level": 4,
+    "points": 12376,
+    "inside": 0,
+    "minMm": 20.09,
+    "at": [
+      -8,
+      45
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_HUM_MS",
+    "level": 0,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 13.52,
+    "at": [
+      -10,
+      67
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_HUM_MS",
+    "level": 1,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 13.98,
+    "at": [
+      -10,
+      66
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_HUM_MS",
+    "level": 2,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 15.33,
+    "at": [
+      0,
+      70
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_HUM_MS",
+    "level": 3,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 15.23,
+    "at": [
+      -6,
+      68
+    ]
+  },
+  {
+    "name": "FK_ThornGuard_HUM_MS",
+    "level": 4,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 20.54,
+    "at": [
+      0,
+      70
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_HUM_MS",
+    "level": 0,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 11.96,
+    "at": [
+      -12,
+      73
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_HUM_MS",
+    "level": 1,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 13.7,
+    "at": [
+      11,
+      55
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_HUM_MS",
+    "level": 2,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 13.7,
+    "at": [
+      24,
+      67
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_HUM_MS",
+    "level": 3,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 13.05,
+    "at": [
+      4,
+      58
+    ]
+  },
+  {
+    "name": "FK_LivingPrison_HUM_MS",
+    "level": 4,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 21.61,
+    "at": [
+      0,
+      76
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_HUM_MS",
+    "level": 0,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 12.23,
+    "at": [
+      13,
+      48
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_HUM_MS",
+    "level": 1,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 13.89,
+    "at": [
+      35,
+      57
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_HUM_MS",
+    "level": 2,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 16.79,
+    "at": [
+      13,
+      65
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_HUM_MS",
+    "level": 3,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 12.59,
+    "at": [
+      14,
+      56
+    ]
+  },
+  {
+    "name": "FK_LivingCourt_HUM_MS",
+    "level": 4,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 22.01,
+    "at": [
+      -29,
+      74
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_HUM_MS",
+    "level": 0,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 12.2,
+    "at": [
+      13,
+      48
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_HUM_MS",
+    "level": 1,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 13.55,
+    "at": [
+      16,
+      56
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_HUM_MS",
+    "level": 2,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 16.71,
+    "at": [
+      13,
+      65
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_HUM_MS",
+    "level": 3,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 12.05,
+    "at": [
+      14,
+      56
+    ]
+  },
+  {
+    "name": "FK_SilverTongue_HUM_MS",
+    "level": 4,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 21.96,
+    "at": [
+      -29,
+      74
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_HUM_MS",
+    "level": 0,
+    "points": 8419,
+    "inside": 0,
+    "minMm": 12.3,
+    "at": [
+      13,
+      54
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_HUM_MS",
+    "level": 1,
+    "points": 8433,
+    "inside": 0,
+    "minMm": 13.15,
+    "at": [
+      18,
+      56
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_HUM_MS",
+    "level": 2,
+    "points": 8511,
+    "inside": 0,
+    "minMm": 13.49,
+    "at": [
+      -28,
+      65
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_HUM_MS",
+    "level": 3,
+    "points": 8416,
+    "inside": 0,
+    "minMm": 12.89,
+    "at": [
+      16,
+      56
+    ]
+  },
+  {
+    "name": "FK_GoldenHerald_HUM_MS",
+    "level": 4,
+    "points": 8573,
+    "inside": 0,
+    "minMm": 20.86,
+    "at": [
+      -29,
+      74
+    ]
+  },
+  {
+    "name": "FK_MayRevel_HUM_MS",
+    "level": 0,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 11.69,
+    "at": [
+      33,
+      67
+    ]
+  },
+  {
+    "name": "FK_MayRevel_HUM_MS",
+    "level": 1,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 13.7,
+    "at": [
+      13,
+      52
+    ]
+  },
+  {
+    "name": "FK_MayRevel_HUM_MS",
+    "level": 2,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 12.86,
+    "at": [
+      40,
+      65
+    ]
+  },
+  {
+    "name": "FK_MayRevel_HUM_MS",
+    "level": 3,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 13.12,
+    "at": [
+      24,
+      56
+    ]
+  },
+  {
+    "name": "FK_MayRevel_HUM_MS",
+    "level": 4,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 21.89,
+    "at": [
+      -29,
+      74
+    ]
+  },
+  {
+    "name": "FK_HighJustice_HUM_MS",
+    "level": 0,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 11.48,
+    "at": [
+      33,
+      67
+    ]
+  },
+  {
+    "name": "FK_HighJustice_HUM_MS",
+    "level": 1,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 13.16,
+    "at": [
+      17,
+      55
+    ]
+  },
+  {
+    "name": "FK_HighJustice_HUM_MS",
+    "level": 2,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 12.63,
+    "at": [
+      40,
+      65
+    ]
+  },
+  {
+    "name": "FK_HighJustice_HUM_MS",
+    "level": 3,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 13.34,
+    "at": [
+      24,
+      56
+    ]
+  },
+  {
+    "name": "FK_HighJustice_HUM_MS",
+    "level": 4,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 21.71,
+    "at": [
+      -29,
+      74
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_HUM_MS",
+    "level": 0,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 41.77,
+    "at": [
+      -32,
+      27
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_HUM_MS",
+    "level": 1,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 40.5,
+    "at": [
+      -32,
+      29
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_HUM_MS",
+    "level": 2,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 55.03,
+    "at": [
+      -34,
+      25
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_HUM_MS",
+    "level": 3,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 52.0,
+    "at": [
+      -30,
+      24
+    ]
+  },
+  {
+    "name": "FK_TatteredNoble_HUM_MS",
+    "level": 4,
+    "points": 14319,
+    "inside": 0,
+    "minMm": 48.81,
+    "at": [
+      -32,
+      33
+    ]
+  }
+]

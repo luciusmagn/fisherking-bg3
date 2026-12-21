@@ -1,0 +1,79 @@
+new entry "FK_Rank_01"
+type "PassiveData"
+data "Properties" "IsHidden"
+
+new entry "FK_Rank_02"
+type "PassiveData"
+data "Properties" "IsHidden"
+
+new entry "FK_Rank_03"
+type "PassiveData"
+data "Properties" "IsHidden"
+
+new entry "FK_Rank_04"
+type "PassiveData"
+data "Properties" "IsHidden"
+
+new entry "FK_Rank_05"
+type "PassiveData"
+data "Properties" "IsHidden"
+
+new entry "FK_Rank_06"
+type "PassiveData"
+data "Properties" "IsHidden"
+
+new entry "FK_Rank_07"
+type "PassiveData"
+data "Properties" "IsHidden"
+
+new entry "FK_Rank_08"
+type "PassiveData"
+data "Properties" "IsHidden"
+
+new entry "FK_Rank_09"
+type "PassiveData"
+data "Properties" "IsHidden"
+
+new entry "FK_Rank_10"
+type "PassiveData"
+data "Properties" "IsHidden"
+
+new entry "FK_Rank_11"
+type "PassiveData"
+data "Properties" "IsHidden"
+
+new entry "FK_Rank_12"
+type "PassiveData"
+data "Properties" "IsHidden"
+
+new entry "FK_Rank_13"
+type "PassiveData"
+data "Properties" "IsHidden"
+
+new entry "FK_Rank_14"
+type "PassiveData"
+data "Properties" "IsHidden"
+
+new entry "FK_Rank_15"
+type "PassiveData"
+data "Properties" "IsHidden"
+
+new entry "FK_Rank_16"
+type "PassiveData"
+data "Properties" "IsHidden"
+
+new entry "FK_Rank_17"
+type "PassiveData"
+data "Properties" "IsHidden"
+
+new entry "FK_Rank_18"
+type "PassiveData"
+data "Properties" "IsHidden"
+
+new entry "FK_Rank_19"
+type "PassiveData"
+data "Properties" "IsHidden"
+
+new entry "FK_Rank_20"
+type "PassiveData"
+data "Properties" "IsHidden"

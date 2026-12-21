@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fisherking • Veilbook</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--g:#e9c27e;--a:#79d3c4;--line:#36484d;--ink:#ebeee9;background:#07161d;color:var(--ink);font:16px/1.53 "Segoe UI",sans-serif}
+body{margin:0 auto;max-width:1280px;padding:2.5rem 5%;background:radial-gradient(ellipse at 60% -20%,#284447,transparent 58rem)}
+h1,h2,h3{font:normal 3.2rem/1.13 Georgia,serif;color:#f8eaca;margin:.22em 0}
+h2{font-size:2rem}h3{font-size:1.55rem}
+header{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+header span,.tag,output{letter-spacing:.16em;text-transform:uppercase;font-size:.75rem;color:var(--g);font-weight:600}
+#crests{display:flex;gap:.45rem;align-items:center}#crests img{width:clamp(2rem,6.6vw,5.4rem)}
+p{max-width:72ch;margin:.5rem 0 1.25rem;color:#c6d6d5}
+label{color:#bbd1d1;font-size:.88rem}input,select,button{accent-color:var(--a);font:inherit}
+input,select{margin-top:.35rem;width:100%;padding:.46rem .6rem;border:1px solid #49595b;border-radius:4px;background:#0a1a22;color:white}
+input[type=range]{padding:.22rem 0;border:none}
+output{float:right;color:var(--a)}
+#controls{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.5rem;padding:1.4rem 0;border-block:1px solid #6f634b}
+main{display:grid;grid-template-columns:37% 1fr;gap:4%;margin-top:1.55rem}
+#list{max-height:61vh;overflow:auto;scrollbar-color:#47635f #10232c;padding-right:.7rem}
+button{color:inherit;cursor:pointer;border:1px solid transparent;background:transparent;padding:.65rem .5rem}
+#list button{display:flex;align-items:center;text-align:left;width:100%;gap:.85rem;border-bottom-color:#293f48}
+button:hover{background:#1b3338}
+button[aria-pressed=true]{color:var(--g);background:#19393a;border-color:#446c61}
+.icon{display:inline-block;width:48px;height:48px;flex-shrink:0;background-size:1536px 1536px;background-image:var(--atlas)}
+small{display:block;color:#a6bfbd;font-size:.82rem}
+#detail{padding:.75rem 1rem}
+#detail button{padding:.25rem .86rem;border:1px solid #617176;border-radius:2rem;font-size:.88rem;margin:.5rem .5rem .5rem 0}
+#detail button[disabled]{opacity:.5;cursor:auto}
+#detail .icon{width:64px;height:64px;background-size:2048px 2048px}
+#effect{padding-top:.85rem;white-space:pre-line}
+#effect section{border-top:1px solid var(--line);padding:.8rem 0}
+#effect strong{color:var(--a);display:block;font-weight:600}
+#detail .tag{color:var(--a)}
+#count{margin-bottom:.55rem;display:block}
+footer{font-size:.87rem;color:#a4bcba;padding:1.3rem 0;border-top:1px solid var(--line);margin-top:1.5rem}
+a{color:var(--g)}@media(max-width:750px){header{display:block}main{display:block}#controls{grid-template-columns:1fr 1fr}#list{max-height:28vh}#detail{padding:1.4rem 0}}
+
+summary{cursor:pointer;color:var(--g);padding:.75rem 0;font:1.28rem Georgia,serif}
+details{border-top:1px solid var(--line);margin-top:1rem}
+.group{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:1.3rem}
+.group section{display:flex;gap:.7rem;align-items:flex-start;padding-bottom:.6rem;line-height:1.45}
+.group strong{display:block;color:var(--g);margin-bottom:.22rem}
+.group img{width:72px;height:72px}
+#collection{margin-bottom:1.75rem}
+#collection>summary{display:flex;align-items:center;gap:1em;justify-content:space-between}
+#collection>summary::after{content:"＋";color:var(--a)}
+#collection[open]>summary::after{content:"−"}
+.tools{display:flex;flex-wrap:wrap;gap:.8rem;align-items:end;margin:.25rem 0 1.25rem}
+.tools label{flex:1 1 11rem}
+.tools output{min-width:8rem;margin-bottom:.6rem}
+#gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:1px;background:var(--line);border:1px solid var(--line);max-height:62vh;overflow-y:auto;scrollbar-color:#47635f #10232c}
+#gallery div{display:flex;flex-direction:column;align-items:center;padding:1rem .55rem;background:radial-gradient(ellipse at 50% 15%,#20353e,#0b1922 73%);text-align:center;line-height:1.3}
+#gallery i{width:64px;height:64px;background-size:2048px 2048px;margin-bottom:.65rem}
+#gallery small{color:var(--a);margin-top:.25rem}
+#gallery span{color:var(--g);font:1.03rem/1.26 Georgia,serif}
+</style>
+<header><div><span>Fisherking &nbsp; / &nbsp; 50 veils</span><h1>The Veilbook</h1></div><div id="crests"></div></header>
+<details id="collection"><summary>Illustrated index of court powers</summary>
+<div class="tools">
+<label>Look up an icon<input type="search" id="lookup" placeholder="Evil Eye, Royal Attendant…"></label>
+<label>Show<select id="category"><option value="">All categories</option></select></label>
+<output id="found" aria-live="polite"></output>
+</div>
+<div id="gallery" tabindex="0" role="region" aria-label="Illustrated index"></div>
+</details>
+<p>Choose a rank and move the essence slider to see how a veil changes. Switch chakras to compare binds. The first shaping slot belongs to a Voice.</p>
+<div id="controls">
+<label>Find a veil<input type="search" id="search" placeholder="Name, chakra or effect"></label>
+<label>Chakra<select id="filter"><option value="">All chakras</option></select></label>
+<label>Class rank <output id="rank"></output><input type="range" min="1" max="20" value="9" id="level"></label>
+<label>Essence <output id="ess"></output><input type="range" min="0" max="7" value="2" id="amount"></label>
+</div>
+<main><div><span id="count" class="tag"></span><nav id="list" aria-label="Veils"></nav></div>
+<article id="detail" aria-live="polite"></article></main>
+<details><summary>Five sovereign paths</summary><div id="paths" class="group"></div></details>
+<details><summary>Royal Attendants and their offices</summary><div id="offices" class="group"></div></details>
+<details><summary>Royal hexes</summary><div id="hexes" class="group"></div></details>
+<footer><a href="COURT.md">Play guide</a> &nbsp; • &nbsp; <a href="Regalia.html">Armour &amp; locations</a> &nbsp; • &nbsp; The Enthraller uses Influence and training in place of veils. The other paths share this catalogue. Hexes are learned separately at level-up.</footer>
+<script>
+const data=%%DATA%%, el=id=>document.getElementById(id)
+const {levels,veils,binds,sprites,tips}=data, library=veils.map(([key,name,row])=>({key,name,slots:row.split(',')}))
+const elem=(host,tag,label,cls)=>{let item=document.createElement(tag);if(label)item.textContent=label;if(cls)item.className=cls;host.appendChild(item);return item}
+for(let key of Object.keys(data.art)){let im=elem(el('crests'),'img');im.alt=im.title=data.names[key];im.src=data.art[key]}
+for(let slot of Object.keys(binds))if(slot!='Voice2')elem(el('filter'),'option',slot).value=slot
+document.documentElement.style.setProperty('--atlas','url("'+data.atlas+'")')
+function icon(host,k,n){let [y,x]=sprites[k], e=elem(host,'i','','icon');e.style.backgroundPosition=(-n*x)+'px '+(-n*y)+'px'}
+const normalize=s=>s.toLowerCase().replace(/[^a-z0-9]/g,'')
+for(const category of new Set(data.catalogue.map(r=>r[1])))elem(el('category'),'option',category).value=category
+function gallery(){
+ const target=el('gallery'), q=normalize(el('lookup').value), filter=el('category').value
+ target.replaceChildren()
+ for(const [key,category,label] of data.catalogue){
+  if((filter&&category!=filter)||!normalize(label).includes(q))continue
+  const tile=elem(target,'div')
+  icon(tile,key,64)
+  elem(tile,'span',label)
+  elem(tile,'small',category)
+ }
+ target.scrollTop=0
+ el('found').textContent=target.children.length+' of '+data.catalogue.length
+}
+el('lookup').oninput=el('category').oninput=gallery
+gallery()
+let current=library[0],slot='Voice',enabled=true
+const tip=(v,s,l,e,b)=>tips[[v.key,s,l>=17?4:l>=10?3:l>=5?2:1,e,b?1:0].join(':')]
+function render(){
+ let f=+el('level').value,[slots,cap]=levels[f-1]
+ el('amount').max=cap
+ let e=+el('amount').value
+ el('rank').value=f+' / 20';el('ess').value=e+' / '+cap
+ let q=el('search').value.toLowerCase().trim(),filter=el('filter').value
+ const matches=library.filter(v=>(!filter||v.slots.includes(filter))&&(!q||[v.name,...v.slots,...v.slots.map(s=>tip(v,s,f,e,true))].join(' ').toLowerCase().includes(q)))
+ let list=el('list'),detail=el('detail')
+ list.replaceChildren();detail.replaceChildren()
+ el('count').textContent=matches.length+' veils  •  '+slots+(slots>1?' shaping slots':' shaping slot')
+ if(!matches.length){elem(detail,'p','No match. Choose another chakra or clear the search.');return}
+ if(!matches.includes(current)){current=matches[0];slot=current.slots[0]}
+ if(filter)slot=filter
+ for(let v of matches){
+  let b=elem(list,'button');b.setAttribute('aria-pressed',String(v==current));icon(b,v.key,48)
+  let span=elem(b,'span',v.name);elem(span,'small',v.slots.join(' · '))
+  b.onclick=()=>{current=v;slot=filter||v.slots[0];enabled=true;render()}
+ }
+ icon(detail,current.key,64)
+ elem(detail,'h2',current.name)
+ let bound=enabled&&f>=binds[slot]
+ elem(detail,'div','Rank '+f+'   /   '+e+' invested   /   '+(bound?'Bound':'Unbound'),'tag')
+ for(let s of current.slots){
+  let b=elem(detail,'button',s);b.setAttribute('aria-pressed',String(slot==s))
+  b.onclick=()=>{slot=s;el('filter').value='';render()}
+ }
+ let t=elem(detail,'button',f<binds[slot]?'Binds at '+binds[slot]:bound?'Unbind':'Bind')
+ t.disabled=f<binds[slot];t.onclick=()=>{enabled=!enabled;render()}
+ if(slots==1&&slot!='Voice')elem(detail,'small','Preview only. You need a second shaping slot to equip this veil.')
+ let article=elem(detail,'div');article.id='effect'
+ for(let part of tip(current,slot,f,e,bound).split('\n\n')){
+  let [head,...lines]=part.split('\n'), section=elem(article,'section')
+  elem(section,'strong',head);if(lines.length)elem(section,'div',lines.join('\n'))
+ }
+}
+for(let id of ['search','filter','level','amount'])el(id).oninput=render
+render()
+function card(id,art,title,body,crest){
+ const row=elem(el(id),'section')
+ if(crest){const img=elem(row,'img');img.src=data.art[crest];img.alt=''}
+ else icon(row,art,48)
+ const block=elem(row,'div')
+ elem(block,'strong',title)
+ elem(block,'div',body)
+ return block
+}
+for(const [k,[name,body]] of Object.entries(data.paths)){
+ let block=card('paths','',name,body,k)
+ for(let [level,who,key,title,tip] of data.features){
+  if(who!='*'&&!who.split(' ').includes(k))continue
+  let d=elem(block,'details')
+  elem(d,'summary',level+' · '+title)
+  icon(d,key,48)
+  elem(d,'div',tip)
+ }
+}
+for(const [name,body] of Object.entries(data.offices)){
+ const key=data.officeIcons[name]
+ card('offices',key,name,body)
+}
+for(const [key,name,tag,body,level] of data.hexes)card('hexes',key,name+' · Level '+level,body)
+</script></html>

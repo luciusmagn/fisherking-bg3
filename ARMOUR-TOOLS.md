@@ -1,0 +1,134 @@
+# Fisherking outfit tools
+
+The [twenty-one reference sheets](art/Armour) are filed by path. Each folder’s `01` sheet is the starter. The [artist’s guide](art/Armour/Fisherking-Original-Motifs.md) links to the full sheets with placement notes. Left and right refer to the wearer. All twenty-one outfits have custom tops, trousers, footwear and head accessories. The [royal wardrobe](Regalia.html) lists the sixteen sets found in the world.
+
+| Collection | Front | Back | Packed scene |
+|---|---|---|---|
+| Act I | [Road](art/Road-front.png) | [Reverse](art/Road-back.png) | [Roads.blend](tools/armour/out/Roads.blend) |
+| Act II | [War](art/War-front.png) | [Reverse](art/War-back.png) | [Wars.blend](tools/armour/out/Wars.blend) |
+| Act III | [Court](art/Court-front.png) | [Reverse](art/Court-back.png) | [Courts.blend](tools/armour/out/Courts.blend) |
+
+![Complete outfits in path order](art/Set-front.png)
+
+[Backs](art/Set-back.png) · [Packed Blender preview](tools/armour/out/Sets.blend) · [Fitting and tailoring code](Wardrobe/model.py) · [Trousers, footwear and headwear](Wardrobe/Equipment.py)
+
+## The Tattered Noble and the Thorn Guard
+
+The [Wayfarer reference](art/Armour/Wayfarer/The%20Tattered%20Noble.jpg) shows three separate items. The coat includes its trousers. Compare the [front](art/Noble-front.png), [back](art/Noble-back.png) and [detail](art/Tailoring/TatteredNoble.png). The scarf, hood edge, tattered layers and overcoat are built in [Noble.py](Wardrobe/Noble.py). Keep the hood on its head bone.
+
+Run `Wardrobe/textiles.py --noble`, `Wardrobe/Refit.py TatteredNoble`, `Wardrobe/MakeRegalia.py TatteredNoble --accessories --all --force` and `Wardrobe/CheckHood.py` with the project Python. Render using `./Open-Blender.cmd -b -t 5 --python-exit-code 1 --python Wardrobe/show.py -- --sets --Noble --front`. Substitute `--rear`, `--detail` or `--icons`.
+
+The [Thorn Guard](art/ThornGuard-back.png) has overlapping blades with curved faces and backs. [Oak.py](Wardrobe/Oak.py) builds the train and [Battle.py](Wardrobe/Battle.py) fits the shorter shoulder leaves. Rebuild with `Wardrobe/Refit.py ThornGuard`, then `Wardrobe/CheckOak.py` and `Wardrobe/CheckMantles.py`. Use `--sets --War --rear --oak` in the preview script to inspect the train. Its small leaves ride on the same simulated panel.
+
+## Open Blender
+
+The [fitting room](Fitting.html) links to the twenty close-ups. The [travel patterns](Wardrobe/Road.py) include the folded cowl, ledger, key, leshy and dished shoulder scales. The [formal patterns](Wardrobe/CourtDress.py) cut the sleeves, stoles and overskirts. The skirt simulation follows the underdress, including the waist gathers.
+
+Use `Wardrobe/Refit.py Fordkeeper Whisper FirstCall Hedgewalker Turnkey --draft --isolate` with the project Python to sketch a set in `tools/armour/out/sketch`. Pass `--sets --Road --draft --isolate` to `Wardrobe/show.py` through Blender. This keeps preview geometry separate from the conversion inputs. After a full export, `./Wardrobe/RefreshViews.ps1 -Only Road -TopsOnly` rebuilds the five coat icons, two outfit views and five close-ups. The other collection names are `Court` and `War`.
+
+Double-click [Open-Wardrobe.cmd](Open-Wardrobe.cmd) to inspect the five garments together. In the 3D viewport press **Numpad 0** for the front camera. Press **Z** and choose **Material Preview** for the textures. Save a separate copy before editing. The build regenerates the preview from the fitting code.
+
+Double-click [Open-Blender.cmd](Open-Blender.cmd) in the Fisherking folder. It starts the project’s portable Blender with the local .NET runtime available to the model converter. Its preferences live in the Blender folder. Moving the project will require updating **Divine Path** in the add-on preferences.
+
+| Component | Purpose |
+|---|---|
+| [Blender 4.5.18 LTS](https://download.blender.org/release/Blender4.5/) | Meshes, UVs, sculpting, materials and animation weights |
+| [Norbyte’s Blender add-on 3.0.0](https://github.com/Norbyte/dos2de_collada_exporter/tree/f049a5a11b6462350971053cdcb9884b8e852e02) | GR2 through either glTF or Collada, configured for the local Divine executable |
+| [LSLib](https://github.com/Norbyte/lslib) | Model conversion, resources and packaging through `tools/Packed/Tools/Divine.exe` |
+| [Microsoft Texconv](https://github.com/microsoft/DirectXTex/wiki/Texconv) | DDS texture compression and mipmaps through `tools/armour/texconv.exe` |
+
+## Repeat the local test
+
+After exporting all the upper garments, run `Wardrobe/CheckSash.py` with the project Python. It reads the 112 comparisons of the tucked shirt and sash. Finish exports before running `Build.ps1`. Its verification step compares all packed cloth mappings against the current files on disk.
+
+Run these commands from the Fisherking directory in PowerShell.
+
+```powershell
+.\Open-Blender.cmd -b --python-exit-code 1 --python tools/armour/CheckTools.py -- gltf
+.\Open-Blender.cmd -b --python-exit-code 1 --python tools/armour/CheckTools.py -- collada
+```
+
+Both routes exported a synthetic rigged mesh to GR2 and read it back with the expected world bounds, a UV layer, two named bones, armature modifier and vertex weights. Texconv produced BC7 sRGB and BC5 DDS test files with five mip levels. The test only writes under `tools/armour/smoke`. It does not open BG3 or change a save.
+
+## Rebuild locally
+
+To rebuild the fitted coats, veil and revised circlets while keeping the existing trousers and boots, run the commands below with BG3 closed. The local [fitting comparison](Fitting.html) puts the original concept sheets beside each outfit and lets you compare the silhouettes before and after the refit.
+
+```powershell
+$python = "$HOME/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe"
+& $python Wardrobe/textiles.py
+& $python Wardrobe/textiles.py --regalia
+& $python Wardrobe/Refit.py
+& $python Wardrobe/HeadFittings.py
+& $python Wardrobe/CheckVeil.py
+& $python Wardrobe/CheckShoulders.py
+& $python Wardrobe/CheckMantles.py
+& $python Wardrobe/PoseAudit.py --all
+& $python Wardrobe/CheckPins.py
+& $python Wardrobe/FitAudit.py build/c6f8bb21-0722-4795-a133-010d3cea0821/check
+./Wardrobe/RefreshViews.ps1
+./Build.ps1
+& $python Wardrobe/CheckModels.py
+& $python CheckEvidence.py
+```
+
+[Tailor.py](Wardrobe/Tailor.py) takes horizontal sections through the chest and cross sections along the arm. The inner and outer faces of each collar meet at a rolled edge. A strip turns under the bottom of the collar into the shirt. [FitAudit.py](Wardrobe/FitAudit.py) checks seam positions, facing direction and thickness at all five detail levels. Omit its build argument to check the seams without comparing to the previous version.
+
+[Battle.py](Wardrobe/Battle.py) cuts the five cuirasses, skirt strips and hip panels. [Vestments.py](Wardrobe/Vestments.py) samples the back of the assembled armour and uses the resulting depth map to shape the cloak and its simulation surface. [CheckMantles.py](Wardrobe/CheckMantles.py) measures the overlap in the central back region. The Last Word has separate hip tails, so the script checks that the left and right sides remain separate on both the visible and simulation meshes. Use `-Regalia -TopsOnly` with `RefreshViews.ps1` to refresh only the later sets and their coat icons.
+
+[Yoke.py](Wardrobe/Yoke.py) adjusts the shoulders before calculating normals and skin weights. It preserves the neckband and compensates for long edges on the simplified meshes. [CheckShoulders.py](Wardrobe/CheckShoulders.py) measures both sides at every detail level using a finer grid. [PoseAudit.py](Wardrobe/PoseAudit.py) uses the exported weights to compare the arm and sleeve at three angles. Its output lists the number of shoulders checked, the number with intersections and the tightest fit per garment. Check points outside a short sleeve separately from points where the skin is above the fabric.
+
+[Insignia.py](Wardrobe/Insignia.py) shapes the chased cup and sets its height above the finished coat. [CheckPins.py](Wardrobe/CheckPins.py) checks for exposed fabric through the metal from the front of the pin and tests that its vertices share one set of bone weights. These checks cover rest poses. Check the idle animation at portrait distance after each change.
+
+The project already has the tools, unpacked game data and 14 rig references. To regenerate missing body references, run `./Wardrobe/Prepare.ps1` on this machine with PowerShell 7. It reads Models.pak and keeps extracted game data under tools. Keep references local.
+
+The starter seals use [Woven.py](Wardrobe/Woven.py) to lay ochre stitches on each jacket. [Prints.py](Wardrobe/Prints.py) sets colour, relief and dye channels for the printed sections of the atlas. The angular weave, scarves and capes have separate UV regions in the last swatch. Leave the centre clear for pearls and petals. The 14 metal clasp designs use shared skin weights, and The High Justice uses four judicial tablets. CheckPins also checks that the 70 starter seals are on the wearer's left and that no extra clasp has been added to the judicial chain.
+
+Run `./Wardrobe/RefreshViews.ps1 -Starters` to refresh only the first five sets. [Closeup.py](Wardrobe/Closeup.py) uses the packed Sets.blend preview to frame the embroidered seals and three head accessories.
+
+```powershell
+$python = "$HOME/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe"
+& $python Wardrobe/textiles.py
+& $python Wardrobe/textiles.py --regalia
+& $python Wardrobe/Refit.py
+./Wardrobe/Equip.ps1 -Render
+& $python Wardrobe/MakeRegalia.py --accessories --all --force
+./Wardrobe/ShowRegalia.ps1 -Accessories
+./Wardrobe/RefreshViews.ps1
+./Build.ps1
+& "$HOME/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe" Wardrobe/CheckModels.py
+```
+
+Bake.ps1 rebuilds the first fabric maps, fits all 70 starter tunics and renders their icons and Blender preview. Equip.ps1 fits the 210 other starter models. MakeRegalia.py generates the remaining 896 models including the new travel set from [Vestments.py](Wardrobe/Vestments.py) and [Finery.py](Wardrobe/Finery.py). Save edits to the preview scenes separately before running the commands. Build.ps1 packages the mod and checks an extracted copy. CheckModels.py reimports all 1,176 models and checks bone positions, geometry bounds, weights and triangle counts. Identical conversions with identical sources and validation code can reuse their import reports. Installation is separate.
+
+The skirt and train share a hidden simulation mesh with two disconnected panels. Keep the high-detail model close to the starter meshes in size. The first dense export passed conversion but crashed BG3 when viewed in Examine. Its replacement keeps the thread patterns, uses fewer triangles around fine trim and drives both panels with 333 simulation points at the closest distance. After a substantial change, test the actual character in Examine as well as walking at full zoom.
+
+[Heirlooms.py](Wardrobe/Heirlooms.py) defines prices, item names, text, effects and world sources. [Lookbook.py](Lookbook.py) renders these records in the guide. The gear uses the game's [treasure table format](https://bg3.wiki/wiki/Modding:Items#TreasureTable) and merges three guaranteed drops into each designated source. The local level index lives in `tools/loot/list.json`. CheckEvidence.py compares it with the loot entries and the two recorded test runs.
+
+* [model.py](Wardrobe/model.py) constructs surfaces, UVs and trims. The local body references provide dimensions, bind poses and bone influences. A model must expose `Dummy_Root` as its internal model name. The mesh name and resource name are separate.
+* [textiles.py](Wardrobe/textiles.py) generates 16 fabric and trim swatches in four shared 4096 × 4096 DDS maps. The material uses the same seams, creases and needle holes to calculate colour, roughness, occlusion and surface normals. The shader receives the horizontal normal in alpha and the vertical normal in green.
+* [show.py](Wardrobe/show.py) sets up the Blender preview and inventory renders. The arm wraps on The Ranks appear separately until equipped. [Detail.py](Wardrobe/Detail.py) renders five close views from the packed front scene. To refresh just these views, use `./Open-Blender.cmd -b tools/armour/out/Court.blend --python-exit-code 1 --python Wardrobe/Detail.py`.
+* [Distance.py](Wardrobe/Distance.py) exports five levels of detail per body fit. The distance thresholds are 7.5, 13, 25 and 41 metres. The three nearest levels each have a separate, hidden simulation surface. Two rings anchor the waist. The red vertex channel allows progressively more movement towards the hem. The Murmur has an extra panel for the scarf tail. The two farthest levels use skeletal animation alone.
+* [Cloth.py](Wardrobe/Cloth.py) rebuilds the cloth bindings from each exported GR2. Changing vertex order can invalidate those links. Regenerate the bindings and check the package after any edit to a mesh or its weights. See [Nico’s cloth mapping code](https://github.com/nicoco007/lslib/blob/add-cloth-proxy-mapping-utils/LSLib/Granny/ClothUtils.cs) and [the BG3 mesh export notes](https://bg3.wiki/wiki/Modding:Creating_and_Exporting_Meshes_in_Blender).
+* [items.py](Wardrobe/items.py) assigns each path a starting equipment list and each body key four custom models. It registers the visible models, cloth surfaces and their bindings, the base colour, normal, packed material and dye maps, and the colour parameters. The packed material map carries metalness, roughness and ambient occlusion in red, green and blue respectively. The shader uses these values to control reflections and shading.
+* [Equipment.py](Wardrobe/Equipment.py) measures the leg and foot on each fitted skeleton. A green vertex value of 20 marks the section of each trouser leg beneath the boots. Headpieces follow Head_M and use the Never Hide Hair tag. The brow dimensions and nose clearances are in millimetres. See [Larian’s equipment guidance](https://docs.baldursgate3.game/Adding_Armour) and the [vertex mask table](https://bg3.wiki/wiki/Modding:VertexColorMaskSlots).
+
+## Fitting checks
+
+The circlet export in `Equipment.py` starts with Head_M, follows the ancestor chain and sets the LSLib rigid flag. The earlier full body skeleton with a single weighted head joint left the face covering stationary during idle poses. The revised veil followed head movement on High Elf and Black Dragonborn in character creation. It is rigid and does not deform with lip movements. Dialogue remains untested. Run `Wardrobe/CheckVeil.py` after fitting to check the folded underside and central panel on 101 neutral heads and the fronts of the four other headpieces on 11 Dragonborn heads.
+
+To check the packed scene and render the four reduced levels of detail, run `./Open-Blender.cmd -b tools/armour/out/Sets.blend --python-exit-code 1 --python Wardrobe/DistancePreview.py`. The output is [level 1](tools/armour/out/Range1.png), [level 2](tools/armour/out/Range2.png), [level 3](tools/armour/out/Range3.png) and [level 4](tools/armour/out/Range4.png). These previews use a fixed camera to make the changes easy to see. The game also applies distance scaling, vertex masks, tints and cloth simulation.
+
+Keep the two sides of the trouser cut separate. Each triangle must have either three green values of 20 or three zeros. A triangle that crosses the boundary stretches from the boot cuff to the floor in character creation. The model check tests this after conversion at every detail level.
+
+Use the character creator to switch paths, rotate the character and compare all body types against the front and back renders. Check the underarms, cuffs, waist, neck, the veil’s clearance over the nose and the opening of each boot. In a separate playtest, check the icon, examine text, equipping and removing the item, crouching, sitting, casting, cutscenes, distance and glove or boot overlap. Retest after changing the skeleton, export settings or shader.
+
+See [Larian’s armour guide](https://docs.baldursgate3.game/Adding_Armour) and the [texture map reference](https://bg3.wiki/wiki/Modding:Armor/Clothing_Texture_Maps).
+
+After testing, update COURT-TESTS.md and run `PackagePlaytest.py` with the project Python. It matches the package to the model report and verifies the contents before replacing the local ZIP. The zip excludes the concept sheets and local game references.
+
+## Optional new-game movie skip
+
+This laptop uses clintmich’s [Splash Screen and New Game Videos Be Gone v1.1](https://www.nexusmods.com/baldursgate3/mods/295). Each of the two new-game movies and the Larian logo is replaced with a one-second video. The playable Nautiloid remains available. With BG3 closed, run [Skip](Skip-New-Game-Movies.cmd) or [Restore](Restore-New-Game-Movies.cmd). These shortcuts apply to the whole game and leave the mod list alone. The Fisherking ZIP excludes the videos and shortcuts.
+
+`NewGameMovies.ps1` installs the three files from the extracted download in `backup/Movies-295-1.1` and records their creation times in `backup/new-game-movies.json`. Restore checks the paths, creation times and SHA-256 hashes before removing them. The original game archives remain intact. Installation, removal and reinstallation passed on the Steam installation. All three installed files matched the download. Two fresh campaigns skipped both long movies automatically. The short in-engine pod animation still plays.

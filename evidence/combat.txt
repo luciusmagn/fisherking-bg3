@@ -1,0 +1,80 @@
+CHECK passives FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+COMMAND friend
+QA friend hp=6 range=1.0374867916107 enemy=0 ally=0 party=1 player=0 []
+COMMAND join
+CHECK setfaction=true
+ON OTHER FKB_land_cc93891734f7 ally 1
+QA friend hp=6 range=1.0374867916107 enemy=0 ally=1 party=1 player=0 [FKB_land_cc93891734f7]
+COMMAND study
+COMMAND voice
+CHECK passives FK_Drill_bulwark FK_Drill_courage FK_Drill_cow FK_Drill_doubt FK_Drill_expose FK_Drill_hush FK_Drill_lure FK_Drill_withdraw FK_Drill_yield FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA voice native=Wayfarer/1 loaded=Ruler/20 hexes=evil,slumber,misfortune,fortune,heal,agony effects=23 actions=28 misses=0 assigned=true projections=0 mana=0.0 [agony annex boots border brooch collar collar dismiss douse earth evil eye feast fortune glory heal helm lash misfortune procession rain rally regal slumber spear spear sprint steward]
+COMMAND rally
+CAST Shout_FKX_rally_be771a0cb50f
+ON OTHER FKT_HP9 ally 1
+ON OTHER FK_RALLY ally 1
+CHECK passives FK_Drill_bulwark FK_Drill_courage FK_Drill_cow FK_Drill_doubt FK_Drill_expose FK_Drill_hush FK_Drill_lure FK_Drill_withdraw FK_Drill_yield FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+COMMAND actors
+QA enemy absent
+QA friend hp=15 range=1.0374867916107 enemy=0 ally=1 party=1 player=0 [FK_RALLY,DISENGAGE,FKT_HP9]
+QA host hp=17 range=0.0 enemy=0 ally=1 party=1 player=1 [FK_ASSIGNED,TUT_SUMMON_BLOCK,TUT_NO_CRIT_MISS,FKV_80c250fc4682C,FKV_0db551735b38C,FKV_1f9f3597fb36C,FKV_fb8c1a1aab01C,FKV_035513449051C,FKV_5f7359e37137C,FKV_23412cdd5153C,FKV_b400825d904bC,FKV_eb9bddd6c548C,FK_RESERVE,FKV_ca0baa61024dC,FKV_76131d2c27bfC,FKV_e57fccd17951C,FKV_4eaada695f68C,FKV_b828fdf7b31eC,FKV_36ebb1faf0e9C,FKV_6103a7c234feC,FKV_8e1077d5f0d1C,FKV_d660df29c773C,FKV_26eddbb47d67C,FKV_865d774491fcC,FKV_97acbd217d1eC,FKV_5a0c6381d41fC,FK_RALLY,DISENGAGE,FKT_HP9,FK_INSPIRE,FKU_rally]
+COMMAND enemy
+QA enemy hp=6 range=1.4588463306427 enemy=1 ally=0 party=0 player=0 []
+COMMAND glory
+ON OTHER FK_RENOUNCE ally 0
+ON OTHER FK_NOHIDE ally 0
+CAST Target_FKX_glory_7eec043b0987
+QA enemy hp=6 range=6.1086802482605 enemy=1 ally=0 party=0 player=0 [FRIGHTENED,FK_RENOUNCE,FK_NOHIDE]
+CHECK passives FK_Drill_bulwark FK_Drill_courage FK_Drill_cow FK_Drill_doubt FK_Drill_expose FK_Drill_hush FK_Drill_lure FK_Drill_withdraw FK_Drill_yield FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+COMMAND mind
+ON OTHER FKB_land_609ed5ca045b ally 1
+CHECK passives FK_Drill_bulwark FK_Drill_courage FK_Drill_cow FK_Drill_doubt FK_Drill_expose FK_Drill_hush FK_Drill_lure FK_Drill_withdraw FK_Drill_yield FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA mind native=Wayfarer/1 loaded=Enthraller/20 hexes=evil,slumber,misfortune,fortune,heal,agony effects=19 actions=18 misses=0 assigned=true projections=0 mana=3.0 [agony charm dismiss douse evil feast fortune heal lash mass misfortune off procession rain regal slumber steward sustain]
+COMMAND charm
+ON OTHER FK_RENOUNCE ally 0
+ON OTHER FK_JINX ally 0
+ON OTHER FK_CHARM ally 0
+CAST Target_FKX_charm_c13a2530ad3d
+CHECK passives FK_Drill_bulwark FK_Drill_courage FK_Drill_cow FK_Drill_doubt FK_Drill_expose FK_Drill_hush FK_Drill_lure FK_Drill_withdraw FK_Drill_yield FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA enemy hp=6 range=3.2125816345215 enemy=1 ally=0 party=0 player=0 [FK_NOHIDE,CHARMED,FK_CHARM,FK_RENOUNCE,FK_JINX]
+COMMAND sustain
+CAST Shout_FKX_sustain_efef4c18536f
+ON OTHER FK_CHARM ally 0
+CHECK passives FK_Drill_bulwark FK_Drill_courage FK_Drill_cow FK_Drill_doubt FK_Drill_expose FK_Drill_hush FK_Drill_lure FK_Drill_withdraw FK_Drill_yield FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+COMMAND actors
+QA enemy hp=6 range=3.2125816345215 enemy=1 ally=0 party=0 player=0 [CHARMED,FK_CHARM]
+QA friend hp=6 range=1.7565952539444 enemy=0 ally=1 party=1 player=0 [FKB_land_609ed5ca045b]
+QA host hp=8 range=0.0 enemy=0 ally=1 party=1 player=1 [FK_ASSIGNED,TUT_SUMMON_BLOCK,TUT_NO_CRIT_MISS,FKV_80c250fc4682C,FKV_0db551735b38C,FKV_1f9f3597fb36C,FKV_fb8c1a1aab01C,FKV_035513449051C,FKV_23412cdd5153C,FKV_eb9bddd6c548C,FK_RESERVE,FKV_ca0baa61024dC,FKV_e57fccd17951C,FKV_b828fdf7b31eC,FKV_36ebb1faf0e9C,FKV_26eddbb47d67C,FKV_865d774491fcC,FKU_rally,FKU_glory,FKV_6103cb96817cC,FKV_f78affe68a14C,FKV_9aafa9f47061C,FK_INFLUENCE_3,FK_AURA_cda3e0147688]
+COMMAND girdle
+ON OTHER FKB_land_609ed5ca045b ally 1
+CHECK passives FK_Drill_bulwark FK_Drill_courage FK_Drill_cow FK_Drill_doubt FK_Drill_expose FK_Drill_hush FK_Drill_lure FK_Drill_withdraw FK_Drill_yield FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA girdle native=Wayfarer/1 loaded=May/20 hexes=evil,heal,ward,court,mien effects=21 actions=22 misses=0 assigned=true projections=0 mana=0.0 [annex boots border brooch collar collar court earth evil eye heal helm lash leshy mien mulch off regal share speech sprint ward]
+COMMAND share
+CAST Target_FKX_share_5c485dd42f0c
+ON OTHER FKV_e57babdf473cC ally 1
+QA friend hp=6 range=1.7565952539444 enemy=0 ally=1 party=1 player=0 [FKB_land_609ed5ca045b,FKV_e57babdf473cC]
+CHECK passives FK_Drill_bulwark FK_Drill_courage FK_Drill_cow FK_Drill_doubt FK_Drill_expose FK_Drill_hush FK_Drill_lure FK_Drill_withdraw FK_Drill_yield FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+COMMAND loancheck
+CHECK loan=girdle owner=false target=true ownerhp=false targethp=false idmatch=true
+COMMAND state
+CHECK initiative owner=0 wearer=0 enemy=0 ally=1 ownerHP=8 friendHP=6 girdle=1 used=nil stay=false ward=false
+COMMAND init
+COMMAND loancheck
+CHECK loan=girdle owner=false target=true ownerhp=false targethp=true idmatch=true
+COMMAND state
+CHECK initiative owner=1 wearer=1 enemy=1 ally=1 ownerHP=8 friendHP=11 girdle=1 used=short stay=false ward=false
+COMMAND react
+CHECK passives FK_Drill_bulwark FK_Drill_courage FK_Drill_cow FK_Drill_doubt FK_Drill_expose FK_Drill_hush FK_Drill_lure FK_Drill_withdraw FK_Drill_yield FK_Feature_BlessedLand FK_Feature_RoyalAttendants FK_Feature_Veilweaving FK_Path_Wayfarer
+QA react native=Wayfarer/1 loaded=May/20 hexes=evil,heal,ward,court,mien effects=21 actions=23 misses=0 assigned=true projections=0 mana=0.0 [boots brooch collar collar court evil eye heal helm interdict interdictB lash leshy mien mulch off regal share speech sprint stay ward wards]
+COMMAND teststrike
+COMMAND state
+CHECK initiative owner=1 wearer=1 enemy=1 ally=1 ownerHP=8 friendHP=7 girdle=0 used=nil stay=false ward=false
+COMMAND testbolt
+COMMAND state
+CHECK initiative owner=1 wearer=1 enemy=1 ally=1 ownerHP=8 friendHP=7 girdle=0 used=nil stay=false ward=false
+COMMAND state
+CHECK initiative owner=1 wearer=1 enemy=1 ally=1 ownerHP=8 friendHP=7 girdle=0 used=nil stay=true ward=false
+COMMAND actors
+QA enemy hp=6 range=3.2125816345215 enemy=1 ally=0 party=0 player=0 [TEMPORARILY_HOSTILE]
+QA friend hp=7 range=1.7565952539444 enemy=0 ally=1 party=1 player=0 [FKB_land_609ed5ca045b,FKT_HP5,DEATH_WARD]
+QA host hp=8 range=0.0 enemy=0 ally=1 party=1 player=1 [FK_ASSIGNED,TUT_SUMMON_BLOCK,TUT_NO_CRIT_MISS,FK_RESERVE,FKU_rally,FKU_glory,FKV_5f7359e37137W,FKV_cd17d23d8614W,FKV_23412cdd5153W,FKV_8e02bec9730eW,FKV_b828fdf7b31eW,FKV_97acbd217d1eW,FKV_f78affe68a14W,FKV_a9228f2a2eafW,FKV_ec2837d7085eW,FKV_6103a7c234feW,FKV_8e1077d5f0d1W,FKV_4eaada695f68W,FK_AURA_e8a5bc357e38,FKV_a418958dc1d7W,FKV_035513449051W,FKV_ca0baa61024dW,FKV_37ab5e0a8ec0W,FKV_622aff78c726W,FKV_84f1852aaa44W,FKV_e15cdbb5d6dbW,FKU_stay]

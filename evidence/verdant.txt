@@ -1,0 +1,344 @@
+COMMAND raise
+COMMAND seat
+ON OTHER FK_STEWARD_1 ally 1
+ON OTHER FKB_land_cc93891734f7 ally 1
+QA spirit template=FK_Royal_Attendant_[id] summon=1 ally=1 str=12 HP=6
+PASS spirit Target_Help
+PASS spirit Throw_Throw
+PASS spirit Projectile_Jump
+PASS spirit Shout_Dash
+PASS spirit Shout_Disengage
+CAST Target_FKX_steward_031fd07d476e
+COMMAND seat
+ON OTHER FK_STEWARD_1 ally 1
+ON OTHER FKB_land_cc93891734f7 ally 1
+QA spirit template=FK_Royal_Attendant_[id] summon=1 ally=1 str=12 HP=6
+PASS spirit Target_Help
+PASS spirit Throw_Throw
+PASS spirit Projectile_Jump
+PASS spirit Shout_Dash
+PASS spirit Shout_Disengage
+CAST Target_FKX_steward2_ac484a28ffb5
+COMMAND seat
+ON OTHER FK_STEWARD_1 ally 1
+ON OTHER FKB_land_cc93891734f7 ally 1
+QA spirit template=FK_Royal_Attendant_[id] summon=1 ally=1 str=12 HP=6
+PASS spirit Target_Help
+PASS spirit Throw_Throw
+PASS spirit Projectile_Jump
+PASS spirit Shout_Dash
+PASS spirit Shout_Disengage
+CAST Target_FKX_steward3_b8cc8f661d66
+COMMAND seat
+ON OTHER FK_STEWARD_1 ally 1
+ON OTHER FKB_land_cc93891734f7 ally 1
+QA spirit template=FK_Royal_Attendant_[id] summon=1 ally=1 str=12 HP=6
+PASS spirit Target_Help
+PASS spirit Throw_Throw
+PASS spirit Projectile_Jump
+PASS spirit Shout_Dash
+PASS spirit Shout_Disengage
+CAST Target_FKX_steward4_c41944c9ecd0
+COMMAND seats
+CHECK spirit seat=3 str=12 ally=1 summon=1
+CHECK spirit seat=2 str=12 ally=1 summon=1
+CHECK spirit seat=4 str=12 ally=1 summon=1
+CHECK spirit seat=1 str=12 ally=1 summon=1
+CHECK serving=4 nextSeat=4
+COMMAND lowerstaff
+ON OTHER FK_STEWARD_0 ally 1
+ON OTHER FK_STEWARD_0 ally 1
+ON OTHER FK_SPIRIT_RECALL ally 1
+ON OTHER FK_STEWARD_0 ally 1
+QA spirit template=FK_Royal_Attendant_[id] summon=1 ally=1 str=10 HP=6
+PASS spirit Target_Help
+PASS spirit Throw_Throw
+PASS spirit Projectile_Jump
+PASS spirit Shout_Dash
+PASS spirit Shout_Disengage
+QA spirit template=FK_Royal_Attendant_[id] summon=1 ally=1 str=10 HP=6
+PASS spirit Target_Help
+PASS spirit Throw_Throw
+PASS spirit Projectile_Jump
+PASS spirit Shout_Dash
+PASS spirit Shout_Disengage
+QA spirit template=FK_Royal_Attendant_[id] summon=1 ally=1 str=10 HP=6
+PASS spirit Target_Help
+PASS spirit Throw_Throw
+PASS spirit Projectile_Jump
+PASS spirit Shout_Dash
+PASS spirit Shout_Disengage
+COMMAND seats
+CHECK spirit seat=3 str=10 ally=1 summon=1
+CHECK spirit seat=2 str=10 ally=1 summon=1
+CHECK spirit seat=1 str=10 ally=1 summon=1
+CHECK serving=3 nextSeat=3
+COMMAND dismiss
+CAST Shout_FKX_dismiss_a3dfe6ea62a2
+ON OTHER FK_SPIRIT_RECALL ally 1
+ON OTHER FK_SPIRIT_RECALL ally 1
+ON OTHER FK_SPIRIT_RECALL ally 1
+COMMAND seats
+CHECK serving=0 nextSeat=3
+COMMAND react
+QA react native=Wayfarer/1 loaded=May/20 hexes=evil,heal,ward,court,mien effects=21 actions=23 misses=0 assigned=false projections=0 mana=0.0 [boots brooch collar collar court evil eye heal helm interdict interdictB lash leshy mien mulch off regal share speech sprint stay ward wards]
+COMMAND interrupts
+CHECK reaction Interrupt_FK_interdictB_1_1 prepared=false
+CHECK reaction Interrupt_FK_stay_1_1 prepared=false
+CHECK reaction Interrupt_FK_wards_1_1 prepared=false
+CHECK reaction Interrupt_FK_eye_1_1 prepared=false
+COMMAND recall
+COMMAND dismiss
+CAST Shout_FKX_dismiss_8124b8165ec1
+COMMAND suite
+QA fixture native=Wayfarer/1 loaded=Wayfarer/1 hexes= effects=8 actions=8 misses=0 assigned=true projections=0 mana=0.0 [annex dismiss douse lash off procession rain steward]
+QA fixture native=Wayfarer/1 loaded=Wayfarer/3 hexes=evil effects=10 actions=9 misses=0 assigned=true projections=0 mana=0.0 [annex dismiss evil lamp lash lights off procession steward]
+QA fixture native=Wayfarer/1 loaded=Wayfarer/9 hexes=evil,heal,ward effects=16 actions=18 misses=0 assigned=true projections=0 mana=0.0 [annex boots border dismiss evil heal helm lash mend off procession regal spear spear sprint steward valet ward]
+QA fixture native=Wayfarer/1 loaded=Wayfarer/12 hexes=evil,heal,ward,castle effects=19 actions=21 misses=0 assigned=true projections=0 mana=0.0 [annex boots border castle dismiss earth evil feast groom heal helm lash off procession regal spear spear sprint steward stride ward]
+QA fixture native=Wayfarer/1 loaded=Wayfarer/20 hexes=evil,heal,ward,castle,slumber,mien effects=24 actions=27 misses=0 assigned=true projections=0 mana=0.0 [annex boots border brooch castle collar collar dismiss earth evil eye feast heal helm hound lash mien mindlink off page procession regal slumber sprint steward war ward]
+QA fixture native=Wayfarer/1 loaded=Enthraller/1 hexes= effects=9 actions=8 misses=0 assigned=true projections=0 mana=3.0 [charm dismiss douse lash off procession rain steward]
+QA fixture native=Wayfarer/1 loaded=Enthraller/3 hexes=evil effects=12 actions=11 misses=0 assigned=true projections=0 mana=3.0 [charm dismiss evil lamp lash lights mass off procession steward sustain]
+QA fixture native=Wayfarer/1 loaded=Enthraller/9 hexes=evil,heal,ward effects=15 actions=14 misses=0 assigned=true projections=0 mana=3.0 [charm dismiss evil heal lash mass mend off procession regal steward sustain valet ward]
+QA fixture native=Wayfarer/1 loaded=Enthraller/12 hexes=evil,heal,ward,castle effects=17 actions=16 misses=0 assigned=true projections=0 mana=3.0 [castle charm dismiss evil feast groom heal lash mass off procession regal steward stride sustain ward]
+QA fixture native=Wayfarer/1 loaded=Enthraller/20 hexes=evil,heal,ward,castle,slumber,mien effects=19 actions=18 misses=0 assigned=true projections=0 mana=3.0 [castle charm dismiss evil feast heal lash mass mien mindlink off page procession regal slumber steward sustain ward]
+QA fixture native=Wayfarer/1 loaded=Ruler/1 hexes= effects=7 actions=9 misses=0 assigned=true projections=0 mana=0.0 [annex dismiss douse glory lash procession rain rally steward]
+QA fixture native=Wayfarer/1 loaded=Ruler/3 hexes=evil effects=10 actions=12 misses=0 assigned=true projections=0 mana=0.0 [annex dismiss evil glory lamp lash lights procession rally spear spear steward]
+QA fixture native=Wayfarer/1 loaded=Ruler/9 hexes=evil,heal,ward effects=15 actions=19 misses=0 assigned=true projections=0 mana=0.0 [annex boots border dismiss evil glory heal helm lash mend procession rally regal spear spear sprint steward valet ward]
+QA fixture native=Wayfarer/1 loaded=Ruler/12 hexes=evil,heal,ward,castle effects=18 actions=22 misses=0 assigned=true projections=0 mana=0.0 [annex boots border castle dismiss earth evil feast glory groom heal helm lash procession rally regal spear spear sprint steward stride ward]
+QA fixture native=Wayfarer/1 loaded=Ruler/20 hexes=evil,heal,ward,castle,slumber,mien effects=23 actions=28 misses=0 assigned=true projections=0 mana=0.0 [annex boots border brooch castle collar collar dismiss earth evil eye feast glory heal helm hound lash mien mindlink page procession rally regal slumber sprint steward war ward]
+QA fixture native=Wayfarer/1 loaded=May/1 hexes= effects=6 actions=6 misses=0 assigned=true projections=0 mana=0.0 [annex lash leshy mulch off speech]
+QA fixture native=Wayfarer/1 loaded=May/3 hexes= effects=9 actions=9 misses=0 assigned=true projections=0 mana=0.0 [annex lash leshy mulch off share spear spear speech]
+QA fixture native=Wayfarer/1 loaded=May/9 hexes=heal,ward effects=14 actions=16 misses=0 assigned=true projections=0 mana=0.0 [annex boots border heal helm lash leshy mulch off regal share spear spear speech sprint ward]
+QA fixture native=Wayfarer/1 loaded=May/12 hexes=heal,ward,castle effects=16 actions=18 misses=0 assigned=true projections=0 mana=0.0 [annex boots border castle earth heal helm lash leshy mulch off regal share spear spear speech sprint ward]
+QA fixture native=Wayfarer/1 loaded=May/20 hexes=heal,ward,castle,slumber,mien effects=21 actions=24 misses=0 assigned=true projections=0 mana=0.0 [annex boots border brooch castle collar collar earth eye heal helm hound lash leshy mien mulch off regal share slumber speech sprint war ward]
+QA fixture native=Wayfarer/1 loaded=Warden/1 hexes= effects=5 actions=5 misses=0 assigned=true projections=0 mana=0.0 [annex lash off pass secure]
+QA fixture native=Wayfarer/1 loaded=Warden/3 hexes=evil effects=7 actions=6 misses=0 assigned=true projections=0 mana=0.0 [annex evil lash off pass secure]
+QA fixture native=Wayfarer/1 loaded=Warden/9 hexes=evil effects=12 actions=14 misses=0 assigned=true projections=0 mana=0.0 [annex boots border evil helm lash off pass regal secure signet spear spear sprint]
+QA fixture native=Wayfarer/1 loaded=Warden/12 hexes=evil effects=14 actions=16 misses=0 assigned=true projections=0 mana=0.0 [annex boots border earth evil guards helm lash off pass regal secure signet spear spear sprint]
+QA fixture native=Wayfarer/1 loaded=Warden/20 hexes=evil,slumber effects=19 actions=22 misses=0 assigned=true projections=0 mana=0.0 [annex boots border brooch cell collar collar earth evil eye guards helm hound lash off pass regal secure signet slumber sprint war]
+QA sweep complete
+COMMAND catalog
+PASS veil annex annex:Voice:4:0:0 spells=1 pollMs=320
+PASS veil annex annex:Voice:4:7:1 spells=2 pollMs=320
+PASS veil war war:Voice:4:0:0 spells=1 pollMs=320
+PASS veil war war:Voice:4:7:1 spells=2 pollMs=320
+PASS veil interdict interdict:Voice:4:0:0 spells=1 pollMs=320
+PASS veil interdict interdict:Voice:4:7:1 spells=2 pollMs=320
+PASS veil mandate mandate:Voice:4:0:0 spells=2 pollMs=320
+PASS veil mandate mandate:Voice:4:7:1 spells=3 pollMs=320
+PASS veil overture overture:Voice:4:0:0 spells=1 pollMs=320
+PASS veil overture overture:Voice:4:7:1 spells=2 pollMs=320
+PASS veil stay stay:Voice:4:0:0 spells=1 pollMs=320
+PASS veil stay stay:Voice:4:7:1 spells=1 pollMs=320
+PASS veil patent patent:Voice:4:0:0 spells=1 pollMs=320
+PASS veil patent patent:Voice:4:7:1 spells=1 pollMs=320
+PASS veil song song:Voice:4:0:0 spells=1 pollMs=320
+PASS veil song song:Voice:4:7:1 spells=1 pollMs=320
+PASS veil spear spear:Hands:4:0:0 spells=1 pollMs=320
+PASS veil spear spear:Hands:4:7:1 spells=2 pollMs=320
+PASS veil darts darts:Hands:4:0:0 spells=1 pollMs=320
+PASS veil darts darts:Hands:4:7:1 spells=2 pollMs=320
+PASS veil storm storm:Hands:4:0:0 spells=1 pollMs=320
+PASS veil storm storm:Hands:4:7:1 spells=2 pollMs=320
+PASS veil storm storm:Wrist:4:0:0 spells=1 pollMs=320
+PASS veil storm storm:Wrist:4:7:1 spells=3 pollMs=320
+PASS veil web web:Hands:4:0:0 spells=2 pollMs=320
+PASS veil web web:Hands:4:7:1 spells=3 pollMs=320
+PASS veil web web:Wrist:4:0:0 spells=2 pollMs=320
+PASS veil web web:Wrist:4:7:1 spells=3 pollMs=320
+PASS veil boots boots:Feet:4:0:0 spells=0 pollMs=160
+PASS veil boots boots:Feet:4:7:1 spells=2 pollMs=320
+PASS veil snow snow:Feet:4:0:0 spells=0 pollMs=160
+PASS veil snow snow:Feet:4:7:1 spells=1 pollMs=320
+PASS veil helm helm:Head:4:0:0 spells=1 pollMs=320
+PASS veil helm helm:Head:4:7:1 spells=1 pollMs=320
+PASS veil gaze gaze:Head:4:0:0 spells=1 pollMs=320
+PASS veil gaze gaze:Head:4:7:1 spells=2 pollMs=320
+PASS veil earth earth:Wrist:4:0:0 spells=1 pollMs=320
+PASS veil earth earth:Wrist:4:7:1 spells=1 pollMs=320
+PASS veil wards wards:Wrist:4:0:0 spells=1 pollMs=320
+PASS veil wards wards:Wrist:4:7:1 spells=1 pollMs=320
+PASS veil brooch brooch:Shoulders:4:0:0 spells=0 pollMs=160
+PASS veil brooch brooch:Shoulders:4:7:1 spells=1 pollMs=320
+PASS veil brooch brooch:Neck:4:0:0 spells=0 pollMs=160
+PASS veil brooch brooch:Neck:4:7:1 spells=1 pollMs=320
+PASS veil gorget gorget:Shoulders:4:0:0 spells=3 pollMs=320
+PASS veil gorget gorget:Shoulders:4:7:1 spells=3 pollMs=320
+PASS veil gorget gorget:Neck:4:0:0 spells=3 pollMs=320
+PASS veil gorget gorget:Neck:4:7:1 spells=6 pollMs=320
+PASS veil eye eye:Headband:4:0:0 spells=1 pollMs=320
+PASS veil eye eye:Headband:4:7:1 spells=1 pollMs=320
+PASS veil crown crown:Headband:4:0:0 spells=1 pollMs=320
+PASS veil crown crown:Headband:4:7:1 spells=2 pollMs=320
+PASS veil collar collar:Neck:4:0:0 spells=1 pollMs=320
+PASS veil collar collar:Neck:4:7:1 spells=2 pollMs=320
+PASS veil pendant pendant:Neck:4:0:0 spells=0 pollMs=160
+PASS veil pendant pendant:Neck:4:7:1 spells=1 pollMs=320
+PASS veil girdle girdle:Belt:4:0:0 spells=0 pollMs=160
+PASS veil girdle girdle:Belt:4:7:1 spells=0 pollMs=160
+PASS veil girdle girdle:Body:4:0:0 spells=0 pollMs=160
+PASS veil girdle girdle:Body:4:7:1 spells=0 pollMs=160
+PASS veil cinch cinch:Belt:4:0:0 spells=1 pollMs=320
+PASS veil cinch cinch:Belt:4:7:1 spells=1 pollMs=320
+PASS veil heart heart:Chest:4:0:0 spells=0 pollMs=160
+PASS veil heart heart:Chest:4:7:1 spells=1 pollMs=320
+PASS veil vest vest:Chest:4:0:0 spells=0 pollMs=160
+PASS veil vest vest:Chest:4:7:1 spells=1 pollMs=320
+PASS veil shroud shroud:Body:4:0:0 spells=0 pollMs=160
+PASS veil shroud shroud:Body:4:7:1 spells=1 pollMs=320
+PASS veil robe robe:Body:4:0:0 spells=0 pollMs=160
+PASS veil robe robe:Body:4:7:1 spells=1 pollMs=320
+PASS veil bard bard:Hands:4:0:0 spells=0 pollMs=160
+PASS veil bard bard:Hands:4:7:1 spells=0 pollMs=160
+PASS veil snake snake:Hands:4:0:0 spells=0 pollMs=160
+PASS veil snake snake:Hands:4:7:1 spells=0 pollMs=160
+PASS veil horse horse:Feet:4:0:0 spells=0 pollMs=160
+PASS veil horse horse:Feet:4:7:1 spells=1 pollMs=320
+PASS veil horse horse:Belt:4:0:0 spells=0 pollMs=160
+PASS veil horse horse:Belt:4:7:1 spells=1 pollMs=320
+PASS veil lava lava:Feet:4:0:0 spells=0 pollMs=160
+PASS veil lava lava:Feet:4:7:1 spells=1 pollMs=320
+PASS veil pest pest:Feet:4:0:0 spells=1 pollMs=320
+PASS veil pest pest:Feet:4:7:1 spells=1 pollMs=320
+PASS veil tabi tabi:Feet:4:0:0 spells=0 pollMs=160
+PASS veil tabi tabi:Feet:4:7:1 spells=1 pollMs=320
+PASS veil tabi tabi:Belt:4:0:0 spells=0 pollMs=160
+PASS veil tabi tabi:Belt:4:7:1 spells=1 pollMs=320
+PASS veil taur taur:Feet:4:0:0 spells=0 pollMs=160
+PASS veil taur taur:Feet:4:7:1 spells=1 pollMs=320
+PASS veil taur taur:Belt:4:0:0 spells=0 pollMs=160
+PASS veil taur taur:Belt:4:7:1 spells=1 pollMs=320
+PASS veil horn horn:Head:4:0:0 spells=1 pollMs=320
+PASS veil horn horn:Head:4:7:1 spells=1 pollMs=320
+PASS veil bangle bangle:Wrist:4:0:0 spells=1 pollMs=320
+PASS veil bangle bangle:Wrist:4:7:1 spells=1 pollMs=320
+PASS veil cannon cannon:Wrist:4:0:0 spells=1 pollMs=320
+PASS veil cannon cannon:Wrist:4:7:1 spells=1 pollMs=320
+PASS veil tentacle tentacle:Wrist:4:0:0 spells=1 pollMs=320
+PASS veil tentacle tentacle:Wrist:4:7:1 spells=1 pollMs=320
+PASS veil mantle mantle:Shoulders:4:0:0 spells=1 pollMs=320
+PASS veil mantle mantle:Shoulders:4:7:1 spells=1 pollMs=320
+PASS veil mantle mantle:Body:4:0:0 spells=1 pollMs=320
+PASS veil mantle mantle:Body:4:7:1 spells=1 pollMs=320
+PASS veil spike spike:Shoulders:4:0:0 spells=0 pollMs=160
+PASS veil spike spike:Shoulders:4:7:1 spells=0 pollMs=160
+PASS veil vorpal vorpal:Shoulders:4:0:0 spells=0 pollMs=160
+PASS veil vorpal vorpal:Shoulders:4:7:1 spells=0 pollMs=160
+PASS veil brass brass:Headband:4:0:0 spells=1 pollMs=320
+PASS veil brass brass:Headband:4:7:1 spells=1 pollMs=320
+PASS veil dream dream:Headband:4:0:0 spells=0 pollMs=160
+PASS veil dream dream:Headband:4:7:1 spells=0 pollMs=160
+PASS veil hawk hawk:Headband:4:0:0 spells=0 pollMs=160
+PASS veil hawk hawk:Headband:4:7:1 spells=0 pollMs=160
+PASS veil hawk hawk:Body:4:0:0 spells=0 pollMs=160
+PASS veil hawk hawk:Body:4:7:1 spells=0 pollMs=160
+PASS veil frost frost:Headband:4:0:0 spells=1 pollMs=320
+PASS veil frost frost:Headband:4:7:1 spells=1 pollMs=320
+PASS veil wealth wealth:Belt:4:0:0 spells=0 pollMs=160
+PASS veil wealth wealth:Belt:4:7:1 spells=0 pollMs=160
+PASS veil confidence confidence:Chest:4:0:0 spells=0 pollMs=160
+PASS veil confidence confidence:Chest:4:7:1 spells=0 pollMs=160
+PASS hex evil hex:evil:4:0:none:normal spells=1 pollMs=320
+PASS hex evil hex:evil:4:7:low:normal spells=2 pollMs=320
+PASS hex evil hex:evil:4:7:middle:normal spells=1 pollMs=320
+PASS hex evil hex:evil:4:7:high:normal spells=1 pollMs=320
+PASS hex fortune hex:fortune:4:0:none:normal spells=1 pollMs=320
+PASS hex fortune hex:fortune:4:7:low:normal spells=2 pollMs=320
+PASS hex fortune hex:fortune:4:7:middle:normal spells=1 pollMs=320
+PASS hex fortune hex:fortune:4:7:high:normal spells=1 pollMs=320
+PASS hex misfortune hex:misfortune:4:0:none:normal spells=1 pollMs=320
+PASS hex misfortune hex:misfortune:4:7:low:normal spells=2 pollMs=320
+PASS hex misfortune hex:misfortune:4:7:middle:normal spells=1 pollMs=320
+PASS hex misfortune hex:misfortune:4:7:high:normal spells=1 pollMs=320
+PASS hex slumber hex:slumber:4:0:none:normal spells=1 pollMs=320
+PASS hex slumber hex:slumber:4:7:low:normal spells=2 pollMs=320
+PASS hex slumber hex:slumber:4:7:middle:normal spells=1 pollMs=320
+PASS hex slumber hex:slumber:4:7:high:normal spells=1 pollMs=320
+PASS hex heal hex:heal:4:0:none:normal spells=1 pollMs=320
+PASS hex heal hex:heal:4:7:low:normal spells=2 pollMs=320
+PASS hex heal hex:heal:4:7:middle:normal spells=1 pollMs=320
+PASS hex heal hex:heal:4:7:high:normal spells=1 pollMs=320
+PASS hex ward hex:ward:4:0:none:normal spells=1 pollMs=320
+PASS hex ward hex:ward:4:7:low:normal spells=2 pollMs=320
+PASS hex ward hex:ward:4:7:middle:normal spells=1 pollMs=320
+PASS hex ward hex:ward:4:7:high:normal spells=1 pollMs=320
+PASS hex prerog hex:prerog:4:0:none:normal spells=1 pollMs=320
+PASS hex flight hex:flight:4:0:none:normal spells=2 pollMs=320
+PASS hex cup hex:cup:4:0:none:normal spells=2 pollMs=320
+PASS hex cackle hex:cackle:4:0:none:normal spells=1 pollMs=320
+PASS hex sanction hex:evil:4:0:none:sanction spells=1 pollMs=320
+PASS hex servant office:Lamplighter:0 spells=2 pollMs=320
+PASS hex castle hex:castle:4:0:none:normal spells=1 pollMs=320
+PASS hex roads hex:roads:4:0:none:normal spells=1 pollMs=320
+PASS hex court hex:court:4:0:none:normal spells=1 pollMs=320
+PASS hex court hex:court:4:7:low:normal spells=1 pollMs=320
+PASS hex court hex:court:4:7:middle:normal spells=1 pollMs=320
+PASS hex court hex:court:4:7:high:normal spells=1 pollMs=320
+PASS hex agony hex:agony:4:0:none:normal spells=1 pollMs=320
+PASS hex agony hex:agony:4:7:low:normal spells=1 pollMs=320
+PASS hex agony hex:agony:4:7:middle:normal spells=1 pollMs=320
+PASS hex agony hex:agony:4:7:high:normal spells=1 pollMs=320
+PASS hex dominion hex:dominion:4:0:none:normal spells=1 pollMs=320
+PASS hex mien hex:mien:4:0:none:normal spells=1 pollMs=320
+PASS hex legacy hex:legacy:4:0:none:normal spells=1 pollMs=320
+PASS hex enmity hex:enmity:4:0:none:normal spells=1 pollMs=320
+PASS hex coven hex:coven:4:0:none:normal spells=1 pollMs=320
+PASS hex will hex:heal:4:0:none:remote spells=1 pollMs=320
+PASS office Cupbearer office:Cupbearer:0 spells=2 pollMs=160
+PASS office Cupbearer office:Cupbearer:2 spells=2 pollMs=320
+PASS office Cupbearer office:Cupbearer:4 spells=2 pollMs=320
+PASS office Cupbearer office:Cupbearer:7 spells=2 pollMs=320
+PASS office Lamplighter office:Lamplighter:0 spells=2 pollMs=320
+PASS office Lamplighter office:Lamplighter:2 spells=2 pollMs=320
+PASS office Lamplighter office:Lamplighter:4 spells=3 pollMs=320
+PASS office Lamplighter office:Lamplighter:7 spells=3 pollMs=320
+PASS office Valet office:Valet:0 spells=2 pollMs=320
+PASS office Valet office:Valet:2 spells=2 pollMs=160
+PASS office Valet office:Valet:4 spells=2 pollMs=320
+PASS office Valet office:Valet:7 spells=2 pollMs=160
+PASS office Groom office:Groom:0 spells=2 pollMs=320
+PASS office Groom office:Groom:2 spells=2 pollMs=320
+PASS office Groom office:Groom:4 spells=2 pollMs=320
+PASS office Groom office:Groom:7 spells=2 pollMs=320
+PASS office Mouthpiece office:Mouthpiece:0 spells=2 pollMs=320
+PASS office Mouthpiece office:Mouthpiece:2 spells=2 pollMs=160
+PASS office Mouthpiece office:Mouthpiece:4 spells=2 pollMs=160
+PASS office Mouthpiece office:Mouthpiece:7 spells=2 pollMs=160
+QA catalog complete entries=186 spells=212 misses=0
+COMMAND friend
+QA friend hp=6 range=1.0374867916107 enemy=0 ally=0 party=1 player=0 []
+COMMAND loanhex
+QA loanhex native=Wayfarer/1 loaded=May/20 hexes=evil,heal,ward,court,mien effects=20 actions=22 misses=0 assigned=true projections=0 mana=0.0 [annex boots border brooch collar collar court earth evil eye heal helm lash leshy mien mulch off regal share speech sprint ward]
+COMMAND share
+CAST Target_FKX_share_5c485dd42f0c
+ON OTHER FKV_f82b9e06bf3bW ally 0
+QA friend hp=6 range=1.2345737218857 enemy=0 ally=0 party=1 player=0 [FKV_f82b9e06bf3bW]
+COMMAND loancheck
+CHECK loan=court owner=false target=true ownerhp=false targethp=false idmatch=true
+COMMAND reclaim
+CAST Shout_FKX_reclaim_ad93e679e36c
+COMMAND royal
+QA royal native=Wayfarer/1 loaded=Wayfarer/20 hexes=servant,ward,court,roads,castle,enmity effects=24 actions=28 misses=0 assigned=true projections=0 mana=0.0 [annex boots border brooch castle collar collar court dismiss earth enmity eye feast groom helm lash mindlink off page procession regal roads spear spear sprint steward stride ward]
+COMMAND courtfriend
+ON OTHER FK_RETURN ally 0
+CAST Target_FKX_court_fa9577e74b97
+QA friend hp=6 range=1.5020842552185 enemy=0 ally=0 party=1 player=0 [FK_RETURN]
+COMMAND returntrip
+CHECK return stored=true status=true
+CHECK return distance=0.0 status=false cleared=true
+COMMAND actors
+QA enemy absent
+QA friend hp=6 range=1.2345737218857 enemy=0 ally=0 party=1 player=0 []
+COMMAND girdle
+QA girdle native=Wayfarer/1 loaded=May/20 hexes=evil,heal,ward,court,mien effects=21 actions=22 misses=0 assigned=true projections=0 mana=0.0 [annex boots border brooch collar collar court earth evil eye heal helm lash leshy mien mulch off regal share speech sprint ward]
+COMMAND share
+CAST Target_FKX_share_5c485dd42f0c
+ON OTHER FKV_e57babdf473cC ally 0
+QA friend hp=6 range=1.2345737218857 enemy=0 ally=0 party=1 player=0 [FKV_e57babdf473cC]
+COMMAND loancheck
+CHECK loan=girdle owner=false target=true ownerhp=false targethp=false idmatch=true
+COMMAND enemy
+QA enemy hp=6 range=1.4004187583923 enemy=1 ally=0 party=0 player=0 []
+COMMAND combat
+COMMAND loancheck
+CHECK loan=girdle owner=false target=true ownerhp=false targethp=false idmatch=true

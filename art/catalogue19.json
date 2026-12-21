@@ -1,0 +1,63 @@
+{
+  "order": {
+    "Sheet19": [
+      "manifestattendant2",
+      "manifestattendant3",
+      "manifestattendant4",
+      "manifestattendant5",
+      "manifestattendant6",
+      "manifestattendant7",
+      "manifestattendant8",
+      "manifestattendant9",
+      "manifestattendant10",
+      "manifestattendant11",
+      "manifestattendant12",
+      "manifestattendant13",
+      "manifestattendant14",
+      "manifestattendant15",
+      "manifestattendant16",
+      "manifestattendant17"
+    ],
+    "Sheet20": [
+      "fleetescape",
+      "winterpulse",
+      "sentinelswatch",
+      "tradeplaces",
+      "heartstillbeating",
+      "maharajasrally",
+      "forgottenname",
+      "moltenstep",
+      "stalkersflight",
+      "stampede",
+      "mantleofmurderousintentpsychiccone",
+      "confidenceBoost",
+      "cupbearerdouse",
+      "groomridethewind",
+      "valetcourtdress",
+      "kingsmouthpiece"
+    ],
+    "Sheet21": [
+      "allhands",
+      "riverbalance",
+      "fairpassage",
+      "acaptiveaudience",
+      "hushedtread",
+      "ahiddensmile",
+      "leadthecharge",
+      "drilledfootwork",
+      "voiceofcommand",
+      "livingwicker",
+      "woodlandtrails",
+      "hedgerowlore",
+      "holdthegate",
+      "prisonpatrol",
+      "vigil",
+      "lamplighter"
+    ]
+  },
+  "prompts": {
+    "Sheet19": "Row 1: a hooded ghost page lifting a copper horn, a ghostly equerry holding silver reins, a spectral knight bearing a long pennant, a veiled courtier offering a single lily. Row 2: a phantom bard plucking a gold lute, a spirit scribe and flaming quill, an armoured ghost lifting a blue shield, an ethereal steward carrying a tome. Row 3: a robed shade lifting a ring of keys, a blue phantom pouring from a gold ewer, a ghostly archer drawing a bow, a veiled spirit holding a royal mirror. Row 4: a shrouded healer with a sprig of rue, a phantom spearman guarding a portal, an astral bodyguard holding a two-handed axe, a crowned spirit in glowing ornate regalia.",
+    "Sheet20": "Row 1: swift boots sprinting from a broken shackle, a cyan snowflake emitting concentric icy ripples, a glaring eye suspended above a lit watchtower, two figures swapping places along curved arrows. Row 2: a spectral blue heart with a bright scarlet pulse, a waving jewel topped red and gold war flag, a porcelain mask disintegrating into blue sand, a glowing red hot footprint and lava. Row 3: an assassins hood with black raven wings, a charging bison with a cloud of red dust, an expanding fan of violet screams leaving a skull, a proud figure with fists on hips beneath rays. Row 4: a silver torrent snuffing out a fire, a galloping horse made from the wind, an ornate doublet transforming into a hood, a herald blowing a scroll-wrapped trumpet.",
+    "Sheet21": "Row 1: several hands hoisting a golden rope together, a single foot balanced atop a rolling wave, a brass coin above a river ferry, a glowing rose captive in a gilded birdcage. Row 2: a slipper on a floating rose petal, a smiling mouth behind a translucent pink veil, the charging leader of three red spear tips, marching boots in formation. Row 3: a sharp red commanding mouth with three chevrons, a woven wicker shield sprouting green vines, a winding trail among pine trees, an open herbal with a sprig of white blossoms. Row 4: two hands holding a portcullis up, a silver boot on stone steps beside iron bars, a vigilant silver eye on a ring of keys, an ethereal robed hood with a brass lantern on a staff."
+  }
+}

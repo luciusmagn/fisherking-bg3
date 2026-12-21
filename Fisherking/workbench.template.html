@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fisherking · Veil workbench</title>
+<style>
+*{box-sizing:border-box} :root{color-scheme:dark;--bg:#0e2024;--panel:#172e32;--line:#395153;--gold:#e8c98c;--paper:#f5eddb;--dim:#b3c9c4;--aqua:#91e4ce;--err:#ffab87;--serif:Georgia,'Liberation Serif',serif}
+body{margin:0;color:var(--paper);font:15px/1.49 system-ui,sans-serif;background:radial-gradient(ellipse at 9% -8%,#213f45 0,transparent 58%),var(--bg);min-height:100vh}
+main{width:min(1200px,96%);margin:auto;padding:28px 14px}h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.13}
+h1{font-size:38px;letter-spacing:-.7px}h2{font-size:28px}h3{font-size:23px}.cap,label{font-size:11px;font-weight:650;letter-spacing:1.6px;text-transform:uppercase;color:var(--gold)}.soft,small{color:var(--dim)}.soft{font-size:14px}small{font-size:12px}
+button,input,select{font:inherit;color:inherit;border:1px solid #536864;background:#193539;border-radius:6px;padding:8px 13px}select{max-width:100%;text-overflow:ellipsis}button,select{cursor:pointer}button:not(:disabled):hover,select:hover{border-color:var(--gold);background:#285054}button.primary{color:#10272b;background:var(--gold);font-weight:650;border-color:transparent}button.primary:not(:disabled):hover{background:#ffde9e}button:disabled{opacity:.42;cursor:default}:focus-visible{outline:2px solid var(--aqua);outline-offset:3px}
+.flex,header,.bar,nav,footer,.pair{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header,footer,.pair{justify-content:space-between}label{display:grid;gap:5px}label select,label input{font-size:14px;letter-spacing:0;text-transform:none;font-weight:400;color:var(--paper)}#preset{width:242px}#lvl{width:86px}header{padding-bottom:21px;border-bottom:1px solid var(--line)}.sigil{width:58px;height:58px}nav{gap:4px}nav button{padding:9px 16px;color:var(--dim);background:none;border-color:transparent}button.on{color:var(--gold);background:#233e41;border-color:#536864}
+.summary{display:grid;grid-template-columns:repeat(5,1fr);margin:22px 0;gap:8px}.metric{border-left:2px solid var(--line);padding-left:16px}.metric:first-child{border-color:var(--gold)}.metric b{font:29px/1.38 var(--serif);display:block}.metric span{color:var(--dim);font-size:12px}.bar{justify-content:space-between;margin:9px 0 15px}
+.split{display:grid;grid-template-columns:minmax(0,1.64fr) minmax(0,1fr);gap:18px;align-items:start}.pane{background:#13292de8;border:1px solid var(--line);border-radius:12px;overflow:hidden}.aside{padding:22px;position:sticky;top:15px;background:linear-gradient(130deg,#203f42,#152d31);border-top:2px solid var(--gold)}.aside p,.card p{margin:8px 0 14px}.aside h2,.card h3{margin:8px 0 10px}.aside .cap{color:var(--aqua)}.aside .impact{padding:12px 0;border-block:1px solid #476160;color:var(--gold);font-weight:600}.aside .bind{color:var(--gold)}.aside .muted{color:var(--dim)}
+.row{display:grid;grid-template-columns:minmax(120px,1fr) max-content minmax(48px,auto);align-items:center;gap:10px;padding:12px 17px;border-bottom:1px solid #31494c;border-left:3px solid transparent;cursor:pointer}.row.active{background:#244548;border-left-color:var(--gold)}.row:hover{background:#244346}
+.row:last-child{border-bottom:0}.row h3{font-size:21px;overflow-wrap:anywhere}.row small{letter-spacing:.3px}.num{font-variant-numeric:tabular-nums;font-size:15px;text-align:right}.change{font-size:12px;color:var(--aqua);display:block}.down{color:var(--err)}.pips{display:flex;align-items:center;gap:3px}.pips button{padding:0;width:26px;height:30px;font-weight:500;line-height:1;color:var(--gold)}.pips .pip{width:19px;border:none;position:relative;background:transparent}.pip:before{content:'';position:absolute;inset:8px 3px;border:1px solid #77938e;transform:rotate(45deg);border-radius:2px}.pip.filled:before{background:var(--gold);border-color:var(--gold)}.pip.gain:before{background:var(--aqua);border-color:var(--aqua)}.pip.loss:before{border-color:var(--err)}.pips .pip:hover:before{outline:1px solid var(--paper);outline-offset:2px}.row .selects{display:flex;gap:5px;flex-wrap:wrap;min-width:0;margin-top:3px}.row select{font-size:13px;width:auto;padding:6px;max-width:100%}.config{padding:17px;border-bottom:1px solid var(--line)}.formgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px}.formgrid label{min-width:0;letter-spacing:.6px}.formgrid select{padding:7px}.learn{margin-top:16px}footer{margin-top:15px;padding:15px 0;border-top:1px solid var(--line)}.foot{color:var(--dim);font-size:12px;padding:8px 0}.error{color:var(--err);font-size:14px}.ok{color:var(--aqua);font-size:14px}#message{flex:1;min-width:200px}#progress{color:var(--dim);font-size:13px;margin:6px 0 0}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(345px,100%),1fr));gap:12px}.card{padding:19px}.card p{font-size:14px}.card b{color:var(--gold)}.card .cap{letter-spacing:1px}.hot{color:var(--gold)}.key{text-align:right;font-size:13px;color:var(--dim)}.sub{padding:14px 18px;font-size:14px;color:var(--dim);border-bottom:1px solid #31494c}.separate{padding-top:14px;border-top:1px solid var(--line);margin-top:16px}.inspector{margin-top:18px}.mini{padding:5px 10px;font-size:13px}.intent{max-width:730px}#content{min-height:230px}#status{color:var(--gold)}
+@media(max-width:980px){.split{grid-template-columns:1fr}.aside{position:static}.metric{padding-left:8px}main{padding:18px 5px}}
+@media(max-width:640px){.row{grid-template-columns:minmax(0,1fr) max-content;padding:12px 10px;gap:4px}.num{grid-area:1/2}.pips{grid-area:2/1/3/3;gap:6px;margin-top:6px}.summary{grid-template-columns:repeat(3,1fr);gap:14px}.metric b{font-size:24px}.formgrid{grid-template-columns:1fr 1fr}.flex{gap:7px}.metric .cap{font-size:10px;letter-spacing:.6px}nav button{padding:8px 9px;font-size:14px}.key{display:none}#preset{width:190px}h1{font-size:32px}.sigil{width:45px;height:45px}.row .selects{display:grid;grid-template-columns:minmax(0,1fr)}}
+</style></head>
+<body><main>
+<header><div class="flex"><canvas class="sigil" id="seal" width="160" height="160" aria-hidden="true"></canvas><div><div class="cap">Veil workbench &nbsp; / &nbsp; 0.2</div><h1>The Fisherking</h1></div></div>
+<div class="flex"><label>Load example<select id="preset"></select></label><label>New level<select id="lvl"></select></label></div></header>
+<section class="summary" id="summary"></section>
+<div class="bar"><nav aria-label="Mode"><button id="weave">Shape</button><button id="allocate">Redistribute</button><button id="book">Catalogue</button></nav><div class="key" id="tips"></div></div>
+<div id="content"></div>
+<footer><div id="message" aria-live="polite"></div><div id="actions" class="flex"></div></footer>
+<div class="pair foot"><span>Offline rules prototype. Loading a build or level resets the sandbox.</span><button class="mini" id="save">Export build as JSON</button></div>
+</main><script>
+'use strict';
+const D=/*CATALOGUE*/;
+const $=id=>document.getElementById(id),cp=x=>JSON.parse(JSON.stringify(x));
+const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const feats={land:'Blessed Land',staff:'Royal Attendants',regal:'Regal Presence'};
+const index=Object.fromEntries([...D.veils,...D.hexes].map(v=>[v.id,v]));
+const item=id=>index[id],title=id=>feats[id]||item(id).name;
+const slots=Object.keys(D.bind).filter(x=>!x.startsWith('Voice'));
+const at=(s,id)=>s.positions.find(r=>r.id===id);
+const vSlot=r=>r.slot==='Voice2'?'Voice':r.slot;
+const level=s=>D.levels[s.level-1],cap=s=>level(s).capacity;
+const used=s=>s.positions.reduce((n,r)=>n+r.e,0),free=s=>s.level-used(s)-s.burn;
+const T=f=>1+(f>=5)+(f>=10)+(f>=17);
+const options=(a,v)=>a.map(k=>{const [key,label]=Array.isArray(k)?k:[k,k];return '<option value="'+esc(key)+'" '+(key==v?'selected':'')+'>'+esc(label)+'</option>'}).join('');
+const sel=(data,v,extra,label)=>'<select '+extra+' aria-label="'+esc(label)+'">'+options(data,v)+'</select>';
+const field=(label,data,key)=>'<label>'+label+sel(data,draft[key],'data-opt="'+key+'"',label)+'</label>';
+let state,draft,mode='allocate',focus=0,turn,paid,notice='',filter='All',search='';
+let orders=new Set(),cha=4,called=true;
+const job={Lamplighter:'Move steady light',Cupbearer:'Douse an ally',Valet:'Reassign valet'};
+const service={
+ Lamplighter:'Carry light until switched off. E2 expands 3 m light to 6 m. E4 adds a revealing flash once per short rest.',
+ Cupbearer:'Keep a charge clean. Douse Burning at will. E2 also removes Acid. E4 grants fire resistance through the next turn.',
+ Valet:'Maintain a disguise until released. E2 grants +1 Deception while attended. E4 raises it to +2.'
+};
+function household(s){
+ const skills=[s.office,s.second].filter(Boolean);
+ const pick=sel(Array.from({length:15},(_,j)=>[j-5,(j>=5?'+':'')+(j-5)]),cha,'id="cha"','Charisma modifier');
+ const tools=mode==='allocate'?'<div class="flex">'+button('call',called?'Dismiss':'Recall',changed())+skills.map(k=>button('job'+k,orders.has(k)?k+' used':job[k],changed()||!called||orders.has(k))).join('')+'</div><p class="soft">These controls simulate the order cost only. Assignments and targets are handled in game.</p>':'';
+ return '<div class="separate"><label>Preview CHA modifier'+pick+'</label><p>'+skills.map(k=>'<strong>'+k+'</strong> · '+service[k]).join('</p><p>')+'</p>'+tools+'</div>'
+}
+const hostile=x=>item(x)?.tag==='foe'&&item(x).min<=4;
+function reset(s){
+ cha=s.level>=10?5:s.level>=4?4:3;called=true;orders.clear();state={...cp(s),burn:0}; draft=cp(state);focus=0;turn=1;paid=false;notice='';mode='allocate';
+ $('lvl').value=s.level;$('preset').value=s.id||'';render()
+}
+function bind(r,s=draft){
+ if(feats[r.id])return 'Class feature';
+ if(D.bind[r.slot]>s.level||item(r.id).tag&&s.level<7)return 'Unbound';
+ if(!item(r.id).tag)return 'Bound';
+ return (D.bind[r.slot]<=6?'Low':D.bind[r.slot]>=16?'High':'Middle')+' bind'
+}
+function validate(s){
+ if(new Set(s.known).size!==s.known.length)return 'Choose each hex only once.';
+ const hostileSet=s.known.filter(hostile);
+ for(const id of ['sanction','dominion'])if(s.known.includes(id)&&!s.known.slice(0,s.known.indexOf(id)).some(hostile))return 'Learn Evil Eye, Slumber or Misfortune before '+title(id)+'.';
+ if(s.known.includes('sanction')&&!hostileSet.includes(s.sanction))return 'Malefic Sanction needs a hostile basic hex.';
+ if(s.known.includes('dominion')&&!hostileSet.length)return 'Dominion needs a hostile basic hex.';
+ if(s.known.includes('servant')&&(!s.second||s.second===s.office))return 'Choose two different offices.';
+ let peer=0;
+ if(new Set(s.positions.map(r=>r.slot)).size!==s.positions.length)return 'Two veils occupy the same chakra. Change one slot.';
+ if(new Set(s.positions.map(r=>r.id)).size!==s.positions.length)return 'Each veil may be shaped once.';
+ for(const r of s.positions){
+  if(item(r.id)?.tag){if(!s.known.includes(r.id))return 'Replace the unlearned Peerless Hex.';peer++}
+ }
+ if(peer>1)return 'Choose only one Peerless Hex.';
+ if(free(s)<0)return 'Release '+(-free(s))+' more essence before confirming.';
+ return ''
+}
+function area(e,f){return (f>=17?9:f>=9?6:4.5)+1.5*Math.ceil(e/2)}
+function terms(r,s){
+ const f=s.level,e=r.e,h=Math.floor(e/2),t=T(f),m=area(at(s,'land').e,f);
+ 
+ const sign=s.mode==='Flourish'?'+':'−';
+ switch(r.id){
+ case 'land':return m+' m radius · '+sign+(e>=4?2:1)+' '+s.save+' saves · '+sign+((f>=5?3:1.5)+(e>=2?1.5:0))+' m speed';
+ case 'staff':return (Math.max(1,cha)+e)+' attendants · '+m+' m reach · '+(called?'present':'dismissed');
+ case 'regal':return '+'+(1+h)+' '+s.social;
+ case 'annex':return (2+e*.5)+' m radius · '+(e>=3?3:1.5)+' m push'+(e>=6?' · no reactions':'');
+ case 'war':return '1d4'+(e?' + '+e:'')+' force · '+(e>=4?'two attackers':'one attacker')+' / round';
+ case 'spear':return t+'d10 + CHA + '+e+' radiant · 2 m';
+ case 'darts':return t+'d8 + '+2*e+' force · 18 m';
+ case 'stay':return 'Reduce 1d8 + CHA + '+2*e+' · '+(9+e)+' m reach';
+ case 'interdict':return '−'+(1+h)+' on '+(e>=5?'two attacks':'one attack')+' · '+(12+e)+' m';
+ case 'mandate':return (1+(e>=3)+(e>=6))+' target(s) · '+(12+e)+' m';
+ case 'overture':return '+'+(1.5+e)+' m · +'+(e>=3?2:1)+' Persuasion';
+ case 'patent':return (2+e)+' temporary HP · '+(6+e)+' m';
+ case 'song':return (4.5+e)+' m · concentration';
+ case 'boots':return '+'+(1.5+e*.5)+' m movement';
+ case 'snow':return (1.5+e*.5)+' m radius · −'+(e>=4?3:1.5)+' m speed';
+ case 'gaze':return '−'+Math.min(3,1+h)+' to attacks · '+(12+e)+' m';
+ case 'helm':return '+'+(1+h)+' Insight & Perception · '+(12+e)+' m';
+ case 'storm':return t+'d8 + '+e+(r.slot==='Hands'&&f>=2?' + CHA':'')+' · '+(e>=3?'lightning or thunder':'lightning');
+ case 'web':return (12+e)+' m · '+Math.min(6,1.5+1.5*h)+' m friendly pull';
+ case 'earth':return (t+1)+'d6 + '+2*e+' bludgeoning · '+(e>=3?'may spare allies':'friendly fire');
+ case 'wards':return 'Reduce '+(2+e)+' · slashing'+(e>=3?', piercing':'')+(e>=6?', bludgeoning':'');
+ case 'brooch':return 'Reduce '+(2+2*e)+' · '+(e>=3?s.ward:'lightning');
+ case 'gorget':return (t+2)+'d6 + '+2*e+(r.slot==='Neck'&&f>=14?' + CHA':'')+' '+s.affinity;
+ case 'eye':return '+1d4 + '+h+' · '+(12+e)+' m';
+ case 'crown':return '−'+(e>=3?2:1)+' save · '+(12+e)+' m';
+ case 'collar':return '+'+(e>=3?2:1)+' to attack · '+(9+e)+' m';
+ case 'pendant':return (4.5+e)+' m · +'+(1+h)+' Animal Handling';
+ case 'girdle':return (3+2*e)+' temporary HP on trigger';
+ case 'cinch':return (t+1)+'d6 + '+e+' psychic · '+(12+e)+' m';
+ case 'heart':return 'Reduce '+(2+2*e)+' necrotic · '+(e>=4?'fear immunity':'advantage against fear');
+ case 'vest':return '+'+(1+h)+' Persuasion and Intimidation · '+(2+e)+' temporary HP';
+ case 'shroud':return '1d4 + '+e+' necrotic · '+(3+e*.5)+' m';
+ case 'robe':return '+'+(1+h)+' Stealth · '+(e>=3?'two attacks':'one attack');
+ default:return item(r.id).tag==='foe'?'Hex DC +'+((e>=2?1:0)+(e>=6?1:0)):r.id==='court'?(18+e)+' m · '+2*e+' temporary HP':'Grant '+2*e+' temporary HP on resolution';
+ }
+}
+function marker(r,s){
+ const v=item(r.id),e=r.e,h=Math.floor(e/2);
+ if(feats[r.id])return '';
+ return 'E '+e+' · H '+h+' · T '+T(s.level)+(v.tag?' · Peerless':' · Veil DC '+(e>=3?'+1':'+0'))
+}
+function feature(r,s){
+ if(r.id==='land')return [s.mode+' · '+s.save,'A moving aura centred on you. Flourish aids other allies. Suffer hinders enemies. The save and stance are set while shaping.','Odd E expands reach. E2 increases speed change, E4 strengthens the save modifier, E6 bypasses difficult terrain for friends or disadvantages enemy Athletics and Acrobatics.',s.level>=13?'Your first qualifying recipients in this combat also get the opening effect.':'At level 13 the aura also gains an opening effect.'];
+ if(r.id==='staff')return ['Free · one order per office each turn','The retinue stays with you through combat, travel and rest. Full Blessed Land reach at zero investment.','One additional attendant per point. Paused assignments resume when capacity and range return.','Orders never cost a bonus action. Your standing benefits continue without new orders.'];
+ return ['Social · passive','Set a courtly manner at preparation. The bonus applies to one skill.','Gain +1 and another +1 per H. Use only the greater bonus where Vestments overlap.','Spend a free point as burn before a conversation to gain advantage on the next chosen check within ten turns, once per short rest.']
+}
+function peerText(r,s){
+ const b=bind(r,s),v=item(r.id);
+ if(b==='Low bind')return v.min<=4?'Burn 1 free point to repeat a basic hex on a locked target once per full rest.':'This hex has a rest limit. The low bind grants no repeat.';
+ if(b==='High bind')return v.tag==='foe'?'Once per short rest, impose disadvantage on one initial save.':'Once per short rest double the Peerless temporary HP grant.';
+ if(b==='Middle bind')return v.middle;
+ return 'Peerless binding needs level 7 and an unlocked chakra.'
+}
+function detail(r,s){
+ const v=item(r.id),feat=feats[r.id],b=bind(r,s),p=v?.tag;
+ const [action,base,invest,bonus]=feat?feature(r,s):[v.activation,v.base||v.effect,p?(v.tag==='foe'?'Hex DC rises at E2 and E6.':'Grant 2 temporary HP per E when resolved.'):v.invest,p?peerText(r,s):v.bind];
+ const old=state.positions[focus];
+ const toCap=!feat&&(!p||v.tag==='foe')?'<p class="soft">Save bonuses and penalties from the class together shift a roll by at most 2.</p>':'';
+ return '<div class="cap">'+esc(r.slot)+' &nbsp; / &nbsp; '+b+'</div><h2>'+esc(title(r.id))+'</h2><small>'+esc(action)+'</small><p class="impact">'+esc(terms(r,s))+'</p>'+
+ (old&&old.id===r.id&&terms(old,state)!==terms(r,s)?'<p class="soft">Previously &nbsp; '+esc(terms(old,state))+'</p>':'')+
+ '<p>'+esc(base)+'</p><p><strong class="hot">Essence &nbsp;</strong>'+esc(invest)+'</p><p class="'+(b==='Unbound'?'muted':'bind')+'"><strong>'+(feat?'Feature':p?b:b==='Unbound'?'Bind at '+D.bind[r.slot]:'Bind')+' &nbsp;</strong>'+esc(bonus)+'</p><small>'+marker(r,s)+'</small>'+toCap+(r.id==='staff'?household(s):'')
+}
+
+function settings(s){
+ const officer=['Lamplighter','Cupbearer','Valet'];
+ const all=[field('Blessed Land',['Flourish','Suffer'],'mode'),field('Save',['Dexterity','Wisdom','Constitution'],'save'),field('Office',officer,'office')];
+ if(s.level>=7)all.push(field('Presence',['Deception','Persuasion','Intimidation'],'social'));
+ if(s.known.includes('servant'))all.push(field('Second office',officer,'second'));
+ if(s.known.includes('sanction'))all.push(field('Deliver',s.known.filter(hostile).map(k=>[k,title(k)]),'sanction'));
+ if(at(s,'brooch'))all.push(field('Brooch at E3',['lightning','thunder'],'ward'));
+ if(at(s,'gorget'))all.push(field('Breath',['fire','acid','cold'],'affinity'));
+ const picks=D.levels.filter(l=>l.hex&&l.level<=s.level);
+ const known=picks.map((l,i)=>'<label>Hex at '+l.level+sel(D.hexes.filter(h=>h.min<=l.level).map(h=>[h.id,h.name]),s.known[i],'data-pick="'+i+'"','Hex at '+l.level)+'</label>');
+ return '<div class="config"><h3>Daily choices</h3><div class="formgrid">'+all.join('')+'</div>'+(known.length?'<div class="formgrid learn">'+known.join('')+'</div>':'')+'<p class="soft" style="margin-top:12px">The sandbox also lets you edit level-up picks. In-game, changing those requires a respec.</p></div>'
+}
+function picks(s,r,i){
+ const voice=i===0||r.slot.startsWith('Voice'),peer=s.known.filter(k=>['friend','foe'].includes(item(k).tag));
+ let vs=D.veils.filter(v=>v.slot.includes('Voice')?(i===0||s.level>=15):i!==0).map(v=>[v.id,v.slot[0]+' · '+v.name]);
+ if(i!==0&&s.level>=3)vs.push(...peer.map(k=>[k,'Peerless · '+title(k)]));
+ let allowed=item(r.id).slot||slots;
+ const extra=allowed.length>1?sel(allowed,r.slot,'data-slot="'+i+'"','Chakra'):'';
+ return '<div class="selects">'+sel(vs,r.id,'data-veil="'+i+'"','Veil '+(i+1))+extra+'</div>'
+}
+function row(r,i){
+ const old=state.positions[i]?.e||0,diff=r.e-old;
+ const pips=Array.from({length:cap(draft)},(_,j)=>'<button data-amt="'+(r.e===j+1?0:j+1)+'" type="button" class="pip '+(j<r.e?j>=old?'gain':'filled':j<old?'loss':'')+'" title="'+(r.e===j+1?'Clear':(j+1)+' essence')+'" aria-label="'+title(r.id)+' '+(r.e===j+1?'clear':'set '+(j+1))+'"></button>').join('');
+ const mini=(k,s,disabled)=>'<button data-amt="'+k+'" '+(disabled?'disabled':'')+' aria-label="'+(s==='+'?'Add to ':'Remove from ')+title(r.id)+'">'+s+'</button>';
+ return '<div tabindex="0" data-i="'+i+'" role="group" aria-label="'+esc(title(r.id))+'" class="row '+(i===focus?'active':'')+'"><div><small>'+esc(r.slot.replace('2',' II'))+' · '+bind(r)+'</small>'+(mode==='weave'&&!feats[r.id]?picks(draft,r,i):'<h3>'+esc(title(r.id))+'</h3>')+'</div><div class="pips">'+mini(r.e-1,'−',!r.e)+pips+mini(r.e+1,'+',r.e>=cap(draft))+'</div><div class="num">'+r.e+' / '+cap(draft)+(diff?'<span class="change '+(diff<0?'down':'')+'">'+(diff>0?'+':'')+diff+'</span>':'')+'</div></div>'
+}
+function stats(s){
+ const parts=[['Free',free(s),'of '+s.level+' essence'],['Invested',used(s),s.burn+' burned'],['Capacity',cap(s),'per receptacle'],['Veils',level(s).veils,(s.level>=15?'up to two Voices':'one Voice')],['Land',area(at(s,'land').e,s.level)+' m',s.mode+' · '+s.save]];
+ $('summary').innerHTML=parts.map(([k,n,x])=>'<div class="metric"><div class="cap">'+k+'</div><b class="'+(n<0?'down':'')+'">'+n+'</b><span>'+x+'</span></div>').join('')
+}
+function cards(){
+ const out=[...D.veils,...D.hexes].filter(v=>(filter==='All'||filter==='Hexes'&&v.tag||filter==='Veils'&&v.slot||v.slot?.includes(filter))&&[v.name,v.slot,v.tag,v.base,v.effect,v.invest,v.bind].join(' ').toLowerCase().includes(search.toLowerCase()));
+ $('cards').innerHTML=out.map(v=>'<div class="card pane"><div class="cap">'+(v.slot?.join(' / ')||'Hex · Level '+v.min+(v.min>=12?'':' · '+(v.tag==='utility'?'utility':'basic')))+'</div><h3>'+esc(v.name)+'</h3><small>'+esc(v.activation)+'</small><p>'+esc(v.base||v.effect)+'</p>'+(v.tag?(v.middle==='-'?'':'<p><b>Middle bind &nbsp;</b>'+esc(v.middle)+'</p>'):'<p><b>Essence &nbsp;</b>'+esc(v.invest)+'</p><p><b>Bind &nbsp;</b>'+esc(v.bind)+'</p>')+'</div>').join('')||'<p>No matching entries.</p>';
+ $('message').textContent=out.length+' entries · E is investment, H is half E rounded down, T is the damage tier.'
+}
+const button=(id,label,disabled=false,primary=false)=>'<button id="'+id+'" '+(primary?'class="primary"':'')+(disabled?' disabled':'')+'>'+label+'</button>';
+function changed(){return JSON.stringify({...state,burn:mode==='weave'?0:state.burn})!==JSON.stringify(draft)}
+function render(focusRow=false){
+ const s=draft,pre=mode==='weave',book=mode==='book',err=validate(s);
+ stats(s);for(let id of ['allocate','weave','book']){$(id).classList.toggle('on',id===mode);$(id).setAttribute('aria-pressed',String(id===mode))}
+ $('tips').textContent=book?'E = points · H = floor(E/2) · T = '+T(s.level):'↑ ↓ inspect  ·  ← → invest  ·  0–7 set  ·  Esc undo';
+ if(book){
+  $('content').innerHTML='<div class="flex" style="margin-bottom:16px"><input aria-label="Search" id="search" placeholder="Search effects or names">'+sel(['All','Hexes','Veils','Voice',...slots],filter,'id="filter"','Filter catalogue')+'</div><div id="cards" class="cards"></div>';
+  $('search').value=search;$('search').oninput=e=>{search=e.target.value;cards()};$('filter').onchange=e=>{filter=e.target.value;cards()};
+  $('actions').innerHTML='';cards();return
+ }
+ const info=s.level+' · '+level(s).feature+(level(s).bind?' · '+level(s).bind+' bind':'')+(level(s).feat?' · Feat':'');
+ $('content').innerHTML='<div class="split"><div><section class="pane">'+(pre?settings(s):'<div class="sub pair"><span>Turn '+turn+' &nbsp; / &nbsp; <span class="hot">'+(paid?'Bonus action spent':'Bonus action ready')+'</span></span><span>Level '+s.level+' · Tier '+T(s.level)+'</span></div>')+s.positions.map(row).join('')+'</section><p id="progress">Level '+esc(info)+'</p></div><aside class="pane aside" id="detail">'+detail(s.positions[focus],s)+'<div class="separate soft">'+esc(s.intent||'Click a row to inspect its effect. Redistribute several points, then confirm the whole change once.')+'</div></aside></div>';
+ $('message').innerHTML='<div class="'+(err?'error':'ok')+'">'+esc(err||notice||(pre?'Shaping starts a new practice day and clears burn.':changed()?'Staged. Confirm once to apply all changes.':'Select a diamond to invest. Select the last lit diamond to clear.'))+'</div>';
+ $('actions').innerHTML=(pre?'':button('burn','Burn 1',!free(state)||changed())+button('rest','Short rest',changed()||!state.burn))+button('undo','Undo edits',!changed())+
+ (pre?button('commit','Begin day',!!err,true):button('commit','Confirm · 1 bonus action',!!err||!changed()||paid,true)+button('advance','Next turn',changed()));
+ if(focusRow)document.querySelector('[data-i="'+focus+'"]').focus({preventScroll:true})
+}
+function move(i,n){
+ if(paid&&mode==='allocate'){notice='Start the next turn to move essence again.';render();return}
+ focus=i;draft.positions[i].e=Math.min(cap(draft),Math.max(0,n));notice='';render(true)
+}
+let from='allocate';
+function page(which){
+ if(mode===which)return;
+ if(which==='book'){from=mode;mode='book';render();return}
+ if(mode==='book')mode=from;
+ if(mode!==which){
+  if(changed()&&!confirm('Discard staged edits? Use the confirmation button to keep them.')){render();return}
+  draft=cp(state);if(which==='weave')draft.burn=0;
+  mode=which;notice=''
+ }
+ render()
+}
+$('content').addEventListener('change',ev=>{
+ const el=ev.target,a=el.dataset,s=draft;if(el.id==='cha'){cha=+el.value;render();return}if(mode!=='weave')return;
+ if(a.opt)s[a.opt]=el.value;
+ if(a.pick!==undefined){
+  const prev=s.known[a.pick];s.known[a.pick]=el.value;
+  const r=at(s,prev);if(r){if(['friend','foe'].includes(item(el.value).tag))r.id=el.value;else Object.assign(r,{id:'spear',slot:'Hands'})}
+  if(!s.known.includes('servant'))s.second='';else if(!s.second)s.second=['Cupbearer','Lamplighter'].find(x=>x!==s.office);
+  s.sanction=s.known.includes('sanction')?s.known.find(hostile)||'':''
+ }
+ if(a.veil!==undefined){
+  const i=+a.veil,r=s.positions[i],v=item(el.value);focus=i;r.id=v.id;
+  const places=v.slot||slots;
+  r.slot=places.includes('Voice')?(i===0?'Voice':'Voice2'):places.includes(r.slot)?r.slot:places.find(p=>!s.positions.some(x=>x.slot===p))||places[0];
+ }
+ if(a.slot!==undefined){focus=+a.slot;s.positions[focus].slot=el.value}
+ notice='';render()
+});
+$('content').addEventListener('click',ev=>{
+ const el=ev.target;
+ if(mode==='allocate'&&!el.disabled&&!changed()&&el.id==='call'){called=!called;notice=called?'Retinue recalled. Used orders stay spent.':'Retinue dismissed. Assignments retained.';render();return}
+ if(mode==='allocate'&&called&&!el.disabled&&!changed()&&el.id?.startsWith('job')){
+ const k=el.id.slice(3);
+ if(k&&[state.office,state.second].includes(k)&&!orders.has(k)){orders.add(k);notice=k+' order issued. No action or essence spent.';render()}return}
+ const r=el.closest('[data-i]');if(!r||el.closest('select'))return;
+ const i=+r.dataset.i;
+ if(el.dataset.amt!==undefined)move(i,+el.dataset.amt);else{focus=i;render(true)}
+});
+document.addEventListener('keydown',e=>{
+ if(mode==='book'||['SELECT','INPUT'].includes(e.target.tagName)||e.ctrlKey||e.altKey||e.metaKey)return;
+ const k=e.key;
+ if(['ArrowDown','ArrowUp','ArrowLeft','ArrowRight','Escape'].includes(k)||/^[0-7]$/.test(k))e.preventDefault();else return;
+ if(k==='Escape'){$('undo').click();return}
+ if(k==='ArrowDown'||k==='ArrowUp'){focus=(focus+(k==='ArrowDown'?1:-1)+draft.positions.length)%draft.positions.length;render(true);document.querySelector('.row.active').scrollIntoView({block:'nearest'});return}
+ move(focus,/^[0-7]$/.test(k)?+k:draft.positions[focus].e+(k==='ArrowLeft'?-1:1))
+});
+$('actions').addEventListener('click',ev=>{
+ const id=ev.target.id;if(!id||ev.target.disabled)return;
+ if(id==='undo'){draft=cp(state);if(mode==='weave')draft.burn=0;notice='Edits cleared.'}
+ else if(id==='commit'){
+  if(validate(draft)||mode==='allocate'&&(paid||!changed()))return;
+  state=cp(draft);if(mode==='weave'){orders.clear();turn=1;paid=false;mode='allocate';notice='Day prepared.'}else{paid=true;notice='Allocation committed. One bonus action used.'}
+ }else if(id==='advance'){orders.clear();turn++;paid=false;notice='Bonus action restored.'}
+ else if(id==='burn'&&free(state)>0){state.burn++;draft=cp(state);notice='One free point burned until rest.'}
+ else if(id==='rest'){orders.clear();state.burn=0;draft=cp(state);turn=1;paid=false;notice='Burn cleared. Your shaped veils remain.'}
+ render()
+});
+for(const k of ['weave','allocate','book'])$(k).onclick=()=>page(k);
+$('lvl').innerHTML=options(D.levels.map(l=>l.level),7);
+$('lvl').onchange=e=>reset(D.examples[+e.target.value-1]);
+$('preset').innerHTML=options([['','Level defaults'],...D.presets.map(p=>[p.id,'L'+p.level+' · '+p.name])],'aziz');
+$('preset').onchange=e=>reset(D.presets.find(x=>x.id===e.target.value)||D.examples[state.level-1]);
+$('save').onclick=()=>{
+ if(changed()||mode==='weave'){alert('Begin the day or confirm edits before exporting.');return}
+ const json=JSON.stringify({...state,schema:D.schema},null,2),url=URL.createObjectURL(new Blob([json],{type:'application/json'}));
+ const a=document.createElement('a');a.href=url;a.download='Fisherking-L'+state.level+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),2000)
+};
+const c=$('seal').getContext('2d');c.strokeStyle='#e8c98c';c.lineWidth=4;c.beginPath();c.arc(80,80,74,0,Math.PI*2);c.stroke();
+c.beginPath();c.moveTo(32,56);for(let [x,y] of [[60,72],[80,35],[100,72],[128,56],[114,99],[46,99],[32,56]])c.lineTo(x,y);c.stroke();
+for(let y of [111,123]){c.beginPath();c.moveTo(42,y);c.bezierCurveTo(68,y-14,91,y+14,118,y);c.stroke()}
+reset(D.presets[2]);
+</script></body></html>

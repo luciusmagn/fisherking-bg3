@@ -1,0 +1,37 @@
+{
+  "game": "4.1.1.7854485",
+  "platform": "Steam",
+  "area": "TUT_Avernus_C",
+  "character_class": "FK_Fisherking",
+  "level": 3,
+  "experience": 30,
+  "elements": [
+    "Acid",
+    "Cold",
+    "Fire"
+  ],
+  "serialized_references": [
+    "Projectile_FK_Cast0",
+    "Shout_FK_Move2",
+    "Shout_FK_Move3",
+    "Shout_FK_Shape2",
+    "Shout_FK_Shape3",
+    "Target_FK_Annex0",
+    "Target_FK_Annex1",
+    "Target_FK_Douse12",
+    "Target_FK_Eye1",
+    "Target_FK_Lamp12",
+    "Target_FK_Sleep0",
+    "Target_FK_Spear0"
+  ],
+  "other_party_members_with_fisherking": [
+    {
+      "total_level": 3,
+      "classes": [
+        "Fighter",
+        "FK_Fisherking"
+      ]
+    }
+  ],
+  "reference_scope": "Whole party, including multiclass characters"
+}

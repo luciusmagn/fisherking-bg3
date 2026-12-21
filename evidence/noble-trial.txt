@@ -1,0 +1,6 @@
+[Fisherking] NOBLE native tag=1
+[Fisherking] NOBLE testing WLD_CRA_RidgeSecretChest
+[Fisherking] NOBLE TatteredNoble rolled=1 equipped=1 passive=1
+[Fisherking] NOBLE TatteredNobleHead rolled=1 equipped=1 passive=1
+[Fisherking] NOBLE TatteredNobleBoots rolled=1 equipped=1 passive=1
+[Fisherking] NOBLE complete

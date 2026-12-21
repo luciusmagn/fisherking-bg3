@@ -1,0 +1,203 @@
+{
+  "files": 9234,
+  "classes": {
+    "Barbarian": {
+      "choices": 274,
+      "scenes": 195,
+      "lines": 245,
+      "rolls": 186,
+      "chapters": {
+        "Act1": 139,
+        "Act1b": 1,
+        "Act2": 48,
+        "Act3": 55,
+        "Camp": 11,
+        "Companions": 16,
+        "Global": 1,
+        "Tutorial": 3
+      }
+    },
+    "Bard": {
+      "choices": 253,
+      "scenes": 149,
+      "lines": 236,
+      "rolls": 104,
+      "chapters": {
+        "Act1": 89,
+        "Act1b": 1,
+        "Act2": 74,
+        "Act3": 56,
+        "Camp": 17,
+        "Companions": 14,
+        "Tutorial": 2
+      }
+    },
+    "Cleric": {
+      "choices": 100,
+      "scenes": 79,
+      "lines": 93,
+      "rolls": 37,
+      "chapters": {
+        "Act1": 9,
+        "Act2": 36,
+        "Act3": 42,
+        "Camp": 4,
+        "Companions": 8,
+        "Tutorial": 1
+      }
+    },
+    "Druid": {
+      "choices": 122,
+      "scenes": 87,
+      "lines": 112,
+      "rolls": 37,
+      "chapters": {
+        "Act1": 49,
+        "Act2": 38,
+        "Act3": 24,
+        "Camp": 4,
+        "Companions": 6,
+        "Tutorial": 1
+      }
+    },
+    "Fighter": {
+      "choices": 74,
+      "scenes": 67,
+      "lines": 71,
+      "rolls": 20,
+      "chapters": {
+        "Act1": 16,
+        "Act1b": 4,
+        "Act2": 24,
+        "Act3": 24,
+        "Camp": 2,
+        "Companions": 3,
+        "Tutorial": 1
+      }
+    },
+    "Monk": {
+      "choices": 117,
+      "scenes": 93,
+      "lines": 109,
+      "rolls": 44,
+      "chapters": {
+        "Act1": 34,
+        "Act2": 41,
+        "Act3": 32,
+        "Camp": 4,
+        "Companions": 5,
+        "Tutorial": 1
+      }
+    },
+    "Paladin": {
+      "choices": 141,
+      "scenes": 96,
+      "lines": 135,
+      "rolls": 43,
+      "chapters": {
+        "Act1": 85,
+        "Act1b": 3,
+        "Act2": 30,
+        "Act3": 17,
+        "Companions": 5,
+        "Tutorial": 1
+      }
+    },
+    "Ranger": {
+      "choices": 72,
+      "scenes": 64,
+      "lines": 70,
+      "rolls": 26,
+      "chapters": {
+        "Act1": 16,
+        "Act1b": 4,
+        "Act2": 25,
+        "Act3": 23,
+        "Camp": 1,
+        "Companions": 2,
+        "Tutorial": 1
+      }
+    },
+    "Rogue": {
+      "choices": 165,
+      "scenes": 123,
+      "lines": 162,
+      "rolls": 75,
+      "chapters": {
+        "Act1": 43,
+        "Act1b": 2,
+        "Act2": 47,
+        "Act3": 65,
+        "Camp": 3,
+        "Companions": 4,
+        "Tutorial": 1
+      }
+    },
+    "Sorcerer": {
+      "choices": 84,
+      "scenes": 60,
+      "lines": 77,
+      "rolls": 32,
+      "chapters": {
+        "Act1": 18,
+        "Act2": 26,
+        "Act3": 23,
+        "Camp": 9,
+        "Companions": 7,
+        "Tutorial": 1
+      }
+    },
+    "Warlock": {
+      "choices": 78,
+      "scenes": 65,
+      "lines": 72,
+      "rolls": 21,
+      "chapters": {
+        "Act1": 13,
+        "Act1b": 2,
+        "Act2": 16,
+        "Act3": 29,
+        "Camp": 5,
+        "Companions": 12,
+        "Tutorial": 1
+      }
+    },
+    "Wizard": {
+      "choices": 104,
+      "scenes": 70,
+      "lines": 95,
+      "rolls": 29,
+      "chapters": {
+        "Act1": 15,
+        "Act1b": 1,
+        "Act2": 36,
+        "Act3": 21,
+        "Camp": 5,
+        "Companions": 24,
+        "Global": 1,
+        "Tutorial": 1
+      }
+    }
+  },
+  "previous": {
+    "choices": 88,
+    "scenes": 80,
+    "lines": 85,
+    "rolls": 35,
+    "chapters": {
+      "Act1": 32,
+      "Act1b": 1,
+      "Act2": 20,
+      "Act3": 22,
+      "Camp": 2,
+      "Companions": 2,
+      "Tutorial": 9
+    }
+  },
+  "median": {
+    "choices": 110.5,
+    "scenes": 83.0,
+    "lines": 102.0,
+    "rolls": 37.0
+  }
+}

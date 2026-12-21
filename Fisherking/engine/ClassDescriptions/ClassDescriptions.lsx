@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<save>
+  <version major="4" minor="3" revision="0" build="333" />
+  <region id="ClassDescriptions">
+    <node id="root">
+      <children>
+        <node id="ClassDescription">
+          <attribute id="BaseHp" type="int32" value="6" />
+          <attribute id="HpPerLevel" type="int32" value="4" />
+          <attribute id="Name" type="FixedString" value="FK_Fisherking" />
+          <attribute id="Description" type="TranslatedString" handle="hfdc05e33g2937g5a30g8393g94090eed288b" version="1" />
+          <attribute id="DisplayName" type="TranslatedString" handle="h8bd7e4c6g2015g5607g9f96gbb2a75b19949" version="1" />
+          <attribute id="PrimaryAbility" type="uint8" value="6" />
+          <attribute id="SpellCastingAbility" type="uint8" value="6" />
+          <attribute id="ProgressionTableUUID" type="guid" value="8a0274e6-c5f9-5c74-bc53-229c2f03d1f8" />
+          <attribute id="UUID" type="guid" value="6914dfa6-e3f3-5352-beef-090f3a14db7d" />
+        </node>
+      </children>
+    </node>
+  </region>
+</save>

@@ -1,0 +1,9602 @@
+{
+  "collar_tests": [
+    {
+      "name": "FK_Coppicer_DGB_F",
+      "level": 0,
+      "opening_mm": 194.4,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Coppicer_DGB_F",
+      "level": 1,
+      "opening_mm": 194.2,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Coppicer_DGB_F",
+      "level": 2,
+      "opening_mm": 194.2,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Coppicer_DGB_F",
+      "level": 3,
+      "opening_mm": 194.5,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Coppicer_DGB_F",
+      "level": 4,
+      "opening_mm": 191.5,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Coppicer_DGB_M",
+      "level": 0,
+      "opening_mm": 266.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Coppicer_DGB_M",
+      "level": 1,
+      "opening_mm": 266.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Coppicer_DGB_M",
+      "level": 2,
+      "opening_mm": 266.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Coppicer_DGB_M",
+      "level": 3,
+      "opening_mm": 267.0,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Coppicer_DGB_M",
+      "level": 4,
+      "opening_mm": 262.5,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Coppicer_DWR_F",
+      "level": 0,
+      "opening_mm": 147.3,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_Coppicer_DWR_F",
+      "level": 1,
+      "opening_mm": 147.0,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_Coppicer_DWR_F",
+      "level": 2,
+      "opening_mm": 147.0,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_Coppicer_DWR_F",
+      "level": 3,
+      "opening_mm": 147.3,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_Coppicer_DWR_F",
+      "level": 4,
+      "opening_mm": 145.1,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_Coppicer_DWR_M",
+      "level": 0,
+      "opening_mm": 213.3,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_Coppicer_DWR_M",
+      "level": 1,
+      "opening_mm": 213.2,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_Coppicer_DWR_M",
+      "level": 2,
+      "opening_mm": 213.2,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_Coppicer_DWR_M",
+      "level": 3,
+      "opening_mm": 213.5,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_Coppicer_DWR_M",
+      "level": 4,
+      "opening_mm": 209.9,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_Coppicer_GNO_F",
+      "level": 0,
+      "opening_mm": 132.9,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Coppicer_GNO_F",
+      "level": 1,
+      "opening_mm": 132.7,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Coppicer_GNO_F",
+      "level": 2,
+      "opening_mm": 132.7,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Coppicer_GNO_F",
+      "level": 3,
+      "opening_mm": 133.0,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Coppicer_GNO_F",
+      "level": 4,
+      "opening_mm": 130.9,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Coppicer_GNO_M",
+      "level": 0,
+      "opening_mm": 137.9,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Coppicer_GNO_M",
+      "level": 1,
+      "opening_mm": 137.7,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Coppicer_GNO_M",
+      "level": 2,
+      "opening_mm": 137.7,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Coppicer_GNO_M",
+      "level": 3,
+      "opening_mm": 138.0,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Coppicer_GNO_M",
+      "level": 4,
+      "opening_mm": 135.9,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Coppicer_GTY_F",
+      "level": 0,
+      "opening_mm": 130.8,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Coppicer_GTY_F",
+      "level": 1,
+      "opening_mm": 130.4,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Coppicer_GTY_F",
+      "level": 2,
+      "opening_mm": 130.4,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Coppicer_GTY_F",
+      "level": 3,
+      "opening_mm": 130.8,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Coppicer_GTY_F",
+      "level": 4,
+      "opening_mm": 128.9,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Coppicer_GTY_M",
+      "level": 0,
+      "opening_mm": 140.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Coppicer_GTY_M",
+      "level": 1,
+      "opening_mm": 139.8,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Coppicer_GTY_M",
+      "level": 2,
+      "opening_mm": 139.7,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Coppicer_GTY_M",
+      "level": 3,
+      "opening_mm": 140.2,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Coppicer_GTY_M",
+      "level": 4,
+      "opening_mm": 138.3,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Coppicer_HFL_F",
+      "level": 0,
+      "opening_mm": 142.9,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Coppicer_HFL_F",
+      "level": 1,
+      "opening_mm": 142.7,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Coppicer_HFL_F",
+      "level": 2,
+      "opening_mm": 142.7,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Coppicer_HFL_F",
+      "level": 3,
+      "opening_mm": 142.9,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Coppicer_HFL_F",
+      "level": 4,
+      "opening_mm": 140.6,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Coppicer_HFL_M",
+      "level": 0,
+      "opening_mm": 171.8,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Coppicer_HFL_M",
+      "level": 1,
+      "opening_mm": 171.7,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Coppicer_HFL_M",
+      "level": 2,
+      "opening_mm": 171.7,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Coppicer_HFL_M",
+      "level": 3,
+      "opening_mm": 171.9,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Coppicer_HFL_M",
+      "level": 4,
+      "opening_mm": 169.0,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Coppicer_HUM_F",
+      "level": 0,
+      "opening_mm": 130.8,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Coppicer_HUM_F",
+      "level": 1,
+      "opening_mm": 130.4,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Coppicer_HUM_F",
+      "level": 2,
+      "opening_mm": 130.4,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Coppicer_HUM_F",
+      "level": 3,
+      "opening_mm": 130.8,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Coppicer_HUM_F",
+      "level": 4,
+      "opening_mm": 128.9,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Coppicer_HUM_FS",
+      "level": 0,
+      "opening_mm": 164.6,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Coppicer_HUM_FS",
+      "level": 1,
+      "opening_mm": 164.2,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Coppicer_HUM_FS",
+      "level": 2,
+      "opening_mm": 164.2,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Coppicer_HUM_FS",
+      "level": 3,
+      "opening_mm": 164.6,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Coppicer_HUM_FS",
+      "level": 4,
+      "opening_mm": 162.3,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Coppicer_HUM_M",
+      "level": 0,
+      "opening_mm": 160.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Coppicer_HUM_M",
+      "level": 1,
+      "opening_mm": 159.7,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Coppicer_HUM_M",
+      "level": 2,
+      "opening_mm": 159.7,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Coppicer_HUM_M",
+      "level": 3,
+      "opening_mm": 160.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Coppicer_HUM_M",
+      "level": 4,
+      "opening_mm": 157.8,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Coppicer_HUM_MS",
+      "level": 0,
+      "opening_mm": 201.1,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Coppicer_HUM_MS",
+      "level": 1,
+      "opening_mm": 200.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Coppicer_HUM_MS",
+      "level": 2,
+      "opening_mm": 200.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Coppicer_HUM_MS",
+      "level": 3,
+      "opening_mm": 201.2,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Coppicer_HUM_MS",
+      "level": 4,
+      "opening_mm": 198.1,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Ferryman_DGB_F",
+      "level": 0,
+      "opening_mm": 202.9,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Ferryman_DGB_F",
+      "level": 1,
+      "opening_mm": 202.6,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Ferryman_DGB_F",
+      "level": 2,
+      "opening_mm": 202.6,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Ferryman_DGB_F",
+      "level": 3,
+      "opening_mm": 203.0,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Ferryman_DGB_F",
+      "level": 4,
+      "opening_mm": 199.8,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Ferryman_DGB_M",
+      "level": 0,
+      "opening_mm": 275.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Ferryman_DGB_M",
+      "level": 1,
+      "opening_mm": 275.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Ferryman_DGB_M",
+      "level": 2,
+      "opening_mm": 275.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Ferryman_DGB_M",
+      "level": 3,
+      "opening_mm": 276.0,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Ferryman_DGB_M",
+      "level": 4,
+      "opening_mm": 271.2,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Ferryman_DWR_F",
+      "level": 0,
+      "opening_mm": 154.1,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_Ferryman_DWR_F",
+      "level": 1,
+      "opening_mm": 153.8,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_Ferryman_DWR_F",
+      "level": 2,
+      "opening_mm": 153.8,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_Ferryman_DWR_F",
+      "level": 3,
+      "opening_mm": 154.1,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_Ferryman_DWR_F",
+      "level": 4,
+      "opening_mm": 151.8,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_Ferryman_DWR_M",
+      "level": 0,
+      "opening_mm": 221.0,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_Ferryman_DWR_M",
+      "level": 1,
+      "opening_mm": 220.9,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_Ferryman_DWR_M",
+      "level": 2,
+      "opening_mm": 220.9,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_Ferryman_DWR_M",
+      "level": 3,
+      "opening_mm": 221.1,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_Ferryman_DWR_M",
+      "level": 4,
+      "opening_mm": 217.4,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_Ferryman_GNO_F",
+      "level": 0,
+      "opening_mm": 138.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Ferryman_GNO_F",
+      "level": 1,
+      "opening_mm": 138.3,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Ferryman_GNO_F",
+      "level": 2,
+      "opening_mm": 138.3,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Ferryman_GNO_F",
+      "level": 3,
+      "opening_mm": 138.6,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Ferryman_GNO_F",
+      "level": 4,
+      "opening_mm": 136.3,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Ferryman_GNO_M",
+      "level": 0,
+      "opening_mm": 144.3,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Ferryman_GNO_M",
+      "level": 1,
+      "opening_mm": 144.1,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Ferryman_GNO_M",
+      "level": 2,
+      "opening_mm": 144.1,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Ferryman_GNO_M",
+      "level": 3,
+      "opening_mm": 144.3,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Ferryman_GNO_M",
+      "level": 4,
+      "opening_mm": 142.1,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Ferryman_GTY_F",
+      "level": 0,
+      "opening_mm": 137.7,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Ferryman_GTY_F",
+      "level": 1,
+      "opening_mm": 137.4,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Ferryman_GTY_F",
+      "level": 2,
+      "opening_mm": 137.4,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Ferryman_GTY_F",
+      "level": 3,
+      "opening_mm": 137.8,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Ferryman_GTY_F",
+      "level": 4,
+      "opening_mm": 135.8,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Ferryman_GTY_M",
+      "level": 0,
+      "opening_mm": 148.2,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Ferryman_GTY_M",
+      "level": 1,
+      "opening_mm": 147.8,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Ferryman_GTY_M",
+      "level": 2,
+      "opening_mm": 147.7,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Ferryman_GTY_M",
+      "level": 3,
+      "opening_mm": 148.2,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Ferryman_GTY_M",
+      "level": 4,
+      "opening_mm": 146.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Ferryman_HFL_F",
+      "level": 0,
+      "opening_mm": 148.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Ferryman_HFL_F",
+      "level": 1,
+      "opening_mm": 148.3,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Ferryman_HFL_F",
+      "level": 2,
+      "opening_mm": 148.3,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Ferryman_HFL_F",
+      "level": 3,
+      "opening_mm": 148.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Ferryman_HFL_F",
+      "level": 4,
+      "opening_mm": 146.1,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Ferryman_HFL_M",
+      "level": 0,
+      "opening_mm": 178.1,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Ferryman_HFL_M",
+      "level": 1,
+      "opening_mm": 178.1,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Ferryman_HFL_M",
+      "level": 2,
+      "opening_mm": 178.1,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Ferryman_HFL_M",
+      "level": 3,
+      "opening_mm": 178.2,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Ferryman_HFL_M",
+      "level": 4,
+      "opening_mm": 175.3,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Ferryman_HUM_F",
+      "level": 0,
+      "opening_mm": 137.7,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Ferryman_HUM_F",
+      "level": 1,
+      "opening_mm": 137.4,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Ferryman_HUM_F",
+      "level": 2,
+      "opening_mm": 137.4,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Ferryman_HUM_F",
+      "level": 3,
+      "opening_mm": 137.8,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Ferryman_HUM_F",
+      "level": 4,
+      "opening_mm": 135.8,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Ferryman_HUM_FS",
+      "level": 0,
+      "opening_mm": 173.0,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Ferryman_HUM_FS",
+      "level": 1,
+      "opening_mm": 172.6,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Ferryman_HUM_FS",
+      "level": 2,
+      "opening_mm": 172.6,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Ferryman_HUM_FS",
+      "level": 3,
+      "opening_mm": 173.1,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Ferryman_HUM_FS",
+      "level": 4,
+      "opening_mm": 170.5,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Ferryman_HUM_M",
+      "level": 0,
+      "opening_mm": 168.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Ferryman_HUM_M",
+      "level": 1,
+      "opening_mm": 167.7,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Ferryman_HUM_M",
+      "level": 2,
+      "opening_mm": 167.7,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Ferryman_HUM_M",
+      "level": 3,
+      "opening_mm": 168.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Ferryman_HUM_M",
+      "level": 4,
+      "opening_mm": 165.6,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Ferryman_HUM_MS",
+      "level": 0,
+      "opening_mm": 210.1,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Ferryman_HUM_MS",
+      "level": 1,
+      "opening_mm": 209.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Ferryman_HUM_MS",
+      "level": 2,
+      "opening_mm": 209.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Ferryman_HUM_MS",
+      "level": 3,
+      "opening_mm": 210.2,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Ferryman_HUM_MS",
+      "level": 4,
+      "opening_mm": 206.9,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_FirstCall_DGB_F",
+      "level": 0,
+      "opening_mm": 202.9,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_FirstCall_DGB_F",
+      "level": 1,
+      "opening_mm": 202.6,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_FirstCall_DGB_F",
+      "level": 2,
+      "opening_mm": 202.6,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_FirstCall_DGB_F",
+      "level": 3,
+      "opening_mm": 203.0,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_FirstCall_DGB_F",
+      "level": 4,
+      "opening_mm": 199.8,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_FirstCall_DGB_M",
+      "level": 0,
+      "opening_mm": 275.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_FirstCall_DGB_M",
+      "level": 1,
+      "opening_mm": 275.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_FirstCall_DGB_M",
+      "level": 2,
+      "opening_mm": 275.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_FirstCall_DGB_M",
+      "level": 3,
+      "opening_mm": 276.0,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_FirstCall_DGB_M",
+      "level": 4,
+      "opening_mm": 271.2,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_FirstCall_DWR_F",
+      "level": 0,
+      "opening_mm": 154.1,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_FirstCall_DWR_F",
+      "level": 1,
+      "opening_mm": 153.8,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_FirstCall_DWR_F",
+      "level": 2,
+      "opening_mm": 153.8,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_FirstCall_DWR_F",
+      "level": 3,
+      "opening_mm": 154.1,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_FirstCall_DWR_F",
+      "level": 4,
+      "opening_mm": 151.8,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_FirstCall_DWR_M",
+      "level": 0,
+      "opening_mm": 221.0,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_FirstCall_DWR_M",
+      "level": 1,
+      "opening_mm": 220.9,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_FirstCall_DWR_M",
+      "level": 2,
+      "opening_mm": 220.9,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_FirstCall_DWR_M",
+      "level": 3,
+      "opening_mm": 221.1,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_FirstCall_DWR_M",
+      "level": 4,
+      "opening_mm": 217.4,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_FirstCall_GNO_F",
+      "level": 0,
+      "opening_mm": 138.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_FirstCall_GNO_F",
+      "level": 1,
+      "opening_mm": 138.3,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_FirstCall_GNO_F",
+      "level": 2,
+      "opening_mm": 138.3,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_FirstCall_GNO_F",
+      "level": 3,
+      "opening_mm": 138.6,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_FirstCall_GNO_F",
+      "level": 4,
+      "opening_mm": 136.3,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_FirstCall_GNO_M",
+      "level": 0,
+      "opening_mm": 144.3,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_FirstCall_GNO_M",
+      "level": 1,
+      "opening_mm": 144.1,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_FirstCall_GNO_M",
+      "level": 2,
+      "opening_mm": 144.1,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_FirstCall_GNO_M",
+      "level": 3,
+      "opening_mm": 144.3,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_FirstCall_GNO_M",
+      "level": 4,
+      "opening_mm": 142.1,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_FirstCall_GTY_F",
+      "level": 0,
+      "opening_mm": 137.7,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_FirstCall_GTY_F",
+      "level": 1,
+      "opening_mm": 137.4,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_FirstCall_GTY_F",
+      "level": 2,
+      "opening_mm": 137.4,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_FirstCall_GTY_F",
+      "level": 3,
+      "opening_mm": 137.8,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_FirstCall_GTY_F",
+      "level": 4,
+      "opening_mm": 135.8,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_FirstCall_GTY_M",
+      "level": 0,
+      "opening_mm": 148.2,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_FirstCall_GTY_M",
+      "level": 1,
+      "opening_mm": 147.8,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_FirstCall_GTY_M",
+      "level": 2,
+      "opening_mm": 147.7,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_FirstCall_GTY_M",
+      "level": 3,
+      "opening_mm": 148.2,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_FirstCall_GTY_M",
+      "level": 4,
+      "opening_mm": 146.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_FirstCall_HFL_F",
+      "level": 0,
+      "opening_mm": 148.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_FirstCall_HFL_F",
+      "level": 1,
+      "opening_mm": 148.3,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_FirstCall_HFL_F",
+      "level": 2,
+      "opening_mm": 148.3,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_FirstCall_HFL_F",
+      "level": 3,
+      "opening_mm": 148.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_FirstCall_HFL_F",
+      "level": 4,
+      "opening_mm": 146.1,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_FirstCall_HFL_M",
+      "level": 0,
+      "opening_mm": 178.1,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_FirstCall_HFL_M",
+      "level": 1,
+      "opening_mm": 178.1,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_FirstCall_HFL_M",
+      "level": 2,
+      "opening_mm": 178.1,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_FirstCall_HFL_M",
+      "level": 3,
+      "opening_mm": 178.2,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_FirstCall_HFL_M",
+      "level": 4,
+      "opening_mm": 175.3,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_FirstCall_HUM_F",
+      "level": 0,
+      "opening_mm": 137.7,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_FirstCall_HUM_F",
+      "level": 1,
+      "opening_mm": 137.4,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_FirstCall_HUM_F",
+      "level": 2,
+      "opening_mm": 137.4,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_FirstCall_HUM_F",
+      "level": 3,
+      "opening_mm": 137.8,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_FirstCall_HUM_F",
+      "level": 4,
+      "opening_mm": 135.8,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_FirstCall_HUM_FS",
+      "level": 0,
+      "opening_mm": 173.0,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_FirstCall_HUM_FS",
+      "level": 1,
+      "opening_mm": 172.6,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_FirstCall_HUM_FS",
+      "level": 2,
+      "opening_mm": 172.6,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_FirstCall_HUM_FS",
+      "level": 3,
+      "opening_mm": 173.1,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_FirstCall_HUM_FS",
+      "level": 4,
+      "opening_mm": 170.5,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_FirstCall_HUM_M",
+      "level": 0,
+      "opening_mm": 168.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_FirstCall_HUM_M",
+      "level": 1,
+      "opening_mm": 167.7,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_FirstCall_HUM_M",
+      "level": 2,
+      "opening_mm": 167.7,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_FirstCall_HUM_M",
+      "level": 3,
+      "opening_mm": 168.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_FirstCall_HUM_M",
+      "level": 4,
+      "opening_mm": 165.6,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_FirstCall_HUM_MS",
+      "level": 0,
+      "opening_mm": 210.1,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_FirstCall_HUM_MS",
+      "level": 1,
+      "opening_mm": 209.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_FirstCall_HUM_MS",
+      "level": 2,
+      "opening_mm": 209.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_FirstCall_HUM_MS",
+      "level": 3,
+      "opening_mm": 210.2,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_FirstCall_HUM_MS",
+      "level": 4,
+      "opening_mm": 206.9,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Fordkeeper_DGB_F",
+      "level": 0,
+      "opening_mm": 220.9,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Fordkeeper_DGB_F",
+      "level": 1,
+      "opening_mm": 220.9,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Fordkeeper_DGB_F",
+      "level": 2,
+      "opening_mm": 220.9,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Fordkeeper_DGB_F",
+      "level": 3,
+      "opening_mm": 220.1,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Fordkeeper_DGB_F",
+      "level": 4,
+      "opening_mm": 214.0,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Fordkeeper_DGB_M",
+      "level": 0,
+      "opening_mm": 295.2,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Fordkeeper_DGB_M",
+      "level": 1,
+      "opening_mm": 295.2,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Fordkeeper_DGB_M",
+      "level": 2,
+      "opening_mm": 295.2,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Fordkeeper_DGB_M",
+      "level": 3,
+      "opening_mm": 294.2,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Fordkeeper_DGB_M",
+      "level": 4,
+      "opening_mm": 286.4,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Fordkeeper_DWR_F",
+      "level": 0,
+      "opening_mm": 168.6,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_Fordkeeper_DWR_F",
+      "level": 1,
+      "opening_mm": 168.6,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_Fordkeeper_DWR_F",
+      "level": 2,
+      "opening_mm": 168.6,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_Fordkeeper_DWR_F",
+      "level": 3,
+      "opening_mm": 168.0,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_Fordkeeper_DWR_F",
+      "level": 4,
+      "opening_mm": 163.3,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_Fordkeeper_DWR_M",
+      "level": 0,
+      "opening_mm": 237.5,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_Fordkeeper_DWR_M",
+      "level": 1,
+      "opening_mm": 237.5,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_Fordkeeper_DWR_M",
+      "level": 2,
+      "opening_mm": 237.5,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_Fordkeeper_DWR_M",
+      "level": 3,
+      "opening_mm": 236.7,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_Fordkeeper_DWR_M",
+      "level": 4,
+      "opening_mm": 230.4,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_Fordkeeper_GNO_F",
+      "level": 0,
+      "opening_mm": 150.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Fordkeeper_GNO_F",
+      "level": 1,
+      "opening_mm": 150.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Fordkeeper_GNO_F",
+      "level": 2,
+      "opening_mm": 150.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Fordkeeper_GNO_F",
+      "level": 3,
+      "opening_mm": 149.9,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Fordkeeper_GNO_F",
+      "level": 4,
+      "opening_mm": 145.8,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Fordkeeper_GNO_M",
+      "level": 0,
+      "opening_mm": 157.8,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Fordkeeper_GNO_M",
+      "level": 1,
+      "opening_mm": 157.8,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Fordkeeper_GNO_M",
+      "level": 2,
+      "opening_mm": 157.8,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Fordkeeper_GNO_M",
+      "level": 3,
+      "opening_mm": 157.3,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Fordkeeper_GNO_M",
+      "level": 4,
+      "opening_mm": 152.9,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Fordkeeper_GTY_F",
+      "level": 0,
+      "opening_mm": 152.5,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Fordkeeper_GTY_F",
+      "level": 1,
+      "opening_mm": 152.5,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Fordkeeper_GTY_F",
+      "level": 2,
+      "opening_mm": 152.5,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Fordkeeper_GTY_F",
+      "level": 3,
+      "opening_mm": 151.9,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Fordkeeper_GTY_F",
+      "level": 4,
+      "opening_mm": 147.6,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Fordkeeper_GTY_M",
+      "level": 0,
+      "opening_mm": 165.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Fordkeeper_GTY_M",
+      "level": 1,
+      "opening_mm": 165.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Fordkeeper_GTY_M",
+      "level": 2,
+      "opening_mm": 165.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Fordkeeper_GTY_M",
+      "level": 3,
+      "opening_mm": 164.5,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Fordkeeper_GTY_M",
+      "level": 4,
+      "opening_mm": 159.7,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Fordkeeper_HFL_F",
+      "level": 0,
+      "opening_mm": 160.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Fordkeeper_HFL_F",
+      "level": 1,
+      "opening_mm": 160.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Fordkeeper_HFL_F",
+      "level": 2,
+      "opening_mm": 160.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Fordkeeper_HFL_F",
+      "level": 3,
+      "opening_mm": 159.9,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Fordkeeper_HFL_F",
+      "level": 4,
+      "opening_mm": 155.6,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Fordkeeper_HFL_M",
+      "level": 0,
+      "opening_mm": 191.8,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Fordkeeper_HFL_M",
+      "level": 1,
+      "opening_mm": 191.8,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Fordkeeper_HFL_M",
+      "level": 2,
+      "opening_mm": 191.8,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Fordkeeper_HFL_M",
+      "level": 3,
+      "opening_mm": 191.2,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Fordkeeper_HFL_M",
+      "level": 4,
+      "opening_mm": 186.0,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Fordkeeper_HUM_F",
+      "level": 0,
+      "opening_mm": 152.5,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Fordkeeper_HUM_F",
+      "level": 1,
+      "opening_mm": 152.5,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Fordkeeper_HUM_F",
+      "level": 2,
+      "opening_mm": 152.5,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Fordkeeper_HUM_F",
+      "level": 3,
+      "opening_mm": 151.9,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Fordkeeper_HUM_F",
+      "level": 4,
+      "opening_mm": 147.6,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Fordkeeper_HUM_FS",
+      "level": 0,
+      "opening_mm": 190.9,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Fordkeeper_HUM_FS",
+      "level": 1,
+      "opening_mm": 190.9,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Fordkeeper_HUM_FS",
+      "level": 2,
+      "opening_mm": 190.9,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Fordkeeper_HUM_FS",
+      "level": 3,
+      "opening_mm": 190.2,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Fordkeeper_HUM_FS",
+      "level": 4,
+      "opening_mm": 184.8,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Fordkeeper_HUM_M",
+      "level": 0,
+      "opening_mm": 185.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Fordkeeper_HUM_M",
+      "level": 1,
+      "opening_mm": 185.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Fordkeeper_HUM_M",
+      "level": 2,
+      "opening_mm": 185.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Fordkeeper_HUM_M",
+      "level": 3,
+      "opening_mm": 184.5,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Fordkeeper_HUM_M",
+      "level": 4,
+      "opening_mm": 179.2,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Fordkeeper_HUM_MS",
+      "level": 0,
+      "opening_mm": 229.2,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Fordkeeper_HUM_MS",
+      "level": 1,
+      "opening_mm": 229.2,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Fordkeeper_HUM_MS",
+      "level": 2,
+      "opening_mm": 229.2,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Fordkeeper_HUM_MS",
+      "level": 3,
+      "opening_mm": 228.4,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Fordkeeper_HUM_MS",
+      "level": 4,
+      "opening_mm": 222.0,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_GoldenHerald_DGB_F",
+      "level": 0,
+      "opening_mm": 202.9,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_GoldenHerald_DGB_F",
+      "level": 1,
+      "opening_mm": 202.6,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_GoldenHerald_DGB_F",
+      "level": 2,
+      "opening_mm": 202.6,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_GoldenHerald_DGB_F",
+      "level": 3,
+      "opening_mm": 203.0,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_GoldenHerald_DGB_F",
+      "level": 4,
+      "opening_mm": 199.8,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_GoldenHerald_DGB_M",
+      "level": 0,
+      "opening_mm": 275.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_GoldenHerald_DGB_M",
+      "level": 1,
+      "opening_mm": 275.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_GoldenHerald_DGB_M",
+      "level": 2,
+      "opening_mm": 275.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_GoldenHerald_DGB_M",
+      "level": 3,
+      "opening_mm": 276.0,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_GoldenHerald_DGB_M",
+      "level": 4,
+      "opening_mm": 271.2,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_GoldenHerald_DWR_F",
+      "level": 0,
+      "opening_mm": 154.1,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_GoldenHerald_DWR_F",
+      "level": 1,
+      "opening_mm": 153.8,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_GoldenHerald_DWR_F",
+      "level": 2,
+      "opening_mm": 153.8,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_GoldenHerald_DWR_F",
+      "level": 3,
+      "opening_mm": 154.1,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_GoldenHerald_DWR_F",
+      "level": 4,
+      "opening_mm": 151.8,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_GoldenHerald_DWR_M",
+      "level": 0,
+      "opening_mm": 221.0,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_GoldenHerald_DWR_M",
+      "level": 1,
+      "opening_mm": 220.9,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_GoldenHerald_DWR_M",
+      "level": 2,
+      "opening_mm": 220.9,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_GoldenHerald_DWR_M",
+      "level": 3,
+      "opening_mm": 221.1,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_GoldenHerald_DWR_M",
+      "level": 4,
+      "opening_mm": 217.4,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_GoldenHerald_GNO_F",
+      "level": 0,
+      "opening_mm": 138.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_GoldenHerald_GNO_F",
+      "level": 1,
+      "opening_mm": 138.3,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_GoldenHerald_GNO_F",
+      "level": 2,
+      "opening_mm": 138.3,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_GoldenHerald_GNO_F",
+      "level": 3,
+      "opening_mm": 138.6,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_GoldenHerald_GNO_F",
+      "level": 4,
+      "opening_mm": 136.3,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_GoldenHerald_GNO_M",
+      "level": 0,
+      "opening_mm": 144.3,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_GoldenHerald_GNO_M",
+      "level": 1,
+      "opening_mm": 144.1,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_GoldenHerald_GNO_M",
+      "level": 2,
+      "opening_mm": 144.1,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_GoldenHerald_GNO_M",
+      "level": 3,
+      "opening_mm": 144.3,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_GoldenHerald_GNO_M",
+      "level": 4,
+      "opening_mm": 142.1,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_GoldenHerald_GTY_F",
+      "level": 0,
+      "opening_mm": 137.7,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_GoldenHerald_GTY_F",
+      "level": 1,
+      "opening_mm": 137.4,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_GoldenHerald_GTY_F",
+      "level": 2,
+      "opening_mm": 137.4,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_GoldenHerald_GTY_F",
+      "level": 3,
+      "opening_mm": 137.8,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_GoldenHerald_GTY_F",
+      "level": 4,
+      "opening_mm": 135.8,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_GoldenHerald_GTY_M",
+      "level": 0,
+      "opening_mm": 148.2,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_GoldenHerald_GTY_M",
+      "level": 1,
+      "opening_mm": 147.8,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_GoldenHerald_GTY_M",
+      "level": 2,
+      "opening_mm": 147.7,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_GoldenHerald_GTY_M",
+      "level": 3,
+      "opening_mm": 148.2,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_GoldenHerald_GTY_M",
+      "level": 4,
+      "opening_mm": 146.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_GoldenHerald_HFL_F",
+      "level": 0,
+      "opening_mm": 148.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_GoldenHerald_HFL_F",
+      "level": 1,
+      "opening_mm": 148.3,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_GoldenHerald_HFL_F",
+      "level": 2,
+      "opening_mm": 148.3,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_GoldenHerald_HFL_F",
+      "level": 3,
+      "opening_mm": 148.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_GoldenHerald_HFL_F",
+      "level": 4,
+      "opening_mm": 146.1,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_GoldenHerald_HFL_M",
+      "level": 0,
+      "opening_mm": 178.1,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_GoldenHerald_HFL_M",
+      "level": 1,
+      "opening_mm": 178.1,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_GoldenHerald_HFL_M",
+      "level": 2,
+      "opening_mm": 178.1,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_GoldenHerald_HFL_M",
+      "level": 3,
+      "opening_mm": 178.2,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_GoldenHerald_HFL_M",
+      "level": 4,
+      "opening_mm": 175.3,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_GoldenHerald_HUM_F",
+      "level": 0,
+      "opening_mm": 137.7,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_GoldenHerald_HUM_F",
+      "level": 1,
+      "opening_mm": 137.4,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_GoldenHerald_HUM_F",
+      "level": 2,
+      "opening_mm": 137.4,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_GoldenHerald_HUM_F",
+      "level": 3,
+      "opening_mm": 137.8,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_GoldenHerald_HUM_F",
+      "level": 4,
+      "opening_mm": 135.8,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_GoldenHerald_HUM_FS",
+      "level": 0,
+      "opening_mm": 173.0,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_GoldenHerald_HUM_FS",
+      "level": 1,
+      "opening_mm": 172.6,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_GoldenHerald_HUM_FS",
+      "level": 2,
+      "opening_mm": 172.6,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_GoldenHerald_HUM_FS",
+      "level": 3,
+      "opening_mm": 173.1,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_GoldenHerald_HUM_FS",
+      "level": 4,
+      "opening_mm": 170.5,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_GoldenHerald_HUM_M",
+      "level": 0,
+      "opening_mm": 168.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_GoldenHerald_HUM_M",
+      "level": 1,
+      "opening_mm": 167.7,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_GoldenHerald_HUM_M",
+      "level": 2,
+      "opening_mm": 167.7,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_GoldenHerald_HUM_M",
+      "level": 3,
+      "opening_mm": 168.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_GoldenHerald_HUM_M",
+      "level": 4,
+      "opening_mm": 165.6,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_GoldenHerald_HUM_MS",
+      "level": 0,
+      "opening_mm": 210.1,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_GoldenHerald_HUM_MS",
+      "level": 1,
+      "opening_mm": 209.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_GoldenHerald_HUM_MS",
+      "level": 2,
+      "opening_mm": 209.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_GoldenHerald_HUM_MS",
+      "level": 3,
+      "opening_mm": 210.2,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_GoldenHerald_HUM_MS",
+      "level": 4,
+      "opening_mm": 206.9,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Hedgewalker_DGB_F",
+      "level": 0,
+      "opening_mm": 220.9,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Hedgewalker_DGB_F",
+      "level": 1,
+      "opening_mm": 220.9,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Hedgewalker_DGB_F",
+      "level": 2,
+      "opening_mm": 220.9,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Hedgewalker_DGB_F",
+      "level": 3,
+      "opening_mm": 220.1,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Hedgewalker_DGB_F",
+      "level": 4,
+      "opening_mm": 214.0,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Hedgewalker_DGB_M",
+      "level": 0,
+      "opening_mm": 295.2,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Hedgewalker_DGB_M",
+      "level": 1,
+      "opening_mm": 295.2,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Hedgewalker_DGB_M",
+      "level": 2,
+      "opening_mm": 295.2,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Hedgewalker_DGB_M",
+      "level": 3,
+      "opening_mm": 294.2,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Hedgewalker_DGB_M",
+      "level": 4,
+      "opening_mm": 286.4,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Hedgewalker_DWR_F",
+      "level": 0,
+      "opening_mm": 168.6,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_Hedgewalker_DWR_F",
+      "level": 1,
+      "opening_mm": 168.6,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_Hedgewalker_DWR_F",
+      "level": 2,
+      "opening_mm": 168.6,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_Hedgewalker_DWR_F",
+      "level": 3,
+      "opening_mm": 168.0,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_Hedgewalker_DWR_F",
+      "level": 4,
+      "opening_mm": 163.3,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_Hedgewalker_DWR_M",
+      "level": 0,
+      "opening_mm": 237.5,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_Hedgewalker_DWR_M",
+      "level": 1,
+      "opening_mm": 237.5,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_Hedgewalker_DWR_M",
+      "level": 2,
+      "opening_mm": 237.5,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_Hedgewalker_DWR_M",
+      "level": 3,
+      "opening_mm": 236.7,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_Hedgewalker_DWR_M",
+      "level": 4,
+      "opening_mm": 230.4,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_Hedgewalker_GNO_F",
+      "level": 0,
+      "opening_mm": 150.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Hedgewalker_GNO_F",
+      "level": 1,
+      "opening_mm": 150.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Hedgewalker_GNO_F",
+      "level": 2,
+      "opening_mm": 150.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Hedgewalker_GNO_F",
+      "level": 3,
+      "opening_mm": 149.9,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Hedgewalker_GNO_F",
+      "level": 4,
+      "opening_mm": 145.8,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Hedgewalker_GNO_M",
+      "level": 0,
+      "opening_mm": 157.8,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Hedgewalker_GNO_M",
+      "level": 1,
+      "opening_mm": 157.8,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Hedgewalker_GNO_M",
+      "level": 2,
+      "opening_mm": 157.8,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Hedgewalker_GNO_M",
+      "level": 3,
+      "opening_mm": 157.3,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Hedgewalker_GNO_M",
+      "level": 4,
+      "opening_mm": 152.9,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Hedgewalker_GTY_F",
+      "level": 0,
+      "opening_mm": 152.5,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Hedgewalker_GTY_F",
+      "level": 1,
+      "opening_mm": 152.5,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Hedgewalker_GTY_F",
+      "level": 2,
+      "opening_mm": 152.5,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Hedgewalker_GTY_F",
+      "level": 3,
+      "opening_mm": 151.9,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Hedgewalker_GTY_F",
+      "level": 4,
+      "opening_mm": 147.6,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Hedgewalker_GTY_M",
+      "level": 0,
+      "opening_mm": 165.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Hedgewalker_GTY_M",
+      "level": 1,
+      "opening_mm": 165.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Hedgewalker_GTY_M",
+      "level": 2,
+      "opening_mm": 165.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Hedgewalker_GTY_M",
+      "level": 3,
+      "opening_mm": 164.5,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Hedgewalker_GTY_M",
+      "level": 4,
+      "opening_mm": 159.7,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Hedgewalker_HFL_F",
+      "level": 0,
+      "opening_mm": 160.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Hedgewalker_HFL_F",
+      "level": 1,
+      "opening_mm": 160.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Hedgewalker_HFL_F",
+      "level": 2,
+      "opening_mm": 160.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Hedgewalker_HFL_F",
+      "level": 3,
+      "opening_mm": 159.9,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Hedgewalker_HFL_F",
+      "level": 4,
+      "opening_mm": 155.6,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Hedgewalker_HFL_M",
+      "level": 0,
+      "opening_mm": 191.8,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Hedgewalker_HFL_M",
+      "level": 1,
+      "opening_mm": 191.8,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Hedgewalker_HFL_M",
+      "level": 2,
+      "opening_mm": 191.8,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Hedgewalker_HFL_M",
+      "level": 3,
+      "opening_mm": 191.2,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Hedgewalker_HFL_M",
+      "level": 4,
+      "opening_mm": 186.0,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Hedgewalker_HUM_F",
+      "level": 0,
+      "opening_mm": 152.5,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Hedgewalker_HUM_F",
+      "level": 1,
+      "opening_mm": 152.5,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Hedgewalker_HUM_F",
+      "level": 2,
+      "opening_mm": 152.5,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Hedgewalker_HUM_F",
+      "level": 3,
+      "opening_mm": 151.9,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Hedgewalker_HUM_F",
+      "level": 4,
+      "opening_mm": 147.6,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Hedgewalker_HUM_FS",
+      "level": 0,
+      "opening_mm": 190.9,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Hedgewalker_HUM_FS",
+      "level": 1,
+      "opening_mm": 190.9,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Hedgewalker_HUM_FS",
+      "level": 2,
+      "opening_mm": 190.9,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Hedgewalker_HUM_FS",
+      "level": 3,
+      "opening_mm": 190.2,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Hedgewalker_HUM_FS",
+      "level": 4,
+      "opening_mm": 184.8,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Hedgewalker_HUM_M",
+      "level": 0,
+      "opening_mm": 185.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Hedgewalker_HUM_M",
+      "level": 1,
+      "opening_mm": 185.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Hedgewalker_HUM_M",
+      "level": 2,
+      "opening_mm": 185.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Hedgewalker_HUM_M",
+      "level": 3,
+      "opening_mm": 184.5,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Hedgewalker_HUM_M",
+      "level": 4,
+      "opening_mm": 179.2,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Hedgewalker_HUM_MS",
+      "level": 0,
+      "opening_mm": 229.2,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Hedgewalker_HUM_MS",
+      "level": 1,
+      "opening_mm": 229.2,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Hedgewalker_HUM_MS",
+      "level": 2,
+      "opening_mm": 229.2,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Hedgewalker_HUM_MS",
+      "level": 3,
+      "opening_mm": 228.4,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Hedgewalker_HUM_MS",
+      "level": 4,
+      "opening_mm": 222.0,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_HighJustice_DGB_F",
+      "level": 0,
+      "opening_mm": 200.8,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_HighJustice_DGB_F",
+      "level": 1,
+      "opening_mm": 200.5,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_HighJustice_DGB_F",
+      "level": 2,
+      "opening_mm": 200.5,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_HighJustice_DGB_F",
+      "level": 3,
+      "opening_mm": 200.9,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_HighJustice_DGB_F",
+      "level": 4,
+      "opening_mm": 197.7,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_HighJustice_DGB_M",
+      "level": 0,
+      "opening_mm": 273.6,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_HighJustice_DGB_M",
+      "level": 1,
+      "opening_mm": 273.5,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_HighJustice_DGB_M",
+      "level": 2,
+      "opening_mm": 273.5,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_HighJustice_DGB_M",
+      "level": 3,
+      "opening_mm": 273.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_HighJustice_DGB_M",
+      "level": 4,
+      "opening_mm": 269.0,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_HighJustice_DWR_F",
+      "level": 0,
+      "opening_mm": 152.4,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_HighJustice_DWR_F",
+      "level": 1,
+      "opening_mm": 152.1,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_HighJustice_DWR_F",
+      "level": 2,
+      "opening_mm": 152.1,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_HighJustice_DWR_F",
+      "level": 3,
+      "opening_mm": 152.4,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_HighJustice_DWR_F",
+      "level": 4,
+      "opening_mm": 150.1,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_HighJustice_DWR_M",
+      "level": 0,
+      "opening_mm": 219.1,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_HighJustice_DWR_M",
+      "level": 1,
+      "opening_mm": 219.0,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_HighJustice_DWR_M",
+      "level": 2,
+      "opening_mm": 219.0,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_HighJustice_DWR_M",
+      "level": 3,
+      "opening_mm": 219.2,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_HighJustice_DWR_M",
+      "level": 4,
+      "opening_mm": 215.5,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_HighJustice_GNO_F",
+      "level": 0,
+      "opening_mm": 137.1,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_HighJustice_GNO_F",
+      "level": 1,
+      "opening_mm": 136.9,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_HighJustice_GNO_F",
+      "level": 2,
+      "opening_mm": 136.9,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_HighJustice_GNO_F",
+      "level": 3,
+      "opening_mm": 137.2,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_HighJustice_GNO_F",
+      "level": 4,
+      "opening_mm": 135.0,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_HighJustice_GNO_M",
+      "level": 0,
+      "opening_mm": 142.7,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_HighJustice_GNO_M",
+      "level": 1,
+      "opening_mm": 142.5,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_HighJustice_GNO_M",
+      "level": 2,
+      "opening_mm": 142.5,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_HighJustice_GNO_M",
+      "level": 3,
+      "opening_mm": 142.7,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_HighJustice_GNO_M",
+      "level": 4,
+      "opening_mm": 140.5,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_HighJustice_GTY_F",
+      "level": 0,
+      "opening_mm": 136.0,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_HighJustice_GTY_F",
+      "level": 1,
+      "opening_mm": 135.7,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_HighJustice_GTY_F",
+      "level": 2,
+      "opening_mm": 135.6,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_HighJustice_GTY_F",
+      "level": 3,
+      "opening_mm": 136.0,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_HighJustice_GTY_F",
+      "level": 4,
+      "opening_mm": 134.1,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_HighJustice_GTY_M",
+      "level": 0,
+      "opening_mm": 146.2,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_HighJustice_GTY_M",
+      "level": 1,
+      "opening_mm": 145.8,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_HighJustice_GTY_M",
+      "level": 2,
+      "opening_mm": 145.7,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_HighJustice_GTY_M",
+      "level": 3,
+      "opening_mm": 146.2,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_HighJustice_GTY_M",
+      "level": 4,
+      "opening_mm": 144.2,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_HighJustice_HFL_F",
+      "level": 0,
+      "opening_mm": 147.1,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_HighJustice_HFL_F",
+      "level": 1,
+      "opening_mm": 146.9,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_HighJustice_HFL_F",
+      "level": 2,
+      "opening_mm": 146.9,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_HighJustice_HFL_F",
+      "level": 3,
+      "opening_mm": 147.1,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_HighJustice_HFL_F",
+      "level": 4,
+      "opening_mm": 144.7,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_HighJustice_HFL_M",
+      "level": 0,
+      "opening_mm": 176.5,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_HighJustice_HFL_M",
+      "level": 1,
+      "opening_mm": 176.5,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_HighJustice_HFL_M",
+      "level": 2,
+      "opening_mm": 176.5,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_HighJustice_HFL_M",
+      "level": 3,
+      "opening_mm": 176.7,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_HighJustice_HFL_M",
+      "level": 4,
+      "opening_mm": 173.7,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_HighJustice_HUM_F",
+      "level": 0,
+      "opening_mm": 136.0,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_HighJustice_HUM_F",
+      "level": 1,
+      "opening_mm": 135.7,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_HighJustice_HUM_F",
+      "level": 2,
+      "opening_mm": 135.6,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_HighJustice_HUM_F",
+      "level": 3,
+      "opening_mm": 136.0,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_HighJustice_HUM_F",
+      "level": 4,
+      "opening_mm": 134.1,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_HighJustice_HUM_FS",
+      "level": 0,
+      "opening_mm": 170.9,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_HighJustice_HUM_FS",
+      "level": 1,
+      "opening_mm": 170.5,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_HighJustice_HUM_FS",
+      "level": 2,
+      "opening_mm": 170.5,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_HighJustice_HUM_FS",
+      "level": 3,
+      "opening_mm": 170.9,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_HighJustice_HUM_FS",
+      "level": 4,
+      "opening_mm": 168.4,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_HighJustice_HUM_M",
+      "level": 0,
+      "opening_mm": 166.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_HighJustice_HUM_M",
+      "level": 1,
+      "opening_mm": 165.7,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_HighJustice_HUM_M",
+      "level": 2,
+      "opening_mm": 165.7,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_HighJustice_HUM_M",
+      "level": 3,
+      "opening_mm": 166.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_HighJustice_HUM_M",
+      "level": 4,
+      "opening_mm": 163.7,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_HighJustice_HUM_MS",
+      "level": 0,
+      "opening_mm": 207.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_HighJustice_HUM_MS",
+      "level": 1,
+      "opening_mm": 207.5,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_HighJustice_HUM_MS",
+      "level": 2,
+      "opening_mm": 207.5,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_HighJustice_HUM_MS",
+      "level": 3,
+      "opening_mm": 207.9,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_HighJustice_HUM_MS",
+      "level": 4,
+      "opening_mm": 204.7,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_LastWord_DGB_F",
+      "level": 0,
+      "opening_mm": 202.9,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_LastWord_DGB_F",
+      "level": 1,
+      "opening_mm": 202.6,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_LastWord_DGB_F",
+      "level": 2,
+      "opening_mm": 202.6,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_LastWord_DGB_F",
+      "level": 3,
+      "opening_mm": 203.0,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_LastWord_DGB_F",
+      "level": 4,
+      "opening_mm": 199.8,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_LastWord_DGB_M",
+      "level": 0,
+      "opening_mm": 275.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_LastWord_DGB_M",
+      "level": 1,
+      "opening_mm": 275.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_LastWord_DGB_M",
+      "level": 2,
+      "opening_mm": 275.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_LastWord_DGB_M",
+      "level": 3,
+      "opening_mm": 276.0,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_LastWord_DGB_M",
+      "level": 4,
+      "opening_mm": 271.2,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_LastWord_DWR_F",
+      "level": 0,
+      "opening_mm": 154.1,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_LastWord_DWR_F",
+      "level": 1,
+      "opening_mm": 153.8,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_LastWord_DWR_F",
+      "level": 2,
+      "opening_mm": 153.8,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_LastWord_DWR_F",
+      "level": 3,
+      "opening_mm": 154.1,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_LastWord_DWR_F",
+      "level": 4,
+      "opening_mm": 151.8,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_LastWord_DWR_M",
+      "level": 0,
+      "opening_mm": 221.0,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_LastWord_DWR_M",
+      "level": 1,
+      "opening_mm": 220.9,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_LastWord_DWR_M",
+      "level": 2,
+      "opening_mm": 220.9,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_LastWord_DWR_M",
+      "level": 3,
+      "opening_mm": 221.1,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_LastWord_DWR_M",
+      "level": 4,
+      "opening_mm": 217.4,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_LastWord_GNO_F",
+      "level": 0,
+      "opening_mm": 138.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_LastWord_GNO_F",
+      "level": 1,
+      "opening_mm": 138.3,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_LastWord_GNO_F",
+      "level": 2,
+      "opening_mm": 138.3,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_LastWord_GNO_F",
+      "level": 3,
+      "opening_mm": 138.6,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_LastWord_GNO_F",
+      "level": 4,
+      "opening_mm": 136.3,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_LastWord_GNO_M",
+      "level": 0,
+      "opening_mm": 144.3,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_LastWord_GNO_M",
+      "level": 1,
+      "opening_mm": 144.1,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_LastWord_GNO_M",
+      "level": 2,
+      "opening_mm": 144.1,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_LastWord_GNO_M",
+      "level": 3,
+      "opening_mm": 144.3,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_LastWord_GNO_M",
+      "level": 4,
+      "opening_mm": 142.1,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_LastWord_GTY_F",
+      "level": 0,
+      "opening_mm": 137.7,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_LastWord_GTY_F",
+      "level": 1,
+      "opening_mm": 137.4,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_LastWord_GTY_F",
+      "level": 2,
+      "opening_mm": 137.4,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_LastWord_GTY_F",
+      "level": 3,
+      "opening_mm": 137.8,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_LastWord_GTY_F",
+      "level": 4,
+      "opening_mm": 135.8,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_LastWord_GTY_M",
+      "level": 0,
+      "opening_mm": 148.2,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_LastWord_GTY_M",
+      "level": 1,
+      "opening_mm": 147.8,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_LastWord_GTY_M",
+      "level": 2,
+      "opening_mm": 147.7,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_LastWord_GTY_M",
+      "level": 3,
+      "opening_mm": 148.2,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_LastWord_GTY_M",
+      "level": 4,
+      "opening_mm": 146.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_LastWord_HFL_F",
+      "level": 0,
+      "opening_mm": 148.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_LastWord_HFL_F",
+      "level": 1,
+      "opening_mm": 148.3,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_LastWord_HFL_F",
+      "level": 2,
+      "opening_mm": 148.3,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_LastWord_HFL_F",
+      "level": 3,
+      "opening_mm": 148.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_LastWord_HFL_F",
+      "level": 4,
+      "opening_mm": 146.1,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_LastWord_HFL_M",
+      "level": 0,
+      "opening_mm": 178.1,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_LastWord_HFL_M",
+      "level": 1,
+      "opening_mm": 178.1,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_LastWord_HFL_M",
+      "level": 2,
+      "opening_mm": 178.1,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_LastWord_HFL_M",
+      "level": 3,
+      "opening_mm": 178.2,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_LastWord_HFL_M",
+      "level": 4,
+      "opening_mm": 175.3,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_LastWord_HUM_F",
+      "level": 0,
+      "opening_mm": 137.7,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_LastWord_HUM_F",
+      "level": 1,
+      "opening_mm": 137.4,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_LastWord_HUM_F",
+      "level": 2,
+      "opening_mm": 137.4,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_LastWord_HUM_F",
+      "level": 3,
+      "opening_mm": 137.8,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_LastWord_HUM_F",
+      "level": 4,
+      "opening_mm": 135.8,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_LastWord_HUM_FS",
+      "level": 0,
+      "opening_mm": 173.0,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_LastWord_HUM_FS",
+      "level": 1,
+      "opening_mm": 172.6,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_LastWord_HUM_FS",
+      "level": 2,
+      "opening_mm": 172.6,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_LastWord_HUM_FS",
+      "level": 3,
+      "opening_mm": 173.1,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_LastWord_HUM_FS",
+      "level": 4,
+      "opening_mm": 170.5,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_LastWord_HUM_M",
+      "level": 0,
+      "opening_mm": 168.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_LastWord_HUM_M",
+      "level": 1,
+      "opening_mm": 167.7,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_LastWord_HUM_M",
+      "level": 2,
+      "opening_mm": 167.7,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_LastWord_HUM_M",
+      "level": 3,
+      "opening_mm": 168.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_LastWord_HUM_M",
+      "level": 4,
+      "opening_mm": 165.6,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_LastWord_HUM_MS",
+      "level": 0,
+      "opening_mm": 210.1,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_LastWord_HUM_MS",
+      "level": 1,
+      "opening_mm": 209.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_LastWord_HUM_MS",
+      "level": 2,
+      "opening_mm": 209.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_LastWord_HUM_MS",
+      "level": 3,
+      "opening_mm": 210.2,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_LastWord_HUM_MS",
+      "level": 4,
+      "opening_mm": 206.9,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_LivingCourt_DGB_F",
+      "level": 0,
+      "opening_mm": 202.9,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_LivingCourt_DGB_F",
+      "level": 1,
+      "opening_mm": 202.6,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_LivingCourt_DGB_F",
+      "level": 2,
+      "opening_mm": 202.6,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_LivingCourt_DGB_F",
+      "level": 3,
+      "opening_mm": 203.0,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_LivingCourt_DGB_F",
+      "level": 4,
+      "opening_mm": 199.8,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_LivingCourt_DGB_M",
+      "level": 0,
+      "opening_mm": 275.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_LivingCourt_DGB_M",
+      "level": 1,
+      "opening_mm": 275.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_LivingCourt_DGB_M",
+      "level": 2,
+      "opening_mm": 275.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_LivingCourt_DGB_M",
+      "level": 3,
+      "opening_mm": 276.0,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_LivingCourt_DGB_M",
+      "level": 4,
+      "opening_mm": 271.2,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_LivingCourt_DWR_F",
+      "level": 0,
+      "opening_mm": 154.1,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_LivingCourt_DWR_F",
+      "level": 1,
+      "opening_mm": 153.8,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_LivingCourt_DWR_F",
+      "level": 2,
+      "opening_mm": 153.8,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_LivingCourt_DWR_F",
+      "level": 3,
+      "opening_mm": 154.1,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_LivingCourt_DWR_F",
+      "level": 4,
+      "opening_mm": 151.8,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_LivingCourt_DWR_M",
+      "level": 0,
+      "opening_mm": 221.0,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_LivingCourt_DWR_M",
+      "level": 1,
+      "opening_mm": 220.9,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_LivingCourt_DWR_M",
+      "level": 2,
+      "opening_mm": 220.9,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_LivingCourt_DWR_M",
+      "level": 3,
+      "opening_mm": 221.1,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_LivingCourt_DWR_M",
+      "level": 4,
+      "opening_mm": 217.4,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_LivingCourt_GNO_F",
+      "level": 0,
+      "opening_mm": 138.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_LivingCourt_GNO_F",
+      "level": 1,
+      "opening_mm": 138.3,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_LivingCourt_GNO_F",
+      "level": 2,
+      "opening_mm": 138.3,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_LivingCourt_GNO_F",
+      "level": 3,
+      "opening_mm": 138.6,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_LivingCourt_GNO_F",
+      "level": 4,
+      "opening_mm": 136.3,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_LivingCourt_GNO_M",
+      "level": 0,
+      "opening_mm": 144.3,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_LivingCourt_GNO_M",
+      "level": 1,
+      "opening_mm": 144.1,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_LivingCourt_GNO_M",
+      "level": 2,
+      "opening_mm": 144.1,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_LivingCourt_GNO_M",
+      "level": 3,
+      "opening_mm": 144.3,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_LivingCourt_GNO_M",
+      "level": 4,
+      "opening_mm": 142.1,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_LivingCourt_GTY_F",
+      "level": 0,
+      "opening_mm": 137.7,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_LivingCourt_GTY_F",
+      "level": 1,
+      "opening_mm": 137.4,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_LivingCourt_GTY_F",
+      "level": 2,
+      "opening_mm": 137.4,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_LivingCourt_GTY_F",
+      "level": 3,
+      "opening_mm": 137.8,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_LivingCourt_GTY_F",
+      "level": 4,
+      "opening_mm": 135.8,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_LivingCourt_GTY_M",
+      "level": 0,
+      "opening_mm": 148.2,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_LivingCourt_GTY_M",
+      "level": 1,
+      "opening_mm": 147.8,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_LivingCourt_GTY_M",
+      "level": 2,
+      "opening_mm": 147.7,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_LivingCourt_GTY_M",
+      "level": 3,
+      "opening_mm": 148.2,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_LivingCourt_GTY_M",
+      "level": 4,
+      "opening_mm": 146.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_LivingCourt_HFL_F",
+      "level": 0,
+      "opening_mm": 148.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_LivingCourt_HFL_F",
+      "level": 1,
+      "opening_mm": 148.3,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_LivingCourt_HFL_F",
+      "level": 2,
+      "opening_mm": 148.3,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_LivingCourt_HFL_F",
+      "level": 3,
+      "opening_mm": 148.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_LivingCourt_HFL_F",
+      "level": 4,
+      "opening_mm": 146.1,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_LivingCourt_HFL_M",
+      "level": 0,
+      "opening_mm": 178.1,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_LivingCourt_HFL_M",
+      "level": 1,
+      "opening_mm": 178.1,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_LivingCourt_HFL_M",
+      "level": 2,
+      "opening_mm": 178.1,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_LivingCourt_HFL_M",
+      "level": 3,
+      "opening_mm": 178.2,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_LivingCourt_HFL_M",
+      "level": 4,
+      "opening_mm": 175.3,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_LivingCourt_HUM_F",
+      "level": 0,
+      "opening_mm": 137.7,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_LivingCourt_HUM_F",
+      "level": 1,
+      "opening_mm": 137.4,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_LivingCourt_HUM_F",
+      "level": 2,
+      "opening_mm": 137.4,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_LivingCourt_HUM_F",
+      "level": 3,
+      "opening_mm": 137.8,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_LivingCourt_HUM_F",
+      "level": 4,
+      "opening_mm": 135.8,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_LivingCourt_HUM_FS",
+      "level": 0,
+      "opening_mm": 173.0,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_LivingCourt_HUM_FS",
+      "level": 1,
+      "opening_mm": 172.6,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_LivingCourt_HUM_FS",
+      "level": 2,
+      "opening_mm": 172.6,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_LivingCourt_HUM_FS",
+      "level": 3,
+      "opening_mm": 173.1,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_LivingCourt_HUM_FS",
+      "level": 4,
+      "opening_mm": 170.5,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_LivingCourt_HUM_M",
+      "level": 0,
+      "opening_mm": 168.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_LivingCourt_HUM_M",
+      "level": 1,
+      "opening_mm": 167.7,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_LivingCourt_HUM_M",
+      "level": 2,
+      "opening_mm": 167.7,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_LivingCourt_HUM_M",
+      "level": 3,
+      "opening_mm": 168.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_LivingCourt_HUM_M",
+      "level": 4,
+      "opening_mm": 165.6,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_LivingCourt_HUM_MS",
+      "level": 0,
+      "opening_mm": 210.1,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_LivingCourt_HUM_MS",
+      "level": 1,
+      "opening_mm": 209.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_LivingCourt_HUM_MS",
+      "level": 2,
+      "opening_mm": 209.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_LivingCourt_HUM_MS",
+      "level": 3,
+      "opening_mm": 210.2,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_LivingCourt_HUM_MS",
+      "level": 4,
+      "opening_mm": 206.9,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_LivingPrison_DGB_F",
+      "level": 0,
+      "opening_mm": 200.8,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_LivingPrison_DGB_F",
+      "level": 1,
+      "opening_mm": 200.5,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_LivingPrison_DGB_F",
+      "level": 2,
+      "opening_mm": 200.5,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_LivingPrison_DGB_F",
+      "level": 3,
+      "opening_mm": 200.9,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_LivingPrison_DGB_F",
+      "level": 4,
+      "opening_mm": 197.7,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_LivingPrison_DGB_M",
+      "level": 0,
+      "opening_mm": 273.6,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_LivingPrison_DGB_M",
+      "level": 1,
+      "opening_mm": 273.5,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_LivingPrison_DGB_M",
+      "level": 2,
+      "opening_mm": 273.5,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_LivingPrison_DGB_M",
+      "level": 3,
+      "opening_mm": 273.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_LivingPrison_DGB_M",
+      "level": 4,
+      "opening_mm": 269.0,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_LivingPrison_DWR_F",
+      "level": 0,
+      "opening_mm": 152.4,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_LivingPrison_DWR_F",
+      "level": 1,
+      "opening_mm": 152.1,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_LivingPrison_DWR_F",
+      "level": 2,
+      "opening_mm": 152.1,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_LivingPrison_DWR_F",
+      "level": 3,
+      "opening_mm": 152.4,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_LivingPrison_DWR_F",
+      "level": 4,
+      "opening_mm": 150.1,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_LivingPrison_DWR_M",
+      "level": 0,
+      "opening_mm": 219.1,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_LivingPrison_DWR_M",
+      "level": 1,
+      "opening_mm": 219.0,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_LivingPrison_DWR_M",
+      "level": 2,
+      "opening_mm": 219.0,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_LivingPrison_DWR_M",
+      "level": 3,
+      "opening_mm": 219.2,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_LivingPrison_DWR_M",
+      "level": 4,
+      "opening_mm": 215.5,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_LivingPrison_GNO_F",
+      "level": 0,
+      "opening_mm": 137.1,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_LivingPrison_GNO_F",
+      "level": 1,
+      "opening_mm": 136.9,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_LivingPrison_GNO_F",
+      "level": 2,
+      "opening_mm": 136.9,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_LivingPrison_GNO_F",
+      "level": 3,
+      "opening_mm": 137.2,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_LivingPrison_GNO_F",
+      "level": 4,
+      "opening_mm": 135.0,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_LivingPrison_GNO_M",
+      "level": 0,
+      "opening_mm": 142.7,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_LivingPrison_GNO_M",
+      "level": 1,
+      "opening_mm": 142.5,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_LivingPrison_GNO_M",
+      "level": 2,
+      "opening_mm": 142.5,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_LivingPrison_GNO_M",
+      "level": 3,
+      "opening_mm": 142.7,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_LivingPrison_GNO_M",
+      "level": 4,
+      "opening_mm": 140.5,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_LivingPrison_GTY_F",
+      "level": 0,
+      "opening_mm": 136.0,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_LivingPrison_GTY_F",
+      "level": 1,
+      "opening_mm": 135.7,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_LivingPrison_GTY_F",
+      "level": 2,
+      "opening_mm": 135.6,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_LivingPrison_GTY_F",
+      "level": 3,
+      "opening_mm": 136.0,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_LivingPrison_GTY_F",
+      "level": 4,
+      "opening_mm": 134.1,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_LivingPrison_GTY_M",
+      "level": 0,
+      "opening_mm": 146.2,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_LivingPrison_GTY_M",
+      "level": 1,
+      "opening_mm": 145.8,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_LivingPrison_GTY_M",
+      "level": 2,
+      "opening_mm": 145.7,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_LivingPrison_GTY_M",
+      "level": 3,
+      "opening_mm": 146.2,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_LivingPrison_GTY_M",
+      "level": 4,
+      "opening_mm": 144.2,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_LivingPrison_HFL_F",
+      "level": 0,
+      "opening_mm": 147.1,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_LivingPrison_HFL_F",
+      "level": 1,
+      "opening_mm": 146.9,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_LivingPrison_HFL_F",
+      "level": 2,
+      "opening_mm": 146.9,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_LivingPrison_HFL_F",
+      "level": 3,
+      "opening_mm": 147.1,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_LivingPrison_HFL_F",
+      "level": 4,
+      "opening_mm": 144.7,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_LivingPrison_HFL_M",
+      "level": 0,
+      "opening_mm": 176.5,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_LivingPrison_HFL_M",
+      "level": 1,
+      "opening_mm": 176.5,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_LivingPrison_HFL_M",
+      "level": 2,
+      "opening_mm": 176.5,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_LivingPrison_HFL_M",
+      "level": 3,
+      "opening_mm": 176.7,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_LivingPrison_HFL_M",
+      "level": 4,
+      "opening_mm": 173.7,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_LivingPrison_HUM_F",
+      "level": 0,
+      "opening_mm": 136.0,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_LivingPrison_HUM_F",
+      "level": 1,
+      "opening_mm": 135.7,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_LivingPrison_HUM_F",
+      "level": 2,
+      "opening_mm": 135.6,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_LivingPrison_HUM_F",
+      "level": 3,
+      "opening_mm": 136.0,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_LivingPrison_HUM_F",
+      "level": 4,
+      "opening_mm": 134.1,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_LivingPrison_HUM_FS",
+      "level": 0,
+      "opening_mm": 170.9,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_LivingPrison_HUM_FS",
+      "level": 1,
+      "opening_mm": 170.5,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_LivingPrison_HUM_FS",
+      "level": 2,
+      "opening_mm": 170.5,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_LivingPrison_HUM_FS",
+      "level": 3,
+      "opening_mm": 170.9,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_LivingPrison_HUM_FS",
+      "level": 4,
+      "opening_mm": 168.4,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_LivingPrison_HUM_M",
+      "level": 0,
+      "opening_mm": 166.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_LivingPrison_HUM_M",
+      "level": 1,
+      "opening_mm": 165.7,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_LivingPrison_HUM_M",
+      "level": 2,
+      "opening_mm": 165.7,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_LivingPrison_HUM_M",
+      "level": 3,
+      "opening_mm": 166.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_LivingPrison_HUM_M",
+      "level": 4,
+      "opening_mm": 163.7,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_LivingPrison_HUM_MS",
+      "level": 0,
+      "opening_mm": 207.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_LivingPrison_HUM_MS",
+      "level": 1,
+      "opening_mm": 207.5,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_LivingPrison_HUM_MS",
+      "level": 2,
+      "opening_mm": 207.5,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_LivingPrison_HUM_MS",
+      "level": 3,
+      "opening_mm": 207.9,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_LivingPrison_HUM_MS",
+      "level": 4,
+      "opening_mm": 204.7,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_MayRevel_DGB_F",
+      "level": 0,
+      "opening_mm": 202.9,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_MayRevel_DGB_F",
+      "level": 1,
+      "opening_mm": 202.6,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_MayRevel_DGB_F",
+      "level": 2,
+      "opening_mm": 202.6,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_MayRevel_DGB_F",
+      "level": 3,
+      "opening_mm": 203.0,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_MayRevel_DGB_F",
+      "level": 4,
+      "opening_mm": 199.8,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_MayRevel_DGB_M",
+      "level": 0,
+      "opening_mm": 275.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_MayRevel_DGB_M",
+      "level": 1,
+      "opening_mm": 275.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_MayRevel_DGB_M",
+      "level": 2,
+      "opening_mm": 275.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_MayRevel_DGB_M",
+      "level": 3,
+      "opening_mm": 276.0,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_MayRevel_DGB_M",
+      "level": 4,
+      "opening_mm": 271.2,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_MayRevel_DWR_F",
+      "level": 0,
+      "opening_mm": 154.1,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_MayRevel_DWR_F",
+      "level": 1,
+      "opening_mm": 153.8,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_MayRevel_DWR_F",
+      "level": 2,
+      "opening_mm": 153.8,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_MayRevel_DWR_F",
+      "level": 3,
+      "opening_mm": 154.1,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_MayRevel_DWR_F",
+      "level": 4,
+      "opening_mm": 151.8,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_MayRevel_DWR_M",
+      "level": 0,
+      "opening_mm": 221.0,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_MayRevel_DWR_M",
+      "level": 1,
+      "opening_mm": 220.9,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_MayRevel_DWR_M",
+      "level": 2,
+      "opening_mm": 220.9,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_MayRevel_DWR_M",
+      "level": 3,
+      "opening_mm": 221.1,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_MayRevel_DWR_M",
+      "level": 4,
+      "opening_mm": 217.4,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_MayRevel_GNO_F",
+      "level": 0,
+      "opening_mm": 138.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_MayRevel_GNO_F",
+      "level": 1,
+      "opening_mm": 138.3,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_MayRevel_GNO_F",
+      "level": 2,
+      "opening_mm": 138.3,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_MayRevel_GNO_F",
+      "level": 3,
+      "opening_mm": 138.6,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_MayRevel_GNO_F",
+      "level": 4,
+      "opening_mm": 136.3,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_MayRevel_GNO_M",
+      "level": 0,
+      "opening_mm": 144.3,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_MayRevel_GNO_M",
+      "level": 1,
+      "opening_mm": 144.1,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_MayRevel_GNO_M",
+      "level": 2,
+      "opening_mm": 144.1,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_MayRevel_GNO_M",
+      "level": 3,
+      "opening_mm": 144.3,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_MayRevel_GNO_M",
+      "level": 4,
+      "opening_mm": 142.1,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_MayRevel_GTY_F",
+      "level": 0,
+      "opening_mm": 137.7,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_MayRevel_GTY_F",
+      "level": 1,
+      "opening_mm": 137.4,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_MayRevel_GTY_F",
+      "level": 2,
+      "opening_mm": 137.4,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_MayRevel_GTY_F",
+      "level": 3,
+      "opening_mm": 137.8,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_MayRevel_GTY_F",
+      "level": 4,
+      "opening_mm": 135.8,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_MayRevel_GTY_M",
+      "level": 0,
+      "opening_mm": 148.2,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_MayRevel_GTY_M",
+      "level": 1,
+      "opening_mm": 147.8,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_MayRevel_GTY_M",
+      "level": 2,
+      "opening_mm": 147.7,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_MayRevel_GTY_M",
+      "level": 3,
+      "opening_mm": 148.2,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_MayRevel_GTY_M",
+      "level": 4,
+      "opening_mm": 146.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_MayRevel_HFL_F",
+      "level": 0,
+      "opening_mm": 148.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_MayRevel_HFL_F",
+      "level": 1,
+      "opening_mm": 148.3,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_MayRevel_HFL_F",
+      "level": 2,
+      "opening_mm": 148.3,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_MayRevel_HFL_F",
+      "level": 3,
+      "opening_mm": 148.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_MayRevel_HFL_F",
+      "level": 4,
+      "opening_mm": 146.1,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_MayRevel_HFL_M",
+      "level": 0,
+      "opening_mm": 178.1,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_MayRevel_HFL_M",
+      "level": 1,
+      "opening_mm": 178.1,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_MayRevel_HFL_M",
+      "level": 2,
+      "opening_mm": 178.1,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_MayRevel_HFL_M",
+      "level": 3,
+      "opening_mm": 178.2,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_MayRevel_HFL_M",
+      "level": 4,
+      "opening_mm": 175.3,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_MayRevel_HUM_F",
+      "level": 0,
+      "opening_mm": 137.7,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_MayRevel_HUM_F",
+      "level": 1,
+      "opening_mm": 137.4,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_MayRevel_HUM_F",
+      "level": 2,
+      "opening_mm": 137.4,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_MayRevel_HUM_F",
+      "level": 3,
+      "opening_mm": 137.8,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_MayRevel_HUM_F",
+      "level": 4,
+      "opening_mm": 135.8,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_MayRevel_HUM_FS",
+      "level": 0,
+      "opening_mm": 173.0,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_MayRevel_HUM_FS",
+      "level": 1,
+      "opening_mm": 172.6,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_MayRevel_HUM_FS",
+      "level": 2,
+      "opening_mm": 172.6,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_MayRevel_HUM_FS",
+      "level": 3,
+      "opening_mm": 173.1,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_MayRevel_HUM_FS",
+      "level": 4,
+      "opening_mm": 170.5,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_MayRevel_HUM_M",
+      "level": 0,
+      "opening_mm": 168.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_MayRevel_HUM_M",
+      "level": 1,
+      "opening_mm": 167.7,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_MayRevel_HUM_M",
+      "level": 2,
+      "opening_mm": 167.7,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_MayRevel_HUM_M",
+      "level": 3,
+      "opening_mm": 168.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_MayRevel_HUM_M",
+      "level": 4,
+      "opening_mm": 165.6,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_MayRevel_HUM_MS",
+      "level": 0,
+      "opening_mm": 210.1,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_MayRevel_HUM_MS",
+      "level": 1,
+      "opening_mm": 209.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_MayRevel_HUM_MS",
+      "level": 2,
+      "opening_mm": 209.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_MayRevel_HUM_MS",
+      "level": 3,
+      "opening_mm": 210.2,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_MayRevel_HUM_MS",
+      "level": 4,
+      "opening_mm": 206.9,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Murmur_DGB_F",
+      "level": 0,
+      "opening_mm": 216.6,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Murmur_DGB_F",
+      "level": 1,
+      "opening_mm": 216.6,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Murmur_DGB_F",
+      "level": 2,
+      "opening_mm": 216.6,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Murmur_DGB_F",
+      "level": 3,
+      "opening_mm": 215.9,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Murmur_DGB_F",
+      "level": 4,
+      "opening_mm": 209.9,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Murmur_DGB_M",
+      "level": 0,
+      "opening_mm": 290.7,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Murmur_DGB_M",
+      "level": 1,
+      "opening_mm": 290.7,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Murmur_DGB_M",
+      "level": 2,
+      "opening_mm": 290.7,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Murmur_DGB_M",
+      "level": 3,
+      "opening_mm": 289.7,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Murmur_DGB_M",
+      "level": 4,
+      "opening_mm": 282.0,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Murmur_DWR_F",
+      "level": 0,
+      "opening_mm": 165.2,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_Murmur_DWR_F",
+      "level": 1,
+      "opening_mm": 165.2,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_Murmur_DWR_F",
+      "level": 2,
+      "opening_mm": 165.2,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_Murmur_DWR_F",
+      "level": 3,
+      "opening_mm": 164.6,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_Murmur_DWR_F",
+      "level": 4,
+      "opening_mm": 160.0,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_Murmur_DWR_M",
+      "level": 0,
+      "opening_mm": 233.7,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_Murmur_DWR_M",
+      "level": 1,
+      "opening_mm": 233.7,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_Murmur_DWR_M",
+      "level": 2,
+      "opening_mm": 233.7,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_Murmur_DWR_M",
+      "level": 3,
+      "opening_mm": 232.9,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_Murmur_DWR_M",
+      "level": 4,
+      "opening_mm": 226.6,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_Murmur_GNO_F",
+      "level": 0,
+      "opening_mm": 147.6,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Murmur_GNO_F",
+      "level": 1,
+      "opening_mm": 147.6,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Murmur_GNO_F",
+      "level": 2,
+      "opening_mm": 147.6,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Murmur_GNO_F",
+      "level": 3,
+      "opening_mm": 147.1,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Murmur_GNO_F",
+      "level": 4,
+      "opening_mm": 143.1,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Murmur_GNO_M",
+      "level": 0,
+      "opening_mm": 154.6,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Murmur_GNO_M",
+      "level": 1,
+      "opening_mm": 154.6,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Murmur_GNO_M",
+      "level": 2,
+      "opening_mm": 154.6,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Murmur_GNO_M",
+      "level": 3,
+      "opening_mm": 154.1,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Murmur_GNO_M",
+      "level": 4,
+      "opening_mm": 149.8,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Murmur_GTY_F",
+      "level": 0,
+      "opening_mm": 149.0,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Murmur_GTY_F",
+      "level": 1,
+      "opening_mm": 149.0,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Murmur_GTY_F",
+      "level": 2,
+      "opening_mm": 149.0,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Murmur_GTY_F",
+      "level": 3,
+      "opening_mm": 148.4,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Murmur_GTY_F",
+      "level": 4,
+      "opening_mm": 144.2,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Murmur_GTY_M",
+      "level": 0,
+      "opening_mm": 161.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Murmur_GTY_M",
+      "level": 1,
+      "opening_mm": 161.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Murmur_GTY_M",
+      "level": 2,
+      "opening_mm": 161.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Murmur_GTY_M",
+      "level": 3,
+      "opening_mm": 160.5,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Murmur_GTY_M",
+      "level": 4,
+      "opening_mm": 155.8,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Murmur_HFL_F",
+      "level": 0,
+      "opening_mm": 157.6,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Murmur_HFL_F",
+      "level": 1,
+      "opening_mm": 157.6,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Murmur_HFL_F",
+      "level": 2,
+      "opening_mm": 157.6,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Murmur_HFL_F",
+      "level": 3,
+      "opening_mm": 157.1,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Murmur_HFL_F",
+      "level": 4,
+      "opening_mm": 152.8,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Murmur_HFL_M",
+      "level": 0,
+      "opening_mm": 188.6,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Murmur_HFL_M",
+      "level": 1,
+      "opening_mm": 188.6,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Murmur_HFL_M",
+      "level": 2,
+      "opening_mm": 188.6,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Murmur_HFL_M",
+      "level": 3,
+      "opening_mm": 188.0,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Murmur_HFL_M",
+      "level": 4,
+      "opening_mm": 182.9,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Murmur_HUM_F",
+      "level": 0,
+      "opening_mm": 149.0,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Murmur_HUM_F",
+      "level": 1,
+      "opening_mm": 149.0,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Murmur_HUM_F",
+      "level": 2,
+      "opening_mm": 149.0,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Murmur_HUM_F",
+      "level": 3,
+      "opening_mm": 148.4,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Murmur_HUM_F",
+      "level": 4,
+      "opening_mm": 144.2,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Murmur_HUM_FS",
+      "level": 0,
+      "opening_mm": 186.6,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Murmur_HUM_FS",
+      "level": 1,
+      "opening_mm": 186.6,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Murmur_HUM_FS",
+      "level": 2,
+      "opening_mm": 186.6,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Murmur_HUM_FS",
+      "level": 3,
+      "opening_mm": 186.0,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Murmur_HUM_FS",
+      "level": 4,
+      "opening_mm": 180.7,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Murmur_HUM_M",
+      "level": 0,
+      "opening_mm": 181.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Murmur_HUM_M",
+      "level": 1,
+      "opening_mm": 181.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Murmur_HUM_M",
+      "level": 2,
+      "opening_mm": 181.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Murmur_HUM_M",
+      "level": 3,
+      "opening_mm": 180.4,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Murmur_HUM_M",
+      "level": 4,
+      "opening_mm": 175.3,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Murmur_HUM_MS",
+      "level": 0,
+      "opening_mm": 224.7,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Murmur_HUM_MS",
+      "level": 1,
+      "opening_mm": 224.7,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Murmur_HUM_MS",
+      "level": 2,
+      "opening_mm": 224.7,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Murmur_HUM_MS",
+      "level": 3,
+      "opening_mm": 223.9,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Murmur_HUM_MS",
+      "level": 4,
+      "opening_mm": 217.7,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Ranks_DGB_F",
+      "level": 0,
+      "opening_mm": 208.2,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Ranks_DGB_F",
+      "level": 1,
+      "opening_mm": 208.2,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Ranks_DGB_F",
+      "level": 2,
+      "opening_mm": 208.2,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Ranks_DGB_F",
+      "level": 3,
+      "opening_mm": 207.4,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Ranks_DGB_F",
+      "level": 4,
+      "opening_mm": 201.6,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Ranks_DGB_M",
+      "level": 0,
+      "opening_mm": 281.7,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Ranks_DGB_M",
+      "level": 1,
+      "opening_mm": 281.7,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Ranks_DGB_M",
+      "level": 2,
+      "opening_mm": 281.7,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Ranks_DGB_M",
+      "level": 3,
+      "opening_mm": 280.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Ranks_DGB_M",
+      "level": 4,
+      "opening_mm": 273.2,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Ranks_DWR_F",
+      "level": 0,
+      "opening_mm": 158.3,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_Ranks_DWR_F",
+      "level": 1,
+      "opening_mm": 158.3,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_Ranks_DWR_F",
+      "level": 2,
+      "opening_mm": 158.3,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_Ranks_DWR_F",
+      "level": 3,
+      "opening_mm": 157.8,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_Ranks_DWR_F",
+      "level": 4,
+      "opening_mm": 153.3,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_Ranks_DWR_M",
+      "level": 0,
+      "opening_mm": 226.0,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_Ranks_DWR_M",
+      "level": 1,
+      "opening_mm": 226.0,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_Ranks_DWR_M",
+      "level": 2,
+      "opening_mm": 226.0,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_Ranks_DWR_M",
+      "level": 3,
+      "opening_mm": 225.2,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_Ranks_DWR_M",
+      "level": 4,
+      "opening_mm": 219.1,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_Ranks_GNO_F",
+      "level": 0,
+      "opening_mm": 142.0,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Ranks_GNO_F",
+      "level": 1,
+      "opening_mm": 142.0,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Ranks_GNO_F",
+      "level": 2,
+      "opening_mm": 142.0,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Ranks_GNO_F",
+      "level": 3,
+      "opening_mm": 141.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Ranks_GNO_F",
+      "level": 4,
+      "opening_mm": 137.6,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Ranks_GNO_M",
+      "level": 0,
+      "opening_mm": 148.2,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Ranks_GNO_M",
+      "level": 1,
+      "opening_mm": 148.2,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Ranks_GNO_M",
+      "level": 2,
+      "opening_mm": 148.2,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Ranks_GNO_M",
+      "level": 3,
+      "opening_mm": 147.7,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Ranks_GNO_M",
+      "level": 4,
+      "opening_mm": 143.5,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Ranks_GTY_F",
+      "level": 0,
+      "opening_mm": 142.0,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Ranks_GTY_F",
+      "level": 1,
+      "opening_mm": 142.0,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Ranks_GTY_F",
+      "level": 2,
+      "opening_mm": 142.0,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Ranks_GTY_F",
+      "level": 3,
+      "opening_mm": 141.5,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Ranks_GTY_F",
+      "level": 4,
+      "opening_mm": 137.3,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Ranks_GTY_M",
+      "level": 0,
+      "opening_mm": 153.0,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Ranks_GTY_M",
+      "level": 1,
+      "opening_mm": 153.0,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Ranks_GTY_M",
+      "level": 2,
+      "opening_mm": 153.0,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Ranks_GTY_M",
+      "level": 3,
+      "opening_mm": 152.5,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Ranks_GTY_M",
+      "level": 4,
+      "opening_mm": 147.9,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Ranks_HFL_F",
+      "level": 0,
+      "opening_mm": 152.0,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Ranks_HFL_F",
+      "level": 1,
+      "opening_mm": 152.0,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Ranks_HFL_F",
+      "level": 2,
+      "opening_mm": 152.0,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Ranks_HFL_F",
+      "level": 3,
+      "opening_mm": 151.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Ranks_HFL_F",
+      "level": 4,
+      "opening_mm": 147.4,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Ranks_HFL_M",
+      "level": 0,
+      "opening_mm": 182.2,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Ranks_HFL_M",
+      "level": 1,
+      "opening_mm": 182.2,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Ranks_HFL_M",
+      "level": 2,
+      "opening_mm": 182.2,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Ranks_HFL_M",
+      "level": 3,
+      "opening_mm": 181.6,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Ranks_HFL_M",
+      "level": 4,
+      "opening_mm": 176.7,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Ranks_HUM_F",
+      "level": 0,
+      "opening_mm": 142.0,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Ranks_HUM_F",
+      "level": 1,
+      "opening_mm": 142.0,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Ranks_HUM_F",
+      "level": 2,
+      "opening_mm": 142.0,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Ranks_HUM_F",
+      "level": 3,
+      "opening_mm": 141.5,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Ranks_HUM_F",
+      "level": 4,
+      "opening_mm": 137.3,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Ranks_HUM_FS",
+      "level": 0,
+      "opening_mm": 178.2,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Ranks_HUM_FS",
+      "level": 1,
+      "opening_mm": 178.2,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Ranks_HUM_FS",
+      "level": 2,
+      "opening_mm": 178.2,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Ranks_HUM_FS",
+      "level": 3,
+      "opening_mm": 177.5,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Ranks_HUM_FS",
+      "level": 4,
+      "opening_mm": 172.4,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Ranks_HUM_M",
+      "level": 0,
+      "opening_mm": 173.0,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Ranks_HUM_M",
+      "level": 1,
+      "opening_mm": 173.0,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Ranks_HUM_M",
+      "level": 2,
+      "opening_mm": 173.0,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Ranks_HUM_M",
+      "level": 3,
+      "opening_mm": 172.4,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Ranks_HUM_M",
+      "level": 4,
+      "opening_mm": 167.4,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Ranks_HUM_MS",
+      "level": 0,
+      "opening_mm": 215.7,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Ranks_HUM_MS",
+      "level": 1,
+      "opening_mm": 215.7,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Ranks_HUM_MS",
+      "level": 2,
+      "opening_mm": 215.7,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Ranks_HUM_MS",
+      "level": 3,
+      "opening_mm": 214.9,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Ranks_HUM_MS",
+      "level": 4,
+      "opening_mm": 208.9,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_SilverTongue_DGB_F",
+      "level": 0,
+      "opening_mm": 202.9,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_SilverTongue_DGB_F",
+      "level": 1,
+      "opening_mm": 202.6,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_SilverTongue_DGB_F",
+      "level": 2,
+      "opening_mm": 202.6,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_SilverTongue_DGB_F",
+      "level": 3,
+      "opening_mm": 203.0,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_SilverTongue_DGB_F",
+      "level": 4,
+      "opening_mm": 199.8,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_SilverTongue_DGB_M",
+      "level": 0,
+      "opening_mm": 275.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_SilverTongue_DGB_M",
+      "level": 1,
+      "opening_mm": 275.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_SilverTongue_DGB_M",
+      "level": 2,
+      "opening_mm": 275.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_SilverTongue_DGB_M",
+      "level": 3,
+      "opening_mm": 276.0,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_SilverTongue_DGB_M",
+      "level": 4,
+      "opening_mm": 271.2,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_SilverTongue_DWR_F",
+      "level": 0,
+      "opening_mm": 154.1,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_SilverTongue_DWR_F",
+      "level": 1,
+      "opening_mm": 153.8,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_SilverTongue_DWR_F",
+      "level": 2,
+      "opening_mm": 153.8,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_SilverTongue_DWR_F",
+      "level": 3,
+      "opening_mm": 154.1,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_SilverTongue_DWR_F",
+      "level": 4,
+      "opening_mm": 151.8,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_SilverTongue_DWR_M",
+      "level": 0,
+      "opening_mm": 221.0,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_SilverTongue_DWR_M",
+      "level": 1,
+      "opening_mm": 220.9,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_SilverTongue_DWR_M",
+      "level": 2,
+      "opening_mm": 220.9,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_SilverTongue_DWR_M",
+      "level": 3,
+      "opening_mm": 221.1,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_SilverTongue_DWR_M",
+      "level": 4,
+      "opening_mm": 217.4,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_SilverTongue_GNO_F",
+      "level": 0,
+      "opening_mm": 138.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_SilverTongue_GNO_F",
+      "level": 1,
+      "opening_mm": 138.3,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_SilverTongue_GNO_F",
+      "level": 2,
+      "opening_mm": 138.3,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_SilverTongue_GNO_F",
+      "level": 3,
+      "opening_mm": 138.6,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_SilverTongue_GNO_F",
+      "level": 4,
+      "opening_mm": 136.3,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_SilverTongue_GNO_M",
+      "level": 0,
+      "opening_mm": 144.3,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_SilverTongue_GNO_M",
+      "level": 1,
+      "opening_mm": 144.1,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_SilverTongue_GNO_M",
+      "level": 2,
+      "opening_mm": 144.1,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_SilverTongue_GNO_M",
+      "level": 3,
+      "opening_mm": 144.3,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_SilverTongue_GNO_M",
+      "level": 4,
+      "opening_mm": 142.1,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_SilverTongue_GTY_F",
+      "level": 0,
+      "opening_mm": 137.7,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_SilverTongue_GTY_F",
+      "level": 1,
+      "opening_mm": 137.4,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_SilverTongue_GTY_F",
+      "level": 2,
+      "opening_mm": 137.4,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_SilverTongue_GTY_F",
+      "level": 3,
+      "opening_mm": 137.8,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_SilverTongue_GTY_F",
+      "level": 4,
+      "opening_mm": 135.8,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_SilverTongue_GTY_M",
+      "level": 0,
+      "opening_mm": 148.2,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_SilverTongue_GTY_M",
+      "level": 1,
+      "opening_mm": 147.8,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_SilverTongue_GTY_M",
+      "level": 2,
+      "opening_mm": 147.7,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_SilverTongue_GTY_M",
+      "level": 3,
+      "opening_mm": 148.2,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_SilverTongue_GTY_M",
+      "level": 4,
+      "opening_mm": 146.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_SilverTongue_HFL_F",
+      "level": 0,
+      "opening_mm": 148.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_SilverTongue_HFL_F",
+      "level": 1,
+      "opening_mm": 148.3,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_SilverTongue_HFL_F",
+      "level": 2,
+      "opening_mm": 148.3,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_SilverTongue_HFL_F",
+      "level": 3,
+      "opening_mm": 148.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_SilverTongue_HFL_F",
+      "level": 4,
+      "opening_mm": 146.1,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_SilverTongue_HFL_M",
+      "level": 0,
+      "opening_mm": 178.1,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_SilverTongue_HFL_M",
+      "level": 1,
+      "opening_mm": 178.1,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_SilverTongue_HFL_M",
+      "level": 2,
+      "opening_mm": 178.1,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_SilverTongue_HFL_M",
+      "level": 3,
+      "opening_mm": 178.2,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_SilverTongue_HFL_M",
+      "level": 4,
+      "opening_mm": 175.3,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_SilverTongue_HUM_F",
+      "level": 0,
+      "opening_mm": 137.7,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_SilverTongue_HUM_F",
+      "level": 1,
+      "opening_mm": 137.4,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_SilverTongue_HUM_F",
+      "level": 2,
+      "opening_mm": 137.4,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_SilverTongue_HUM_F",
+      "level": 3,
+      "opening_mm": 137.8,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_SilverTongue_HUM_F",
+      "level": 4,
+      "opening_mm": 135.8,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_SilverTongue_HUM_FS",
+      "level": 0,
+      "opening_mm": 173.0,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_SilverTongue_HUM_FS",
+      "level": 1,
+      "opening_mm": 172.6,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_SilverTongue_HUM_FS",
+      "level": 2,
+      "opening_mm": 172.6,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_SilverTongue_HUM_FS",
+      "level": 3,
+      "opening_mm": 173.1,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_SilverTongue_HUM_FS",
+      "level": 4,
+      "opening_mm": 170.5,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_SilverTongue_HUM_M",
+      "level": 0,
+      "opening_mm": 168.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_SilverTongue_HUM_M",
+      "level": 1,
+      "opening_mm": 167.7,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_SilverTongue_HUM_M",
+      "level": 2,
+      "opening_mm": 167.7,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_SilverTongue_HUM_M",
+      "level": 3,
+      "opening_mm": 168.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_SilverTongue_HUM_M",
+      "level": 4,
+      "opening_mm": 165.6,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_SilverTongue_HUM_MS",
+      "level": 0,
+      "opening_mm": 210.1,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_SilverTongue_HUM_MS",
+      "level": 1,
+      "opening_mm": 209.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_SilverTongue_HUM_MS",
+      "level": 2,
+      "opening_mm": 209.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_SilverTongue_HUM_MS",
+      "level": 3,
+      "opening_mm": 210.2,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_SilverTongue_HUM_MS",
+      "level": 4,
+      "opening_mm": 206.9,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Turnkey_DGB_F",
+      "level": 0,
+      "opening_mm": 220.9,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Turnkey_DGB_F",
+      "level": 1,
+      "opening_mm": 220.9,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Turnkey_DGB_F",
+      "level": 2,
+      "opening_mm": 220.9,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Turnkey_DGB_F",
+      "level": 3,
+      "opening_mm": 220.1,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Turnkey_DGB_F",
+      "level": 4,
+      "opening_mm": 214.0,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Turnkey_DGB_M",
+      "level": 0,
+      "opening_mm": 295.2,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Turnkey_DGB_M",
+      "level": 1,
+      "opening_mm": 295.2,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Turnkey_DGB_M",
+      "level": 2,
+      "opening_mm": 295.2,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Turnkey_DGB_M",
+      "level": 3,
+      "opening_mm": 294.2,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Turnkey_DGB_M",
+      "level": 4,
+      "opening_mm": 286.4,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Turnkey_DWR_F",
+      "level": 0,
+      "opening_mm": 168.6,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_Turnkey_DWR_F",
+      "level": 1,
+      "opening_mm": 168.6,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_Turnkey_DWR_F",
+      "level": 2,
+      "opening_mm": 168.6,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_Turnkey_DWR_F",
+      "level": 3,
+      "opening_mm": 168.0,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_Turnkey_DWR_F",
+      "level": 4,
+      "opening_mm": 163.3,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_Turnkey_DWR_M",
+      "level": 0,
+      "opening_mm": 237.5,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_Turnkey_DWR_M",
+      "level": 1,
+      "opening_mm": 237.5,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_Turnkey_DWR_M",
+      "level": 2,
+      "opening_mm": 237.5,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_Turnkey_DWR_M",
+      "level": 3,
+      "opening_mm": 236.7,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_Turnkey_DWR_M",
+      "level": 4,
+      "opening_mm": 230.4,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_Turnkey_GNO_F",
+      "level": 0,
+      "opening_mm": 150.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Turnkey_GNO_F",
+      "level": 1,
+      "opening_mm": 150.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Turnkey_GNO_F",
+      "level": 2,
+      "opening_mm": 150.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Turnkey_GNO_F",
+      "level": 3,
+      "opening_mm": 149.9,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Turnkey_GNO_F",
+      "level": 4,
+      "opening_mm": 145.8,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Turnkey_GNO_M",
+      "level": 0,
+      "opening_mm": 157.8,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Turnkey_GNO_M",
+      "level": 1,
+      "opening_mm": 157.8,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Turnkey_GNO_M",
+      "level": 2,
+      "opening_mm": 157.8,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Turnkey_GNO_M",
+      "level": 3,
+      "opening_mm": 157.3,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Turnkey_GNO_M",
+      "level": 4,
+      "opening_mm": 152.9,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Turnkey_GTY_F",
+      "level": 0,
+      "opening_mm": 152.5,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Turnkey_GTY_F",
+      "level": 1,
+      "opening_mm": 152.5,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Turnkey_GTY_F",
+      "level": 2,
+      "opening_mm": 152.5,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Turnkey_GTY_F",
+      "level": 3,
+      "opening_mm": 151.9,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Turnkey_GTY_F",
+      "level": 4,
+      "opening_mm": 147.6,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Turnkey_GTY_M",
+      "level": 0,
+      "opening_mm": 165.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Turnkey_GTY_M",
+      "level": 1,
+      "opening_mm": 165.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Turnkey_GTY_M",
+      "level": 2,
+      "opening_mm": 165.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Turnkey_GTY_M",
+      "level": 3,
+      "opening_mm": 164.5,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Turnkey_GTY_M",
+      "level": 4,
+      "opening_mm": 159.7,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Turnkey_HFL_F",
+      "level": 0,
+      "opening_mm": 160.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Turnkey_HFL_F",
+      "level": 1,
+      "opening_mm": 160.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Turnkey_HFL_F",
+      "level": 2,
+      "opening_mm": 160.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Turnkey_HFL_F",
+      "level": 3,
+      "opening_mm": 159.9,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Turnkey_HFL_F",
+      "level": 4,
+      "opening_mm": 155.6,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Turnkey_HFL_M",
+      "level": 0,
+      "opening_mm": 191.8,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Turnkey_HFL_M",
+      "level": 1,
+      "opening_mm": 191.8,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Turnkey_HFL_M",
+      "level": 2,
+      "opening_mm": 191.8,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Turnkey_HFL_M",
+      "level": 3,
+      "opening_mm": 191.2,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Turnkey_HFL_M",
+      "level": 4,
+      "opening_mm": 186.0,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Turnkey_HUM_F",
+      "level": 0,
+      "opening_mm": 152.5,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Turnkey_HUM_F",
+      "level": 1,
+      "opening_mm": 152.5,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Turnkey_HUM_F",
+      "level": 2,
+      "opening_mm": 152.5,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Turnkey_HUM_F",
+      "level": 3,
+      "opening_mm": 151.9,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Turnkey_HUM_F",
+      "level": 4,
+      "opening_mm": 147.6,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Turnkey_HUM_FS",
+      "level": 0,
+      "opening_mm": 190.9,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Turnkey_HUM_FS",
+      "level": 1,
+      "opening_mm": 190.9,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Turnkey_HUM_FS",
+      "level": 2,
+      "opening_mm": 190.9,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Turnkey_HUM_FS",
+      "level": 3,
+      "opening_mm": 190.2,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Turnkey_HUM_FS",
+      "level": 4,
+      "opening_mm": 184.8,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Turnkey_HUM_M",
+      "level": 0,
+      "opening_mm": 185.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Turnkey_HUM_M",
+      "level": 1,
+      "opening_mm": 185.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Turnkey_HUM_M",
+      "level": 2,
+      "opening_mm": 185.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Turnkey_HUM_M",
+      "level": 3,
+      "opening_mm": 184.5,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Turnkey_HUM_M",
+      "level": 4,
+      "opening_mm": 179.2,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Turnkey_HUM_MS",
+      "level": 0,
+      "opening_mm": 229.2,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Turnkey_HUM_MS",
+      "level": 1,
+      "opening_mm": 229.2,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Turnkey_HUM_MS",
+      "level": 2,
+      "opening_mm": 229.2,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Turnkey_HUM_MS",
+      "level": 3,
+      "opening_mm": 228.4,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Turnkey_HUM_MS",
+      "level": 4,
+      "opening_mm": 222.0,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_WarCry_DGB_F",
+      "level": 0,
+      "opening_mm": 202.9,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_WarCry_DGB_F",
+      "level": 1,
+      "opening_mm": 202.6,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_WarCry_DGB_F",
+      "level": 2,
+      "opening_mm": 202.6,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_WarCry_DGB_F",
+      "level": 3,
+      "opening_mm": 203.0,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_WarCry_DGB_F",
+      "level": 4,
+      "opening_mm": 199.8,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_WarCry_DGB_M",
+      "level": 0,
+      "opening_mm": 275.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_WarCry_DGB_M",
+      "level": 1,
+      "opening_mm": 275.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_WarCry_DGB_M",
+      "level": 2,
+      "opening_mm": 275.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_WarCry_DGB_M",
+      "level": 3,
+      "opening_mm": 276.0,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_WarCry_DGB_M",
+      "level": 4,
+      "opening_mm": 271.2,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_WarCry_DWR_F",
+      "level": 0,
+      "opening_mm": 154.1,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_WarCry_DWR_F",
+      "level": 1,
+      "opening_mm": 153.8,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_WarCry_DWR_F",
+      "level": 2,
+      "opening_mm": 153.8,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_WarCry_DWR_F",
+      "level": 3,
+      "opening_mm": 154.1,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_WarCry_DWR_F",
+      "level": 4,
+      "opening_mm": 151.8,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_WarCry_DWR_M",
+      "level": 0,
+      "opening_mm": 221.0,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_WarCry_DWR_M",
+      "level": 1,
+      "opening_mm": 220.9,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_WarCry_DWR_M",
+      "level": 2,
+      "opening_mm": 220.9,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_WarCry_DWR_M",
+      "level": 3,
+      "opening_mm": 221.1,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_WarCry_DWR_M",
+      "level": 4,
+      "opening_mm": 217.4,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_WarCry_GNO_F",
+      "level": 0,
+      "opening_mm": 138.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_WarCry_GNO_F",
+      "level": 1,
+      "opening_mm": 138.3,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_WarCry_GNO_F",
+      "level": 2,
+      "opening_mm": 138.3,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_WarCry_GNO_F",
+      "level": 3,
+      "opening_mm": 138.6,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_WarCry_GNO_F",
+      "level": 4,
+      "opening_mm": 136.3,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_WarCry_GNO_M",
+      "level": 0,
+      "opening_mm": 144.3,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_WarCry_GNO_M",
+      "level": 1,
+      "opening_mm": 144.1,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_WarCry_GNO_M",
+      "level": 2,
+      "opening_mm": 144.1,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_WarCry_GNO_M",
+      "level": 3,
+      "opening_mm": 144.3,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_WarCry_GNO_M",
+      "level": 4,
+      "opening_mm": 142.1,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_WarCry_GTY_F",
+      "level": 0,
+      "opening_mm": 137.7,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_WarCry_GTY_F",
+      "level": 1,
+      "opening_mm": 137.4,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_WarCry_GTY_F",
+      "level": 2,
+      "opening_mm": 137.4,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_WarCry_GTY_F",
+      "level": 3,
+      "opening_mm": 137.8,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_WarCry_GTY_F",
+      "level": 4,
+      "opening_mm": 135.8,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_WarCry_GTY_M",
+      "level": 0,
+      "opening_mm": 148.2,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_WarCry_GTY_M",
+      "level": 1,
+      "opening_mm": 147.8,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_WarCry_GTY_M",
+      "level": 2,
+      "opening_mm": 147.7,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_WarCry_GTY_M",
+      "level": 3,
+      "opening_mm": 148.2,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_WarCry_GTY_M",
+      "level": 4,
+      "opening_mm": 146.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_WarCry_HFL_F",
+      "level": 0,
+      "opening_mm": 148.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_WarCry_HFL_F",
+      "level": 1,
+      "opening_mm": 148.3,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_WarCry_HFL_F",
+      "level": 2,
+      "opening_mm": 148.3,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_WarCry_HFL_F",
+      "level": 3,
+      "opening_mm": 148.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_WarCry_HFL_F",
+      "level": 4,
+      "opening_mm": 146.1,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_WarCry_HFL_M",
+      "level": 0,
+      "opening_mm": 178.1,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_WarCry_HFL_M",
+      "level": 1,
+      "opening_mm": 178.1,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_WarCry_HFL_M",
+      "level": 2,
+      "opening_mm": 178.1,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_WarCry_HFL_M",
+      "level": 3,
+      "opening_mm": 178.2,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_WarCry_HFL_M",
+      "level": 4,
+      "opening_mm": 175.3,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_WarCry_HUM_F",
+      "level": 0,
+      "opening_mm": 137.7,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_WarCry_HUM_F",
+      "level": 1,
+      "opening_mm": 137.4,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_WarCry_HUM_F",
+      "level": 2,
+      "opening_mm": 137.4,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_WarCry_HUM_F",
+      "level": 3,
+      "opening_mm": 137.8,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_WarCry_HUM_F",
+      "level": 4,
+      "opening_mm": 135.8,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_WarCry_HUM_FS",
+      "level": 0,
+      "opening_mm": 173.0,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_WarCry_HUM_FS",
+      "level": 1,
+      "opening_mm": 172.6,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_WarCry_HUM_FS",
+      "level": 2,
+      "opening_mm": 172.6,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_WarCry_HUM_FS",
+      "level": 3,
+      "opening_mm": 173.1,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_WarCry_HUM_FS",
+      "level": 4,
+      "opening_mm": 170.5,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_WarCry_HUM_M",
+      "level": 0,
+      "opening_mm": 168.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_WarCry_HUM_M",
+      "level": 1,
+      "opening_mm": 167.7,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_WarCry_HUM_M",
+      "level": 2,
+      "opening_mm": 167.7,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_WarCry_HUM_M",
+      "level": 3,
+      "opening_mm": 168.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_WarCry_HUM_M",
+      "level": 4,
+      "opening_mm": 165.6,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_WarCry_HUM_MS",
+      "level": 0,
+      "opening_mm": 210.1,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_WarCry_HUM_MS",
+      "level": 1,
+      "opening_mm": 209.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_WarCry_HUM_MS",
+      "level": 2,
+      "opening_mm": 209.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_WarCry_HUM_MS",
+      "level": 3,
+      "opening_mm": 210.2,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_WarCry_HUM_MS",
+      "level": 4,
+      "opening_mm": 206.9,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Watch_DGB_F",
+      "level": 0,
+      "opening_mm": 200.8,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Watch_DGB_F",
+      "level": 1,
+      "opening_mm": 200.5,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Watch_DGB_F",
+      "level": 2,
+      "opening_mm": 200.5,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Watch_DGB_F",
+      "level": 3,
+      "opening_mm": 200.9,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Watch_DGB_F",
+      "level": 4,
+      "opening_mm": 197.7,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Watch_DGB_M",
+      "level": 0,
+      "opening_mm": 273.6,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Watch_DGB_M",
+      "level": 1,
+      "opening_mm": 273.5,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Watch_DGB_M",
+      "level": 2,
+      "opening_mm": 273.5,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Watch_DGB_M",
+      "level": 3,
+      "opening_mm": 273.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Watch_DGB_M",
+      "level": 4,
+      "opening_mm": 269.0,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Watch_DWR_F",
+      "level": 0,
+      "opening_mm": 152.4,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_Watch_DWR_F",
+      "level": 1,
+      "opening_mm": 152.1,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_Watch_DWR_F",
+      "level": 2,
+      "opening_mm": 152.1,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_Watch_DWR_F",
+      "level": 3,
+      "opening_mm": 152.4,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_Watch_DWR_F",
+      "level": 4,
+      "opening_mm": 150.1,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_Watch_DWR_M",
+      "level": 0,
+      "opening_mm": 219.1,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_Watch_DWR_M",
+      "level": 1,
+      "opening_mm": 219.0,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_Watch_DWR_M",
+      "level": 2,
+      "opening_mm": 219.0,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_Watch_DWR_M",
+      "level": 3,
+      "opening_mm": 219.2,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_Watch_DWR_M",
+      "level": 4,
+      "opening_mm": 215.5,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_Watch_GNO_F",
+      "level": 0,
+      "opening_mm": 137.1,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Watch_GNO_F",
+      "level": 1,
+      "opening_mm": 136.9,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Watch_GNO_F",
+      "level": 2,
+      "opening_mm": 136.9,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Watch_GNO_F",
+      "level": 3,
+      "opening_mm": 137.2,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Watch_GNO_F",
+      "level": 4,
+      "opening_mm": 135.0,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Watch_GNO_M",
+      "level": 0,
+      "opening_mm": 142.7,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Watch_GNO_M",
+      "level": 1,
+      "opening_mm": 142.5,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Watch_GNO_M",
+      "level": 2,
+      "opening_mm": 142.5,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Watch_GNO_M",
+      "level": 3,
+      "opening_mm": 142.7,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Watch_GNO_M",
+      "level": 4,
+      "opening_mm": 140.5,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Watch_GTY_F",
+      "level": 0,
+      "opening_mm": 136.0,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Watch_GTY_F",
+      "level": 1,
+      "opening_mm": 135.7,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Watch_GTY_F",
+      "level": 2,
+      "opening_mm": 135.6,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Watch_GTY_F",
+      "level": 3,
+      "opening_mm": 136.0,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Watch_GTY_F",
+      "level": 4,
+      "opening_mm": 134.1,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Watch_GTY_M",
+      "level": 0,
+      "opening_mm": 146.2,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Watch_GTY_M",
+      "level": 1,
+      "opening_mm": 145.8,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Watch_GTY_M",
+      "level": 2,
+      "opening_mm": 145.7,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Watch_GTY_M",
+      "level": 3,
+      "opening_mm": 146.2,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Watch_GTY_M",
+      "level": 4,
+      "opening_mm": 144.2,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Watch_HFL_F",
+      "level": 0,
+      "opening_mm": 147.1,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Watch_HFL_F",
+      "level": 1,
+      "opening_mm": 146.9,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Watch_HFL_F",
+      "level": 2,
+      "opening_mm": 146.9,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Watch_HFL_F",
+      "level": 3,
+      "opening_mm": 147.1,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Watch_HFL_F",
+      "level": 4,
+      "opening_mm": 144.7,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Watch_HFL_M",
+      "level": 0,
+      "opening_mm": 176.5,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Watch_HFL_M",
+      "level": 1,
+      "opening_mm": 176.5,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Watch_HFL_M",
+      "level": 2,
+      "opening_mm": 176.5,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Watch_HFL_M",
+      "level": 3,
+      "opening_mm": 176.7,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Watch_HFL_M",
+      "level": 4,
+      "opening_mm": 173.7,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Watch_HUM_F",
+      "level": 0,
+      "opening_mm": 136.0,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Watch_HUM_F",
+      "level": 1,
+      "opening_mm": 135.7,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Watch_HUM_F",
+      "level": 2,
+      "opening_mm": 135.6,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Watch_HUM_F",
+      "level": 3,
+      "opening_mm": 136.0,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Watch_HUM_F",
+      "level": 4,
+      "opening_mm": 134.1,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Watch_HUM_FS",
+      "level": 0,
+      "opening_mm": 170.9,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Watch_HUM_FS",
+      "level": 1,
+      "opening_mm": 170.5,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Watch_HUM_FS",
+      "level": 2,
+      "opening_mm": 170.5,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Watch_HUM_FS",
+      "level": 3,
+      "opening_mm": 170.9,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Watch_HUM_FS",
+      "level": 4,
+      "opening_mm": 168.4,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Watch_HUM_M",
+      "level": 0,
+      "opening_mm": 166.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Watch_HUM_M",
+      "level": 1,
+      "opening_mm": 165.7,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Watch_HUM_M",
+      "level": 2,
+      "opening_mm": 165.7,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Watch_HUM_M",
+      "level": 3,
+      "opening_mm": 166.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Watch_HUM_M",
+      "level": 4,
+      "opening_mm": 163.7,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Watch_HUM_MS",
+      "level": 0,
+      "opening_mm": 207.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Watch_HUM_MS",
+      "level": 1,
+      "opening_mm": 207.5,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Watch_HUM_MS",
+      "level": 2,
+      "opening_mm": 207.5,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Watch_HUM_MS",
+      "level": 3,
+      "opening_mm": 207.9,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Watch_HUM_MS",
+      "level": 4,
+      "opening_mm": 204.7,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Whisper_DGB_F",
+      "level": 0,
+      "opening_mm": 220.9,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Whisper_DGB_F",
+      "level": 1,
+      "opening_mm": 220.9,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Whisper_DGB_F",
+      "level": 2,
+      "opening_mm": 220.9,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Whisper_DGB_F",
+      "level": 3,
+      "opening_mm": 220.1,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Whisper_DGB_F",
+      "level": 4,
+      "opening_mm": 214.0,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Whisper_DGB_M",
+      "level": 0,
+      "opening_mm": 295.2,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Whisper_DGB_M",
+      "level": 1,
+      "opening_mm": 295.2,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Whisper_DGB_M",
+      "level": 2,
+      "opening_mm": 295.2,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Whisper_DGB_M",
+      "level": 3,
+      "opening_mm": 294.2,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Whisper_DGB_M",
+      "level": 4,
+      "opening_mm": 286.4,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Whisper_DWR_F",
+      "level": 0,
+      "opening_mm": 168.6,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_Whisper_DWR_F",
+      "level": 1,
+      "opening_mm": 168.6,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_Whisper_DWR_F",
+      "level": 2,
+      "opening_mm": 168.6,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_Whisper_DWR_F",
+      "level": 3,
+      "opening_mm": 168.0,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_Whisper_DWR_F",
+      "level": 4,
+      "opening_mm": 163.3,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_Whisper_DWR_M",
+      "level": 0,
+      "opening_mm": 237.5,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_Whisper_DWR_M",
+      "level": 1,
+      "opening_mm": 237.5,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_Whisper_DWR_M",
+      "level": 2,
+      "opening_mm": 237.5,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_Whisper_DWR_M",
+      "level": 3,
+      "opening_mm": 236.7,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_Whisper_DWR_M",
+      "level": 4,
+      "opening_mm": 230.4,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_Whisper_GNO_F",
+      "level": 0,
+      "opening_mm": 150.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Whisper_GNO_F",
+      "level": 1,
+      "opening_mm": 150.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Whisper_GNO_F",
+      "level": 2,
+      "opening_mm": 150.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Whisper_GNO_F",
+      "level": 3,
+      "opening_mm": 149.9,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Whisper_GNO_F",
+      "level": 4,
+      "opening_mm": 145.8,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Whisper_GNO_M",
+      "level": 0,
+      "opening_mm": 157.8,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Whisper_GNO_M",
+      "level": 1,
+      "opening_mm": 157.8,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Whisper_GNO_M",
+      "level": 2,
+      "opening_mm": 157.8,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Whisper_GNO_M",
+      "level": 3,
+      "opening_mm": 157.3,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Whisper_GNO_M",
+      "level": 4,
+      "opening_mm": 152.9,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Whisper_GTY_F",
+      "level": 0,
+      "opening_mm": 152.5,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Whisper_GTY_F",
+      "level": 1,
+      "opening_mm": 152.5,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Whisper_GTY_F",
+      "level": 2,
+      "opening_mm": 152.5,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Whisper_GTY_F",
+      "level": 3,
+      "opening_mm": 151.9,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Whisper_GTY_F",
+      "level": 4,
+      "opening_mm": 147.6,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Whisper_GTY_M",
+      "level": 0,
+      "opening_mm": 165.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Whisper_GTY_M",
+      "level": 1,
+      "opening_mm": 165.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Whisper_GTY_M",
+      "level": 2,
+      "opening_mm": 165.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Whisper_GTY_M",
+      "level": 3,
+      "opening_mm": 164.5,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Whisper_GTY_M",
+      "level": 4,
+      "opening_mm": 159.7,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Whisper_HFL_F",
+      "level": 0,
+      "opening_mm": 160.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Whisper_HFL_F",
+      "level": 1,
+      "opening_mm": 160.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Whisper_HFL_F",
+      "level": 2,
+      "opening_mm": 160.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Whisper_HFL_F",
+      "level": 3,
+      "opening_mm": 159.9,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Whisper_HFL_F",
+      "level": 4,
+      "opening_mm": 155.6,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_Whisper_HFL_M",
+      "level": 0,
+      "opening_mm": 191.8,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Whisper_HFL_M",
+      "level": 1,
+      "opening_mm": 191.8,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Whisper_HFL_M",
+      "level": 2,
+      "opening_mm": 191.8,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Whisper_HFL_M",
+      "level": 3,
+      "opening_mm": 191.2,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Whisper_HFL_M",
+      "level": 4,
+      "opening_mm": 186.0,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_Whisper_HUM_F",
+      "level": 0,
+      "opening_mm": 152.5,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Whisper_HUM_F",
+      "level": 1,
+      "opening_mm": 152.5,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Whisper_HUM_F",
+      "level": 2,
+      "opening_mm": 152.5,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Whisper_HUM_F",
+      "level": 3,
+      "opening_mm": 151.9,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Whisper_HUM_F",
+      "level": 4,
+      "opening_mm": 147.6,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_Whisper_HUM_FS",
+      "level": 0,
+      "opening_mm": 190.9,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Whisper_HUM_FS",
+      "level": 1,
+      "opening_mm": 190.9,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Whisper_HUM_FS",
+      "level": 2,
+      "opening_mm": 190.9,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Whisper_HUM_FS",
+      "level": 3,
+      "opening_mm": 190.2,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Whisper_HUM_FS",
+      "level": 4,
+      "opening_mm": 184.8,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_Whisper_HUM_M",
+      "level": 0,
+      "opening_mm": 185.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Whisper_HUM_M",
+      "level": 1,
+      "opening_mm": 185.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Whisper_HUM_M",
+      "level": 2,
+      "opening_mm": 185.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Whisper_HUM_M",
+      "level": 3,
+      "opening_mm": 184.5,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Whisper_HUM_M",
+      "level": 4,
+      "opening_mm": 179.2,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_Whisper_HUM_MS",
+      "level": 0,
+      "opening_mm": 229.2,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Whisper_HUM_MS",
+      "level": 1,
+      "opening_mm": 229.2,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Whisper_HUM_MS",
+      "level": 2,
+      "opening_mm": 229.2,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Whisper_HUM_MS",
+      "level": 3,
+      "opening_mm": 228.4,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_Whisper_HUM_MS",
+      "level": 4,
+      "opening_mm": 222.0,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_WoundedCrown_DGB_F",
+      "level": 0,
+      "opening_mm": 202.9,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_WoundedCrown_DGB_F",
+      "level": 1,
+      "opening_mm": 202.6,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_WoundedCrown_DGB_F",
+      "level": 2,
+      "opening_mm": 202.6,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_WoundedCrown_DGB_F",
+      "level": 3,
+      "opening_mm": 203.0,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_WoundedCrown_DGB_F",
+      "level": 4,
+      "opening_mm": 199.8,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_WoundedCrown_DGB_M",
+      "level": 0,
+      "opening_mm": 275.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_WoundedCrown_DGB_M",
+      "level": 1,
+      "opening_mm": 275.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_WoundedCrown_DGB_M",
+      "level": 2,
+      "opening_mm": 275.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_WoundedCrown_DGB_M",
+      "level": 3,
+      "opening_mm": 276.0,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_WoundedCrown_DGB_M",
+      "level": 4,
+      "opening_mm": 271.2,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_WoundedCrown_DWR_F",
+      "level": 0,
+      "opening_mm": 154.1,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_WoundedCrown_DWR_F",
+      "level": 1,
+      "opening_mm": 153.8,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_WoundedCrown_DWR_F",
+      "level": 2,
+      "opening_mm": 153.8,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_WoundedCrown_DWR_F",
+      "level": 3,
+      "opening_mm": 154.1,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_WoundedCrown_DWR_F",
+      "level": 4,
+      "opening_mm": 151.8,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_WoundedCrown_DWR_M",
+      "level": 0,
+      "opening_mm": 221.0,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_WoundedCrown_DWR_M",
+      "level": 1,
+      "opening_mm": 220.9,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_WoundedCrown_DWR_M",
+      "level": 2,
+      "opening_mm": 220.9,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_WoundedCrown_DWR_M",
+      "level": 3,
+      "opening_mm": 221.1,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_WoundedCrown_DWR_M",
+      "level": 4,
+      "opening_mm": 217.4,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_WoundedCrown_GNO_F",
+      "level": 0,
+      "opening_mm": 138.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_WoundedCrown_GNO_F",
+      "level": 1,
+      "opening_mm": 138.3,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_WoundedCrown_GNO_F",
+      "level": 2,
+      "opening_mm": 138.3,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_WoundedCrown_GNO_F",
+      "level": 3,
+      "opening_mm": 138.6,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_WoundedCrown_GNO_F",
+      "level": 4,
+      "opening_mm": 136.3,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_WoundedCrown_GNO_M",
+      "level": 0,
+      "opening_mm": 144.3,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_WoundedCrown_GNO_M",
+      "level": 1,
+      "opening_mm": 144.1,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_WoundedCrown_GNO_M",
+      "level": 2,
+      "opening_mm": 144.1,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_WoundedCrown_GNO_M",
+      "level": 3,
+      "opening_mm": 144.3,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_WoundedCrown_GNO_M",
+      "level": 4,
+      "opening_mm": 142.1,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_WoundedCrown_GTY_F",
+      "level": 0,
+      "opening_mm": 137.7,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_WoundedCrown_GTY_F",
+      "level": 1,
+      "opening_mm": 137.4,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_WoundedCrown_GTY_F",
+      "level": 2,
+      "opening_mm": 137.4,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_WoundedCrown_GTY_F",
+      "level": 3,
+      "opening_mm": 137.8,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_WoundedCrown_GTY_F",
+      "level": 4,
+      "opening_mm": 135.8,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_WoundedCrown_GTY_M",
+      "level": 0,
+      "opening_mm": 148.2,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_WoundedCrown_GTY_M",
+      "level": 1,
+      "opening_mm": 147.8,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_WoundedCrown_GTY_M",
+      "level": 2,
+      "opening_mm": 147.7,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_WoundedCrown_GTY_M",
+      "level": 3,
+      "opening_mm": 148.2,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_WoundedCrown_GTY_M",
+      "level": 4,
+      "opening_mm": 146.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_WoundedCrown_HFL_F",
+      "level": 0,
+      "opening_mm": 148.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_WoundedCrown_HFL_F",
+      "level": 1,
+      "opening_mm": 148.3,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_WoundedCrown_HFL_F",
+      "level": 2,
+      "opening_mm": 148.3,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_WoundedCrown_HFL_F",
+      "level": 3,
+      "opening_mm": 148.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_WoundedCrown_HFL_F",
+      "level": 4,
+      "opening_mm": 146.1,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_WoundedCrown_HFL_M",
+      "level": 0,
+      "opening_mm": 178.1,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_WoundedCrown_HFL_M",
+      "level": 1,
+      "opening_mm": 178.1,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_WoundedCrown_HFL_M",
+      "level": 2,
+      "opening_mm": 178.1,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_WoundedCrown_HFL_M",
+      "level": 3,
+      "opening_mm": 178.2,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_WoundedCrown_HFL_M",
+      "level": 4,
+      "opening_mm": 175.3,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_WoundedCrown_HUM_F",
+      "level": 0,
+      "opening_mm": 137.7,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_WoundedCrown_HUM_F",
+      "level": 1,
+      "opening_mm": 137.4,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_WoundedCrown_HUM_F",
+      "level": 2,
+      "opening_mm": 137.4,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_WoundedCrown_HUM_F",
+      "level": 3,
+      "opening_mm": 137.8,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_WoundedCrown_HUM_F",
+      "level": 4,
+      "opening_mm": 135.8,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_WoundedCrown_HUM_FS",
+      "level": 0,
+      "opening_mm": 173.0,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_WoundedCrown_HUM_FS",
+      "level": 1,
+      "opening_mm": 172.6,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_WoundedCrown_HUM_FS",
+      "level": 2,
+      "opening_mm": 172.6,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_WoundedCrown_HUM_FS",
+      "level": 3,
+      "opening_mm": 173.1,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_WoundedCrown_HUM_FS",
+      "level": 4,
+      "opening_mm": 170.5,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_WoundedCrown_HUM_M",
+      "level": 0,
+      "opening_mm": 168.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_WoundedCrown_HUM_M",
+      "level": 1,
+      "opening_mm": 167.7,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_WoundedCrown_HUM_M",
+      "level": 2,
+      "opening_mm": 167.7,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_WoundedCrown_HUM_M",
+      "level": 3,
+      "opening_mm": 168.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_WoundedCrown_HUM_M",
+      "level": 4,
+      "opening_mm": 165.6,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_WoundedCrown_HUM_MS",
+      "level": 0,
+      "opening_mm": 210.1,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_WoundedCrown_HUM_MS",
+      "level": 1,
+      "opening_mm": 209.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_WoundedCrown_HUM_MS",
+      "level": 2,
+      "opening_mm": 209.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_WoundedCrown_HUM_MS",
+      "level": 3,
+      "opening_mm": 210.2,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_WoundedCrown_HUM_MS",
+      "level": 4,
+      "opening_mm": 206.9,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_ThornGuard_DGB_F",
+      "level": 0,
+      "opening_mm": 202.9,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_ThornGuard_DGB_F",
+      "level": 1,
+      "opening_mm": 202.6,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_ThornGuard_DGB_F",
+      "level": 2,
+      "opening_mm": 202.6,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_ThornGuard_DGB_F",
+      "level": 3,
+      "opening_mm": 203.0,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_ThornGuard_DGB_F",
+      "level": 4,
+      "opening_mm": 199.8,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_ThornGuard_DGB_M",
+      "level": 0,
+      "opening_mm": 275.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_ThornGuard_DGB_M",
+      "level": 1,
+      "opening_mm": 275.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_ThornGuard_DGB_M",
+      "level": 2,
+      "opening_mm": 275.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_ThornGuard_DGB_M",
+      "level": 3,
+      "opening_mm": 276.0,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_ThornGuard_DGB_M",
+      "level": 4,
+      "opening_mm": 271.2,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_ThornGuard_DWR_F",
+      "level": 0,
+      "opening_mm": 154.1,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_ThornGuard_DWR_F",
+      "level": 1,
+      "opening_mm": 153.8,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_ThornGuard_DWR_F",
+      "level": 2,
+      "opening_mm": 153.8,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_ThornGuard_DWR_F",
+      "level": 3,
+      "opening_mm": 154.1,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_ThornGuard_DWR_F",
+      "level": 4,
+      "opening_mm": 151.8,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_ThornGuard_DWR_M",
+      "level": 0,
+      "opening_mm": 221.0,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_ThornGuard_DWR_M",
+      "level": 1,
+      "opening_mm": 220.9,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_ThornGuard_DWR_M",
+      "level": 2,
+      "opening_mm": 220.9,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_ThornGuard_DWR_M",
+      "level": 3,
+      "opening_mm": 221.1,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_ThornGuard_DWR_M",
+      "level": 4,
+      "opening_mm": 217.4,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_ThornGuard_GNO_F",
+      "level": 0,
+      "opening_mm": 138.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_ThornGuard_GNO_F",
+      "level": 1,
+      "opening_mm": 138.3,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_ThornGuard_GNO_F",
+      "level": 2,
+      "opening_mm": 138.3,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_ThornGuard_GNO_F",
+      "level": 3,
+      "opening_mm": 138.6,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_ThornGuard_GNO_F",
+      "level": 4,
+      "opening_mm": 136.3,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_ThornGuard_GNO_M",
+      "level": 0,
+      "opening_mm": 144.3,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_ThornGuard_GNO_M",
+      "level": 1,
+      "opening_mm": 144.1,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_ThornGuard_GNO_M",
+      "level": 2,
+      "opening_mm": 144.1,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_ThornGuard_GNO_M",
+      "level": 3,
+      "opening_mm": 144.3,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_ThornGuard_GNO_M",
+      "level": 4,
+      "opening_mm": 142.1,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_ThornGuard_GTY_F",
+      "level": 0,
+      "opening_mm": 137.7,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_ThornGuard_GTY_F",
+      "level": 1,
+      "opening_mm": 137.4,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_ThornGuard_GTY_F",
+      "level": 2,
+      "opening_mm": 137.4,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_ThornGuard_GTY_F",
+      "level": 3,
+      "opening_mm": 137.8,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_ThornGuard_GTY_F",
+      "level": 4,
+      "opening_mm": 135.8,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_ThornGuard_GTY_M",
+      "level": 0,
+      "opening_mm": 148.2,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_ThornGuard_GTY_M",
+      "level": 1,
+      "opening_mm": 147.8,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_ThornGuard_GTY_M",
+      "level": 2,
+      "opening_mm": 147.7,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_ThornGuard_GTY_M",
+      "level": 3,
+      "opening_mm": 148.2,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_ThornGuard_GTY_M",
+      "level": 4,
+      "opening_mm": 146.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_ThornGuard_HFL_F",
+      "level": 0,
+      "opening_mm": 148.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_ThornGuard_HFL_F",
+      "level": 1,
+      "opening_mm": 148.3,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_ThornGuard_HFL_F",
+      "level": 2,
+      "opening_mm": 148.3,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_ThornGuard_HFL_F",
+      "level": 3,
+      "opening_mm": 148.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_ThornGuard_HFL_F",
+      "level": 4,
+      "opening_mm": 146.1,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_ThornGuard_HFL_M",
+      "level": 0,
+      "opening_mm": 178.1,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_ThornGuard_HFL_M",
+      "level": 1,
+      "opening_mm": 178.1,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_ThornGuard_HFL_M",
+      "level": 2,
+      "opening_mm": 178.1,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_ThornGuard_HFL_M",
+      "level": 3,
+      "opening_mm": 178.2,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_ThornGuard_HFL_M",
+      "level": 4,
+      "opening_mm": 175.3,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_ThornGuard_HUM_F",
+      "level": 0,
+      "opening_mm": 137.7,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_ThornGuard_HUM_F",
+      "level": 1,
+      "opening_mm": 137.4,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_ThornGuard_HUM_F",
+      "level": 2,
+      "opening_mm": 137.4,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_ThornGuard_HUM_F",
+      "level": 3,
+      "opening_mm": 137.8,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_ThornGuard_HUM_F",
+      "level": 4,
+      "opening_mm": 135.8,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_ThornGuard_HUM_FS",
+      "level": 0,
+      "opening_mm": 173.0,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_ThornGuard_HUM_FS",
+      "level": 1,
+      "opening_mm": 172.6,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_ThornGuard_HUM_FS",
+      "level": 2,
+      "opening_mm": 172.6,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_ThornGuard_HUM_FS",
+      "level": 3,
+      "opening_mm": 173.1,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_ThornGuard_HUM_FS",
+      "level": 4,
+      "opening_mm": 170.5,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_ThornGuard_HUM_M",
+      "level": 0,
+      "opening_mm": 168.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_ThornGuard_HUM_M",
+      "level": 1,
+      "opening_mm": 167.7,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_ThornGuard_HUM_M",
+      "level": 2,
+      "opening_mm": 167.7,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_ThornGuard_HUM_M",
+      "level": 3,
+      "opening_mm": 168.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_ThornGuard_HUM_M",
+      "level": 4,
+      "opening_mm": 165.6,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_ThornGuard_HUM_MS",
+      "level": 0,
+      "opening_mm": 210.1,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_ThornGuard_HUM_MS",
+      "level": 1,
+      "opening_mm": 209.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_ThornGuard_HUM_MS",
+      "level": 2,
+      "opening_mm": 209.8,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_ThornGuard_HUM_MS",
+      "level": 3,
+      "opening_mm": 210.2,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_ThornGuard_HUM_MS",
+      "level": 4,
+      "opening_mm": 206.9,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_TatteredNoble_DGB_F",
+      "level": 0,
+      "opening_mm": 220.9,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_TatteredNoble_DGB_F",
+      "level": 1,
+      "opening_mm": 220.9,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_TatteredNoble_DGB_F",
+      "level": 2,
+      "opening_mm": 220.9,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_TatteredNoble_DGB_F",
+      "level": 3,
+      "opening_mm": 220.1,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_TatteredNoble_DGB_F",
+      "level": 4,
+      "opening_mm": 214.0,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_TatteredNoble_DGB_M",
+      "level": 0,
+      "opening_mm": 295.2,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_TatteredNoble_DGB_M",
+      "level": 1,
+      "opening_mm": 295.2,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_TatteredNoble_DGB_M",
+      "level": 2,
+      "opening_mm": 295.2,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_TatteredNoble_DGB_M",
+      "level": 3,
+      "opening_mm": 294.2,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_TatteredNoble_DGB_M",
+      "level": 4,
+      "opening_mm": 286.4,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_TatteredNoble_DWR_F",
+      "level": 0,
+      "opening_mm": 168.6,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_TatteredNoble_DWR_F",
+      "level": 1,
+      "opening_mm": 168.6,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_TatteredNoble_DWR_F",
+      "level": 2,
+      "opening_mm": 168.6,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_TatteredNoble_DWR_F",
+      "level": 3,
+      "opening_mm": 168.0,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_TatteredNoble_DWR_F",
+      "level": 4,
+      "opening_mm": 163.3,
+      "rim_mm": 3.6
+    },
+    {
+      "name": "FK_TatteredNoble_DWR_M",
+      "level": 0,
+      "opening_mm": 237.5,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_TatteredNoble_DWR_M",
+      "level": 1,
+      "opening_mm": 237.5,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_TatteredNoble_DWR_M",
+      "level": 2,
+      "opening_mm": 237.5,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_TatteredNoble_DWR_M",
+      "level": 3,
+      "opening_mm": 236.7,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_TatteredNoble_DWR_M",
+      "level": 4,
+      "opening_mm": 230.4,
+      "rim_mm": 4.04
+    },
+    {
+      "name": "FK_TatteredNoble_GNO_F",
+      "level": 0,
+      "opening_mm": 150.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_TatteredNoble_GNO_F",
+      "level": 1,
+      "opening_mm": 150.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_TatteredNoble_GNO_F",
+      "level": 2,
+      "opening_mm": 150.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_TatteredNoble_GNO_F",
+      "level": 3,
+      "opening_mm": 149.9,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_TatteredNoble_GNO_F",
+      "level": 4,
+      "opening_mm": 145.8,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_TatteredNoble_GNO_M",
+      "level": 0,
+      "opening_mm": 157.8,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_TatteredNoble_GNO_M",
+      "level": 1,
+      "opening_mm": 157.8,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_TatteredNoble_GNO_M",
+      "level": 2,
+      "opening_mm": 157.8,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_TatteredNoble_GNO_M",
+      "level": 3,
+      "opening_mm": 157.3,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_TatteredNoble_GNO_M",
+      "level": 4,
+      "opening_mm": 152.9,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_TatteredNoble_GTY_F",
+      "level": 0,
+      "opening_mm": 152.5,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_TatteredNoble_GTY_F",
+      "level": 1,
+      "opening_mm": 152.5,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_TatteredNoble_GTY_F",
+      "level": 2,
+      "opening_mm": 152.5,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_TatteredNoble_GTY_F",
+      "level": 3,
+      "opening_mm": 151.9,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_TatteredNoble_GTY_F",
+      "level": 4,
+      "opening_mm": 147.6,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_TatteredNoble_GTY_M",
+      "level": 0,
+      "opening_mm": 165.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_TatteredNoble_GTY_M",
+      "level": 1,
+      "opening_mm": 165.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_TatteredNoble_GTY_M",
+      "level": 2,
+      "opening_mm": 165.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_TatteredNoble_GTY_M",
+      "level": 3,
+      "opening_mm": 164.5,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_TatteredNoble_GTY_M",
+      "level": 4,
+      "opening_mm": 159.7,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_TatteredNoble_HFL_F",
+      "level": 0,
+      "opening_mm": 160.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_TatteredNoble_HFL_F",
+      "level": 1,
+      "opening_mm": 160.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_TatteredNoble_HFL_F",
+      "level": 2,
+      "opening_mm": 160.5,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_TatteredNoble_HFL_F",
+      "level": 3,
+      "opening_mm": 159.9,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_TatteredNoble_HFL_F",
+      "level": 4,
+      "opening_mm": 155.6,
+      "rim_mm": 2.95
+    },
+    {
+      "name": "FK_TatteredNoble_HFL_M",
+      "level": 0,
+      "opening_mm": 191.8,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_TatteredNoble_HFL_M",
+      "level": 1,
+      "opening_mm": 191.8,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_TatteredNoble_HFL_M",
+      "level": 2,
+      "opening_mm": 191.8,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_TatteredNoble_HFL_M",
+      "level": 3,
+      "opening_mm": 191.2,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_TatteredNoble_HFL_M",
+      "level": 4,
+      "opening_mm": 186.0,
+      "rim_mm": 3.35
+    },
+    {
+      "name": "FK_TatteredNoble_HUM_F",
+      "level": 0,
+      "opening_mm": 152.5,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_TatteredNoble_HUM_F",
+      "level": 1,
+      "opening_mm": 152.5,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_TatteredNoble_HUM_F",
+      "level": 2,
+      "opening_mm": 152.5,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_TatteredNoble_HUM_F",
+      "level": 3,
+      "opening_mm": 151.9,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_TatteredNoble_HUM_F",
+      "level": 4,
+      "opening_mm": 147.6,
+      "rim_mm": 3.67
+    },
+    {
+      "name": "FK_TatteredNoble_HUM_FS",
+      "level": 0,
+      "opening_mm": 190.9,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_TatteredNoble_HUM_FS",
+      "level": 1,
+      "opening_mm": 190.9,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_TatteredNoble_HUM_FS",
+      "level": 2,
+      "opening_mm": 190.9,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_TatteredNoble_HUM_FS",
+      "level": 3,
+      "opening_mm": 190.2,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_TatteredNoble_HUM_FS",
+      "level": 4,
+      "opening_mm": 184.8,
+      "rim_mm": 4.44
+    },
+    {
+      "name": "FK_TatteredNoble_HUM_M",
+      "level": 0,
+      "opening_mm": 185.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_TatteredNoble_HUM_M",
+      "level": 1,
+      "opening_mm": 185.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_TatteredNoble_HUM_M",
+      "level": 2,
+      "opening_mm": 185.1,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_TatteredNoble_HUM_M",
+      "level": 3,
+      "opening_mm": 184.5,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_TatteredNoble_HUM_M",
+      "level": 4,
+      "opening_mm": 179.2,
+      "rim_mm": 4.23
+    },
+    {
+      "name": "FK_TatteredNoble_HUM_MS",
+      "level": 0,
+      "opening_mm": 229.2,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_TatteredNoble_HUM_MS",
+      "level": 1,
+      "opening_mm": 229.2,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_TatteredNoble_HUM_MS",
+      "level": 2,
+      "opening_mm": 229.2,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_TatteredNoble_HUM_MS",
+      "level": 3,
+      "opening_mm": 228.4,
+      "rim_mm": 4.72
+    },
+    {
+      "name": "FK_TatteredNoble_HUM_MS",
+      "level": 4,
+      "opening_mm": 222.0,
+      "rim_mm": 4.72
+    }
+  ],
+  "comparison": {
+    "Ferryman": {
+      "median_difference_percent": [
+        -18.8,
+        -14.0,
+        -39.0
+      ],
+      "before_mm": [
+        [
+          271.4,
+          386.8,
+          243.6
+        ],
+        [
+          298.7,
+          481.8,
+          283.2
+        ],
+        [
+          228.8,
+          368.5,
+          200.4
+        ],
+        [
+          297.8,
+          462.0,
+          283.4
+        ],
+        [
+          180.4,
+          278.6,
+          158.0
+        ],
+        [
+          218.6,
+          291.8,
+          190.4
+        ],
+        [
+          220.5,
+          294.0,
+          184.0
+        ],
+        [
+          258.3,
+          286.1,
+          172.0
+        ],
+        [
+          180.4,
+          307.1,
+          166.7
+        ],
+        [
+          218.6,
+          345.7,
+          199.2
+        ],
+        [
+          220.5,
+          297.2,
+          176.9
+        ],
+        [
+          271.4,
+          366.4,
+          216.5
+        ],
+        [
+          258.4,
+          336.8,
+          205.7
+        ],
+        [
+          298.7,
+          433.3,
+          266.2
+        ]
+      ],
+      "after_mm": [
+        [
+          240.7,
+          318.5,
+          151.8
+        ],
+        [
+          310.0,
+          423.1,
+          184.4
+        ],
+        [
+          175.9,
+          331.6,
+          135.8
+        ],
+        [
+          252.5,
+          426.5,
+          197.7
+        ],
+        [
+          165.3,
+          249.1,
+          94.2
+        ],
+        [
+          170.0,
+          248.8,
+          111.1
+        ],
+        [
+          167.8,
+          236.9,
+          93.4
+        ],
+        [
+          182.8,
+          237.3,
+          93.3
+        ],
+        [
+          174.4,
+          275.6,
+          97.1
+        ],
+        [
+          204.4,
+          296.4,
+          126.5
+        ],
+        [
+          166.5,
+          245.1,
+          95.8
+        ],
+        [
+          207.7,
+          318.1,
+          138.4
+        ],
+        [
+          204.0,
+          287.0,
+          120.2
+        ],
+        [
+          249.3,
+          373.9,
+          173.2
+        ]
+      ]
+    },
+    "Murmur": {
+      "median_difference_percent": [
+        -22.5,
+        -12.8,
+        -45.9
+      ],
+      "before_mm": [
+        [
+          289.7,
+          401.3,
+          282.9
+        ],
+        [
+          317.8,
+          496.9,
+          327.6
+        ],
+        [
+          243.2,
+          379.9,
+          227.4
+        ],
+        [
+          311.4,
+          474.6,
+          320.0
+        ],
+        [
+          192.6,
+          288.1,
+          184.5
+        ],
+        [
+          231.6,
+          302.7,
+          215.7
+        ],
+        [
+          230.3,
+          306.1,
+          212.2
+        ],
+        [
+          275.9,
+          300.2,
+          201.6
+        ],
+        [
+          192.6,
+          316.5,
+          194.5
+        ],
+        [
+          231.6,
+          356.4,
+          225.5
+        ],
+        [
+          230.3,
+          309.3,
+          204.1
+        ],
+        [
+          289.7,
+          381.0,
+          252.2
+        ],
+        [
+          275.9,
+          350.7,
+          239.6
+        ],
+        [
+          317.8,
+          448.6,
+          307.9
+        ]
+      ],
+      "after_mm": [
+        [
+          243.3,
+          335.4,
+          155.8
+        ],
+        [
+          321.2,
+          443.9,
+          188.2
+        ],
+        [
+          183.0,
+          340.7,
+          138.7
+        ],
+        [
+          256.8,
+          437.6,
+          201.2
+        ],
+        [
+          167.0,
+          256.6,
+          97.6
+        ],
+        [
+          173.8,
+          263.5,
+          114.4
+        ],
+        [
+          171.4,
+          248.9,
+          96.5
+        ],
+        [
+          186.3,
+          250.7,
+          97.2
+        ],
+        [
+          241.5,
+          282.6,
+          100.4
+        ],
+        [
+          208.0,
+          311.4,
+          129.7
+        ],
+        [
+          170.6,
+          255.6,
+          98.7
+        ],
+        [
+          212.6,
+          328.5,
+          142.9
+        ],
+        [
+          207.0,
+          303.9,
+          124.0
+        ],
+        [
+          253.2,
+          393.6,
+          177.0
+        ]
+      ]
+    },
+    "Ranks": {
+      "median_difference_percent": [
+        -27.0,
+        -12.2,
+        -39.1
+      ],
+      "before_mm": [
+        [
+          274.1,
+          373.6,
+          279.0
+        ],
+        [
+          301.2,
+          467.9,
+          328.7
+        ],
+        [
+          230.6,
+          357.8,
+          228.0
+        ],
+        [
+          297.8,
+          450.0,
+          317.5
+        ],
+        [
+          182.2,
+          269.9,
+          181.5
+        ],
+        [
+          219.9,
+          281.9,
+          214.7
+        ],
+        [
+          211.5,
+          283.3,
+          210.9
+        ],
+        [
+          261.0,
+          274.1,
+          201.8
+        ],
+        [
+          298.8,
+          298.4,
+          191.0
+        ],
+        [
+          219.9,
+          335.8,
+          224.0
+        ],
+        [
+          211.5,
+          286.5,
+          203.3
+        ],
+        [
+          274.1,
+          353.3,
+          250.1
+        ],
+        [
+          261.0,
+          324.4,
+          237.6
+        ],
+        [
+          301.2,
+          419.3,
+          309.6
+        ]
+      ],
+      "after_mm": [
+        [
+          223.6,
+          312.6,
+          172.2
+        ],
+        [
+          296.4,
+          421.7,
+          206.4
+        ],
+        [
+          168.3,
+          321.2,
+          153.1
+        ],
+        [
+          239.1,
+          416.0,
+          217.2
+        ],
+        [
+          152.8,
+          240.8,
+          108.9
+        ],
+        [
+          159.1,
+          247.2,
+          127.1
+        ],
+        [
+          154.5,
+          228.9,
+          110.6
+        ],
+        [
+          167.3,
+          228.2,
+          113.0
+        ],
+        [
+          162.6,
+          266.8,
+          111.4
+        ],
+        [
+          193.2,
+          295.2,
+          142.2
+        ],
+        [
+          154.2,
+          235.1,
+          113.1
+        ],
+        [
+          192.8,
+          305.0,
+          159.1
+        ],
+        [
+          187.7,
+          282.4,
+          140.0
+        ],
+        [
+          231.8,
+          371.0,
+          195.0
+        ]
+      ]
+    },
+    "Coppicer": {
+      "median_difference_percent": [
+        -21.2,
+        -12.6,
+        -37.3
+      ],
+      "before_mm": [
+        [
+          242.9,
+          408.2,
+          234.7
+        ],
+        [
+          268.1,
+          503.9,
+          268.8
+        ],
+        [
+          205.5,
+          385.3,
+          197.3
+        ],
+        [
+          270.3,
+          481.2,
+          277.6
+        ],
+        [
+          161.5,
+          292.7,
+          151.4
+        ],
+        [
+          196.7,
+          307.3,
+          183.8
+        ],
+        [
+          220.2,
+          311.8,
+          177.3
+        ],
+        [
+          231.2,
+          306.5,
+          167.0
+        ],
+        [
+          161.5,
+          321.3,
+          159.7
+        ],
+        [
+          196.7,
+          361.7,
+          192.1
+        ],
+        [
+          220.2,
+          315.2,
+          170.5
+        ],
+        [
+          243.0,
+          387.9,
+          209.1
+        ],
+        [
+          231.3,
+          356.4,
+          198.7
+        ],
+        [
+          268.2,
+          455.2,
+          252.7
+        ]
+      ],
+      "after_mm": [
+        [
+          209.1,
+          340.9,
+          149.6
+        ],
+        [
+          281.7,
+          451.5,
+          182.5
+        ],
+        [
+          157.8,
+          344.1,
+          134.9
+        ],
+        [
+          226.3,
+          441.7,
+          196.4
+        ],
+        [
+          143.0,
+          259.5,
+          93.3
+        ],
+        [
+          148.5,
+          268.4,
+          110.3
+        ],
+        [
+          142.7,
+          252.4,
+          92.4
+        ],
+        [
+          153.7,
+          255.2,
+          91.3
+        ],
+        [
+          152.8,
+          285.5,
+          96.4
+        ],
+        [
+          182.6,
+          316.4,
+          125.4
+        ],
+        [
+          142.5,
+          258.5,
+          94.8
+        ],
+        [
+          178.7,
+          333.2,
+          136.7
+        ],
+        [
+          173.9,
+          309.4,
+          118.8
+        ],
+        [
+          216.6,
+          400.8,
+          171.1
+        ]
+      ]
+    },
+    "Watch": {
+      "median_difference_percent": [
+        -20.8,
+        -12.3,
+        -41.5
+      ],
+      "before_mm": [
+        [
+          270.1,
+          389.7,
+          252.9
+        ],
+        [
+          297.1,
+          484.7,
+          294.7
+        ],
+        [
+          227.6,
+          370.3,
+          204.1
+        ],
+        [
+          295.3,
+          464.1,
+          289.4
+        ],
+        [
+          179.5,
+          280.3,
+          165.3
+        ],
+        [
+          217.3,
+          294.1,
+          193.2
+        ],
+        [
+          218.7,
+          296.4,
+          189.1
+        ],
+        [
+          257.2,
+          289.1,
+          178.2
+        ],
+        [
+          179.6,
+          308.8,
+          174.6
+        ],
+        [
+          217.3,
+          348.0,
+          202.2
+        ],
+        [
+          218.7,
+          299.8,
+          181.7
+        ],
+        [
+          270.2,
+          369.3,
+          224.6
+        ],
+        [
+          257.2,
+          339.7,
+          213.3
+        ],
+        [
+          297.2,
+          436.3,
+          276.6
+        ]
+      ],
+      "after_mm": [
+        [
+          234.0,
+          327.8,
+          151.0
+        ],
+        [
+          303.9,
+          435.7,
+          183.1
+        ],
+        [
+          172.0,
+          334.4,
+          134.8
+        ],
+        [
+          246.8,
+          430.4,
+          196.8
+        ],
+        [
+          160.8,
+          251.5,
+          94.5
+        ],
+        [
+          165.4,
+          257.6,
+          110.8
+        ],
+        [
+          162.6,
+          242.8,
+          92.5
+        ],
+        [
+          176.5,
+          243.3,
+          92.7
+        ],
+        [
+          170.0,
+          277.7,
+          97.3
+        ],
+        [
+          199.7,
+          305.8,
+          126.0
+        ],
+        [
+          161.5,
+          250.4,
+          94.6
+        ],
+        [
+          201.5,
+          321.6,
+          138.2
+        ],
+        [
+          197.5,
+          296.7,
+          119.4
+        ],
+        [
+          242.4,
+          385.6,
+          171.8
+        ]
+      ]
+    }
+  },
+  "columns": [
+    "neck width at 1.005",
+    "torso depth at 0.545",
+    "geometric mean of sleeve diameters at 0.324"
+  ],
+  "bodies": [
+    "DGB_F",
+    "DGB_M",
+    "DWR_F",
+    "DWR_M",
+    "GNO_F",
+    "GNO_M",
+    "GTY_F",
+    "GTY_M",
+    "HFL_F",
+    "HFL_M",
+    "HUM_F",
+    "HUM_FS",
+    "HUM_M",
+    "HUM_MS"
+  ]
+}

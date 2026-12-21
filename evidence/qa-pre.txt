@@ -1,0 +1,68 @@
+QA ready 1 race Elf_HighElf
+QA initial native=Wayfarer/1 loaded=Wayfarer/1 hexes= effects=8 actions=8 misses=0 assigned=true projections=0 mana=0.0 [annex dismiss douse hand lash off procession rain]
+PARTY 0.0m FK_AURA_a85e35baae65,FK_ASSIGNED
+QA fixture native=Wayfarer/1 loaded=Wayfarer/1 hexes= effects=8 actions=8 misses=0 assigned=true projections=0 mana=0.0 [annex dismiss douse hand lash off procession rain]
+PARTY 0.0m FK_AURA_a85e35baae65,FK_ASSIGNED
+QA fixture native=Wayfarer/1 loaded=Wayfarer/3 hexes=evil effects=10 actions=9 misses=0 assigned=true projections=0 mana=0.0 [annex dismiss evil hand lamp lash lights off procession]
+PARTY 0.0m FK_AURA_a85e35baae65,FK_ASSIGNED,FK_RESERVE
+QA fixture native=Wayfarer/1 loaded=Wayfarer/9 hexes=evil,heal,ward effects=16 actions=18 misses=0 assigned=true projections=0 mana=0.0 [annex boots border dismiss evil hand heal helm lash mend off procession regal spear spear sprint valet ward]
+PARTY 0.0m FK_ASSIGNED,FK_RESERVE,FK_AURA_72b7916178cb
+QA fixture native=Wayfarer/1 loaded=Wayfarer/12 hexes=evil,heal,ward,castle effects=19 actions=21 misses=0 assigned=true projections=0 mana=0.0 [annex boots border castle dismiss earth evil feast groom hand heal helm lash off procession regal spear spear sprint stride ward]
+PARTY 0.0m FK_ASSIGNED,FK_RESERVE,FK_AURA_02c4fe3f4d04
+QA fixture native=Wayfarer/1 loaded=Wayfarer/20 hexes=evil,heal,ward,castle,slumber,mien effects=24 actions=27 misses=0 assigned=true projections=0 mana=0.0 [annex boots border brooch castle collar collar dismiss earth evil eye feast hand heal helm hound lash mien mindlink off page procession regal slumber sprint war ward]
+PARTY 0.0m FK_ASSIGNED,FK_RESERVE,FK_AURA_e8a5bc357e38
+QA fixture native=Wayfarer/1 loaded=Enthraller/1 hexes= effects=8 actions=8 misses=0 assigned=true projections=0 mana=0.0 [charm dismiss douse hand lash off procession rain]
+PARTY 0.0m FK_ASSIGNED,FK_AURA_89e6493f7669
+QA fixture native=Wayfarer/1 loaded=Enthraller/3 hexes=evil effects=11 actions=10 misses=0 assigned=true projections=0 mana=0.0 [charm dismiss evil hand lamp lash lights mass off procession]
+PARTY 0.0m FK_ASSIGNED,FK_AURA_89e6493f7669,FK_RESERVE
+QA fixture native=Wayfarer/1 loaded=Enthraller/9 hexes=evil,heal,ward effects=14 actions=13 misses=0 assigned=true projections=0 mana=0.0 [charm dismiss evil hand heal lash mass mend off procession regal valet ward]
+PARTY 0.0m FK_ASSIGNED,FK_RESERVE,FK_AURA_7aa380351877
+QA fixture native=Wayfarer/1 loaded=Enthraller/12 hexes=evil,heal,ward,castle effects=16 actions=15 misses=0 assigned=true projections=0 mana=0.0 [castle charm dismiss evil feast groom hand heal lash mass off procession regal stride ward]
+PARTY 0.0m FK_ASSIGNED,FK_RESERVE,FK_AURA_d0c58bc2a902
+QA fixture native=Wayfarer/1 loaded=Enthraller/20 hexes=evil,heal,ward,castle,slumber,mien effects=18 actions=17 misses=0 assigned=true projections=0 mana=0.0 [castle charm dismiss evil feast hand heal lash mass mien mindlink off page procession regal slumber ward]
+PARTY 0.0m FK_ASSIGNED,FK_RESERVE,FK_AURA_cda3e0147688
+QA fixture native=Wayfarer/1 loaded=Ruler/1 hexes= effects=7 actions=9 misses=0 assigned=true projections=0 mana=0.0 [annex dismiss douse glory hand lash procession rain rally]
+PARTY 0.0m FK_ASSIGNED
+QA fixture native=Wayfarer/1 loaded=Ruler/3 hexes=evil effects=10 actions=12 misses=0 assigned=true projections=0 mana=0.0 [annex dismiss evil glory hand lamp lash lights procession rally spear spear]
+PARTY 0.0m FK_ASSIGNED,FK_RESERVE
+QA fixture native=Wayfarer/1 loaded=Ruler/9 hexes=evil,heal,ward effects=15 actions=19 misses=0 assigned=true projections=0 mana=0.0 [annex boots border dismiss evil glory hand heal helm lash mend procession rally regal spear spear sprint valet ward]
+PARTY 0.0m FK_ASSIGNED,FK_RESERVE
+QA fixture native=Wayfarer/1 loaded=Ruler/12 hexes=evil,heal,ward,castle effects=18 actions=22 misses=0 assigned=true projections=0 mana=0.0 [annex boots border castle dismiss earth evil feast glory groom hand heal helm lash procession rally regal spear spear sprint stride ward]
+PARTY 0.0m FK_ASSIGNED,FK_RESERVE
+QA fixture native=Wayfarer/1 loaded=Ruler/20 hexes=evil,heal,ward,castle,slumber,mien effects=23 actions=28 misses=0 assigned=true projections=0 mana=0.0 [annex boots border brooch castle collar collar dismiss earth evil eye feast glory hand heal helm hound lash mien mindlink page procession rally regal slumber sprint war ward]
+PARTY 0.0m FK_ASSIGNED,FK_RESERVE
+QA fixture native=Wayfarer/1 loaded=May/1 hexes= effects=6 actions=6 misses=0 assigned=true projections=0 mana=0.0 [annex lash leshy mulch off speech]
+PARTY 0.0m FK_ASSIGNED,FK_AURA_a85e35baae65
+QA fixture native=Wayfarer/1 loaded=May/3 hexes= effects=9 actions=9 misses=0 assigned=true projections=0 mana=0.0 [annex lash leshy mulch off share spear spear speech]
+PARTY 0.0m FK_ASSIGNED,FK_AURA_a85e35baae65,FK_RESERVE
+QA fixture native=Wayfarer/1 loaded=May/9 hexes=heal,ward effects=14 actions=16 misses=0 assigned=true projections=0 mana=0.0 [annex boots border heal helm lash leshy mulch off regal share spear spear speech sprint ward]
+PARTY 0.0m FK_ASSIGNED,FK_RESERVE,FK_AURA_72b7916178cb
+QA fixture native=Wayfarer/1 loaded=May/12 hexes=heal,ward,castle effects=16 actions=18 misses=0 assigned=true projections=0 mana=0.0 [annex boots border castle earth heal helm lash leshy mulch off regal share spear spear speech sprint ward]
+PARTY 0.0m FK_ASSIGNED,FK_RESERVE,FK_AURA_02c4fe3f4d04
+QA fixture native=Wayfarer/1 loaded=May/20 hexes=heal,ward,castle,slumber,mien effects=21 actions=24 misses=0 assigned=true projections=0 mana=0.0 [annex boots border brooch castle collar collar earth eye heal helm hound lash leshy mien mulch off regal share slumber speech sprint war ward]
+PARTY 0.0m FK_ASSIGNED,FK_RESERVE,FK_AURA_e8a5bc357e38
+QA fixture native=Wayfarer/1 loaded=Warden/1 hexes= effects=5 actions=5 misses=0 assigned=true projections=0 mana=0.0 [annex lash off pass secure]
+PARTY 0.0m FK_ASSIGNED,FK_AURA_946319068f11
+QA fixture native=Wayfarer/1 loaded=Warden/3 hexes=evil effects=7 actions=6 misses=0 assigned=true projections=0 mana=0.0 [annex evil lash off pass secure]
+PARTY 0.0m FK_ASSIGNED,FK_AURA_946319068f11,FK_RESERVE
+QA fixture native=Wayfarer/1 loaded=Warden/9 hexes=evil effects=12 actions=14 misses=0 assigned=true projections=0 mana=0.0 [annex boots border evil helm lash off pass regal secure signet spear spear sprint]
+PARTY 0.0m FK_ASSIGNED,FK_RESERVE,FK_AURA_4659707fd0c1
+QA fixture native=Wayfarer/1 loaded=Warden/12 hexes=evil effects=14 actions=16 misses=0 assigned=true projections=0 mana=0.0 [annex boots border earth evil guards helm lash off pass regal secure signet spear spear sprint]
+PARTY 0.0m FK_ASSIGNED,FK_RESERVE,FK_AURA_4659707fd0c1
+QA fixture native=Wayfarer/1 loaded=Warden/20 hexes=evil,slumber effects=19 actions=22 misses=0 assigned=true projections=0 mana=0.0 [annex boots border brooch cell collar collar earth evil eye guards helm hound lash off pass regal secure signet slumber sprint war]
+PARTY 0.0m FK_ASSIGNED,FK_RESERVE,FK_AURA_307d8f0e77e8
+QA restored native=Wayfarer/1 loaded=Wayfarer/1 hexes= effects=8 actions=8 misses=0 assigned=true projections=0 mana=0.0 [annex dismiss douse hand lash off procession rain]
+PARTY 0.0m FK_ASSIGNED,FK_AURA_a85e35baae65
+QA sweep complete
+CAST Shout_FK_HoldCourt
+QA cast native=Wayfarer/1 loaded=Wayfarer/1 hexes= effects=8 actions=8 misses=0 assigned=true projections=0 mana=0.0 [annex dismiss douse hand lash off procession rain]
+PARTY 0.0m FK_ASSIGNED,FK_AURA_a85e35baae65
+Committed Wayfarer 1 free free 0
+ON OTHER FKB_staff_ea067fdf4d33 ally 1
+ON OTHER FKB_land_cc93891734f7 ally 1
+CAST Target_FKX_hand_14cd4188d3c9
+QA cast native=Wayfarer/1 loaded=Wayfarer/1 hexes= effects=8 actions=8 misses=0 assigned=true projections=0 mana=0.0 [annex dismiss hand lamp lash lights off procession]
+PARTY 0.0m FK_ASSIGNED,FK_AURA_89e6493f7669,FKU_hand
+Rank 1 · Enthraller · 0 hexes
+QA respec native=Enthraller/1 loaded=Enthraller/1 hexes= effects=8 actions=8 misses=0 assigned=true projections=0 mana=1.0 [charm dismiss douse hand lash off procession rain]
+PARTY 0.0m FKU_hand,FK_AURA_89e6493f7669,FK_ASSIGNED
