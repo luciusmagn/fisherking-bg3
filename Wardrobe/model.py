@@ -388,7 +388,7 @@ class Garment:
     if trim is not None:
         for v in ((.928,1) if self.full else (1,)):self.tube([at(i/32,v) for i in range(33)],.00265,trim)
         self.stitch(at,.963,36,linen if mat!=linen else brown,r=.00113)
-    if (long and not hasattr(self,'title') and self.path in ('Wayfarer','May')):
+    if (long and not hasattr(self,'title') and self.path in ('Wayfarer','May') and not getattr(self,'own_cut',False)):
         # A shirt turned up twice. The return disappears into the inside of
         # the sleeve at each end. The second turn rides higher at the outer
         # elbow, with a pair of shallow diagonal pulls across the fold.
@@ -431,6 +431,17 @@ class Garment:
     brooch(self,a,t,offset,gold)
     self.pin=(start,len(self.p))
  def decorate(self):
+    from Cuts import cuts
+    if paths[self.path] in cuts and not hasattr(self,'title'):
+        # A starter cut to its own concept sheet replaces the shared pattern.
+        self.own_cut=True
+        self.level=0 if self.full else self.lod+1
+        self.rate=[1,.72,.48,.33,.23][self.level]
+        self.points=lambda n,at,r,mat:self.tube([at(t) for t in np.linspace(0,1,n)],r,mat)
+        cuts[paths[self.path]](self)
+        self.panels=np.zeros(len(self.p),dtype='u1')
+        for start,end,kind in self.groups:self.panels[start:end]=kind
+        return
     p=self.path;b=self.b;pt=b.point;s=self.s
     def folds(a,v):return (.0045*sin(16*a+v*1.6)+.0027*sin(28*a-v))*max(.08,1-v)**.8
     for side in (-1,1):

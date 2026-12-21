@@ -5,6 +5,9 @@ from math import pi
 
 distances=(7.5,13.,25.,41.,0.)
 def proxy(garment,level):
+    if hasattr(garment,'drivers'):
+        from Drape import proxy as driven
+        return driven(garment,level)
     if hasattr(garment,'cloth_proxy'):return garment.cloth_proxy(level)
     p=garment.path
     body=garment.b
