@@ -307,6 +307,12 @@ def dress(field, spec, title, panel):
         colour, chosen = marks(design, np.clip(left + f.u * (right - left), 0, 1).astype(np.float64),
                                np.clip(bottom + f.v * (top - bottom), 0, 1).astype(np.float64))
         p.colour[:] = colour / 255
+        dyed = plan.get('dyed')
+        plain = np.asarray(chosen, np.float32) < .5
+        if dyed and (f.inside & plain).any():
+            # The printed ground takes the colour this outfit's cloth has. The figure keeps its own.
+            cloth = Fabric.rgb(Looks.look(title, '' if dyed[0] == 'Body' else dyed[0], dyed[1])['colour'])
+            p.colour[plain] *= cloth / np.maximum(np.median(p.colour[f.inside & plain], axis=0), 1e-3)
         Fabric.cloth(f, p, pitch=1.9, tooth=.05, streak=.08, relief=.12)
         raised = chosen.astype(np.float32)
         p.height += .30 * raised

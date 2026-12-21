@@ -254,7 +254,7 @@ OUTFITS = {
     'MayRevel': {
         ('*', 'willow'): dict(kind='pleated', colour='6f8a40', pleat=13.),
         ('Body', 'ivory'): dict(kind='pleated', colour='e6d19c', pleat=13.),
-        ('Body', 'linen'): dict(colour='e6dcc0', edge='gilt', binding='7f9440', band=9.),
+        ('Body', 'linen'): dict(colour='e9d8ae', edge='gilt', binding='7f9440', band=9.),
         ('Legs', 'ivory'): dict(colour='e0d3ae'),
         ('Boots', 'willow'): dict(kind='satin', colour='5f7f38', thread=GOLD),
     },
@@ -276,7 +276,11 @@ OUTFITS = {
 #   at       centre of the motif
 #   wide     width as a share of the area's width, or tall as a share of its height
 #   disc     take a round cut of the picture, for a motif dyed into the cloth
+#   dyed     an (item, swatch) whose colour the ground of a woven print takes
 PRINTS = {
+    'ranks': dict(dyed=('Body', 'red')),
+    'scarf': dict(dyed=('Body', 'rose')),
+    'WarCry': dict(dyed=('Body', 'red')),
     'Fordkeeper': dict(ground=('Body', 'blue'), art=[dict(file='kingfisher', at=(.5, .60), wide=.80, solid=True, mirror=True)]),
     'WoundedCrown': dict(ground=('Body', 'belt', 'big'), art=[dict(file='willow', at=(.5, .50), tall=.95)]),
     'LivingCourt': dict(ground=dict(kind='sheer', colour='62818b', thread=GOLD, edge='gilt', binding='d9d2c0', band=4.),
