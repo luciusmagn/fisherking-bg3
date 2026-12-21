@@ -14,6 +14,10 @@ Each entry gives a kind of material, its colour and a few options:
   flecks   stray fibre colours in wool
   stripes  bands woven along the cloth: where across it, how wide, what colour
   dye      dye channel of the ground, where it differs from the swatch's own
+  vine     colour of a fern scroll embroidered along the free edges
+  tones    the colours of the rods in wicker, and gap the dark between them
+  share    how much of its true size a panel takes on the sheet, for plain rods
+  ferns    fern scrolls worked here and there over the cloth: colour, pitch and size in mm
 """
 
 # Dye channel written to the mask map for each swatch, as in the shared textures.
@@ -81,6 +85,9 @@ NOBLE = {
 }
 
 STARTERS = ('Ferryman', 'Murmur', 'Ranks', 'Coppicer', 'Watch')
+# Outfits cut to their own concept sheet. Nothing on their sheets comes from
+# the shared swatches: beads, stitches and caps take each item's own colours.
+OWN = ('Hedgewalker',)
 BROWN_WOOL = dict(kind='wool', colour='4a3b31', thread='7d6a55', flecks=('7a6756', '2c2420'))
 
 # Per outfit: (item, swatch) or (item, swatch, 'big') -> changes.
@@ -165,12 +172,27 @@ OUTFITS = {
         ('*', 'gold'): dict(colour='c79a45'),
         ('Legs', 'brown'): BROWN_WOOL,
     },
-    # Moss felt blanket-stitched in yellow-green, hazel wicker over the shoulders.
+    # A cream shirt under moss felt blanket-stitched in yellow-green, an olive
+    # sash with yellowed tails, hazel wicker over the shoulders.
     'Hedgewalker': {
-        ('*', 'willow'): dict(kind='wool', colour='5e6330', flecks=('7f8842', '333a1f'), edge='whip', binding='b4ab4a'),
-        ('*', 'gold'): dict(kind='wood', colour='8a6238'),
-        ('Legs', 'brown'): dict(kind='wool', colour='6a4a36', thread='8a6c52', flecks=('8a6b54', '3f2c20')),
+        ('*', 'willow'): dict(kind='wool', colour='474d26', flecks=('6f7a3a', '2b311a'), edge='whip', binding='a8a046', vine='b3a748'),
+        ('Body', 'linen'): dict(kind='homespun', colour='cbbf9f', thread='a3926f', edge='raw'),
+        ('Body', 'suede'): dict(kind='homespun', colour='63663f', thread='a39b4c', edge='raw'),
+        ('Body', 'ivory'): dict(kind='homespun', colour='72703a', thread='c9bf62', edge='raw'),
+        ('Body', 'brown'): dict(kind='wood', colour='87582f', share=.62),
+        ('Body', 'cord'): dict(kind='wood', colour='ad8450', share=.62),
+        ('Body', 'wine'): dict(kind='wood', colour='6a4126', share=.62),
+        ('Body', 'belt'): dict(kind='wicker', colour='87582f', tones=('87582f', 'ad8450', '6a4126', '7a4f2a'), gap='20150d'),
+        ('Body', 'orange'): dict(kind='leather', colour='6d4a30', thread='c8a877'),
+        ('Body', 'rose'): dict(kind='leaf', colour='6f8c3a'),
+        ('Body', 'petal'): dict(kind='linen', colour='efe6cf'),
+        ('Legs', 'brown'): dict(kind='wool', colour='644e3a', thread='8a6c52', flecks=('86705a', '3d2e22')),
+        ('Legs', 'red'): dict(kind='cord', colour='8c2f26'),
         ('Boots', 'suede'): dict(kind='leather', colour='6b4a33'),
+        ('Boots', 'brown'): dict(kind='leather', colour='7b5a38', thread='b4ab4a', vine='b9ad4c'),
+        ('Head', 'brown'): dict(kind='wood', colour='87582f'),
+        ('Head', 'cord'): dict(kind='wood', colour='ad8450'),
+        ('Head', 'rose'): dict(kind='leaf', colour='6f8c3a'),
     },
     # Faded blue gambeson in upright channels, a charcoal wool half-cape with
     # raw edges, brown waistcoat and bracers.
