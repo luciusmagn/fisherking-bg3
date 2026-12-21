@@ -38,17 +38,16 @@ def check(file):
     assert np.allclose(mesh.pos.max(axis=0),expected['high'],atol=.001),file
     assert np.allclose(mesh.pos.min(axis=0),expected['low'],atol=.001),file
     # Check where the triangles sit on the outfit's sheet in the converted
-    # asset. Counting them per sixteenth of the sheet tolerates vertex
-    # reordering. Half-precision UV coordinates in GR2 can carry a triangle
-    # that straddles a boundary into the neighbouring count.
-    def regions(rig):
+    # asset. Sorting the triangle centres tolerates vertex reordering, and
+    # the margin covers the half-precision UV coordinates in GR2.
+    def placed(rig):
         assert np.isfinite(rig.uv).all() and rig.uv.min()>=0 and rig.uv.max()<=1,file
-        centre=np.minimum((rig.uv[rig.faces].mean(axis=1)*4).astype(int),3)
-        return np.bincount(centre@[1,4],minlength=16)
+        return np.sort(rig.uv[rig.faces].astype(np.float64).mean(axis=1),axis=0)
     def agree(a,b):
-        return a.sum()==b.sum() and np.abs(a-b).sum()<=max(8,a.sum()//250)
-    region_counts=regions(mesh)
-    assert agree(region_counts,regions(Rig(cache/(file.stem+'.glb')))),file
+        return a.shape==b.shape and np.abs(a-b).max()<.0006
+    sheet=placed(mesh)
+    assert agree(sheet,placed(Rig(cache/(file.stem+'.glb')))),file
+    region_counts=np.bincount(np.minimum((sheet*4).astype(int),3)@[1,4],minlength=16)
     # Check the distance meshes too. Every level has different topology,
     # so compare each one with its own pre-conversion source.
     for level,(rig,index) in enumerate(zip(visuals,order)):
@@ -75,7 +74,7 @@ def check(file):
             assert .55*knee < rig.pos[rig.colors[:,1]==20,1].max() < .76*knee,(file,level)
             assert .49*knee < rig.pos[rig.colors[:,1]==0,1].min() < .76*knee,(file,level)
         assert rig.j.max()<len(rig.names) and np.allclose(rig.w.sum(axis=1),1,atol=.01),(file,level)
-        assert agree(regions(rig),regions(source)),(file,level)
+        assert agree(placed(rig),placed(source)),(file,level)
         for bound in (np.min,np.max):
             assert np.allclose(bound(rig.pos,axis=0),bound(source.pos,axis=0),atol=.001),(file,level)
     body=Rig(refs/(code+'.glb'))
@@ -142,7 +141,7 @@ if __name__=='__main__':
     report={'packageSha256':fingerprint.hex(),
             'checks':['GR2 import','model and mesh names','bone positions within 1 mm of the reference',
                       'index count','mesh bounds within 1 mm of the design','normalised skin weights',
-                      'sheet coordinates, triangle counts per sheet region, bounds and skin weights at all five levels',
+                      'sheet coordinates of every triangle, bounds and skin weights at all five levels',
                       'three cloth mappings regenerated from each upper garment',
                       'rigid head binding, independent left and right boots, boot cut height and no mixed-mask triangles at any distance'],
             'models':models}
