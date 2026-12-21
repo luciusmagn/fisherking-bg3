@@ -23,9 +23,11 @@ def get(name):
 for garment in ['Ferryman','Murmur','Watch','Coppicer','Ranks']:
     cloth=get(garment)
     data=cloth.data
-    # Find the dedicated embroidered thread patch on the starter swatch.
+    # Find the dedicated embroidered thread patch. The seal threads keep their
+    # place on the shared swatches, which sit at quarter size in the top left
+    # corner of the outfit's sheet.
     coords=[cloth.matrix_world@data.vertices[f.vertex_index].co for f,uv in zip(data.loops,data.uv_layers[0].data)
-            if 3.69<4*uv.uv.x<3.86 and .38<4*uv.uv.y<.51]
+            if 3.69<16*uv.uv.x<3.86 and .38<16*uv.uv.y-12<.51]
     if not coords:raise RuntimeError('Cannot find royal seal')
     center=sum(coords,Vector())/len(coords)
     shoot(garment+'-seal',center,Vector((-.58,1,.25)),.166)

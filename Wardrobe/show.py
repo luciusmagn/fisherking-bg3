@@ -39,30 +39,39 @@ if sets and not icon:
 scene.render.film_transparent=icon
 scene.render.resolution_x=512 if icon else 3200
 scene.render.resolution_y=512 if icon else 1120 if sets else 760
-m=bpy.data.materials.new('The five houses')
-m.use_nodes=True;nt=m.node_tree;link=nt.links.new
-shader=nt.nodes.get('Principled BSDF')
-def tex(name):
- t=nt.nodes.new('ShaderNodeTexImage');t.image=bpy.data.images.load(str(assets/(('FK_Noble_' if noble else 'FK_Regalia_' if line else 'FK_Court_')+name+'.png')))
- if name!='BM':t.image.colorspace_settings.name='Non-Color'
- return t
-link(tex('BM').outputs[0],shader.inputs[0])
-# Decode the packed channels of the game's normal map for the cloth preview.
-nm=tex('NM')
-ny=nt.nodes.new('ShaderNodeSeparateColor')
-link(nm.outputs[0],ny.inputs[0])
-xyz=nt.nodes.new('ShaderNodeCombineColor')
-link(nm.outputs[1],xyz.inputs[0])
-link(ny.outputs[1],xyz.inputs[1])
-xyz.inputs[2].default_value=1
-normal=nt.nodes.new('ShaderNodeNormalMap')
-normal.inputs['Strength'].default_value=.68
-link(xyz.outputs[0],normal.inputs['Color'])
-link(normal.outputs[0],shader.inputs['Normal'])
-sep=nt.nodes.new('ShaderNodeSeparateColor')
-link(tex('PM').outputs[0],sep.inputs[0])
-link(sep.outputs[0],shader.inputs['Metallic'])
-link(sep.outputs[1],shader.inputs['Roughness'])
+# Each outfit is painted on its own sheet. Wardrobe/Sheet.py writes the PNG maps.
+looms={}
+def loom(title):
+ if title in looms:return looms[title]
+ m=looms[title]=bpy.data.materials.new('Sheet of '+title)
+ m.use_nodes=True;nt=m.node_tree;link=nt.links.new
+ shader=nt.nodes.get('Principled BSDF')
+ def tex(name):
+  t=nt.nodes.new('ShaderNodeTexImage');t.image=bpy.data.images.load(str(assets/'sheets'/('FK_'+title+'_'+name+'.png')))
+  if name!='BM':t.image.colorspace_settings.name='Non-Color'
+  return t
+ link(tex('BM').outputs[0],shader.inputs[0])
+ # Decode the packed channels of the game's normal map for the cloth preview.
+ # Alpha holds the horizontal slope. Green holds the vertical slope with
+ # down positive, the opposite of what Blender expects.
+ nm=tex('NM')
+ ny=nt.nodes.new('ShaderNodeSeparateColor')
+ link(nm.outputs[0],ny.inputs[0])
+ up=nt.nodes.new('ShaderNodeMath');up.operation='SUBTRACT';up.inputs[0].default_value=1
+ link(ny.outputs[1],up.inputs[1])
+ xyz=nt.nodes.new('ShaderNodeCombineColor')
+ link(nm.outputs[1],xyz.inputs[0])
+ link(up.outputs[0],xyz.inputs[1])
+ xyz.inputs[2].default_value=1
+ normal=nt.nodes.new('ShaderNodeNormalMap')
+ normal.inputs['Strength'].default_value=1
+ link(xyz.outputs[0],normal.inputs['Color'])
+ link(normal.outputs[0],shader.inputs['Normal'])
+ sep=nt.nodes.new('ShaderNodeSeparateColor')
+ link(tex('PM').outputs[0],sep.inputs[0])
+ link(sep.outputs[0],shader.inputs['Metallic'])
+ link(sep.outputs[1],shader.inputs['Roughness'])
+ return m
 def point(o,target):
  o.rotation_euler=(Vector(target)-o.location).to_track_quat('-Z','Y').to_euler()
 def lamp(position,energy,size,color):
@@ -121,7 +130,7 @@ for i,(title,code) in enumerate(models):
         file=assets/'sketch'/file.name
     bpy.ops.import_scene.gltf(filepath=str(file))
     o,=[f for f in bpy.context.selected_objects if f.type=='MESH' and f.name.startswith('FK_')]
-    o.data.materials.clear();o.data.materials.append(m)
+    o.data.materials.clear();o.data.materials.append(loom(title))
     rig=o.parent
     for f in scene.objects:
         if f.type=='MESH' and not f.name.startswith('FK_'):f.hide_render=True
@@ -161,13 +170,15 @@ if not icon:
         point(camera,(0,0,1.365))
         scene.render.resolution_y=905
         if hasattr(scene.render,'use_backface_culling'):scene.render.use_backface_culling=True
-        transparent=nt.nodes.new('ShaderNodeBsdfTransparent')
-        back=nt.nodes.new('ShaderNodeNewGeometry')
-        mix=nt.nodes.new('ShaderNodeMixShader')
-        link(back.outputs['Backfacing'],mix.inputs[0])
-        link(shader.outputs[0],mix.inputs[1])
-        link(transparent.outputs[0],mix.inputs[2])
-        link(mix.outputs[0],nt.nodes.get('Material Output').inputs[0])
+        for m in looms.values():
+            nt=m.node_tree;link=nt.links.new
+            transparent=nt.nodes.new('ShaderNodeBsdfTransparent')
+            back=nt.nodes.new('ShaderNodeNewGeometry')
+            mix=nt.nodes.new('ShaderNodeMixShader')
+            link(back.outputs['Backfacing'],mix.inputs[0])
+            link(nt.nodes.get('Principled BSDF').outputs[0],mix.inputs[1])
+            link(transparent.outputs[0],mix.inputs[2])
+            link(mix.outputs[0],nt.nodes.get('Material Output').inputs[0])
     scene.render.resolution_percentage=49 if noble else 65
     if noble and '--rear' in sys.argv:prefix+='Rear'
     if noble and '--side' in sys.argv:prefix+='Side'
@@ -177,4 +188,6 @@ if not icon:
  scene.render.filepath=str(assets/((prefix+'-' if sets else '')+('back.png' if '--rear' in sys.argv else 'front.png')))
  bpy.ops.render.render(write_still=True)
  bpy.ops.file.pack_all()
- if '--rear' not in sys.argv and '--detail' not in sys.argv:bpy.ops.wm.save_as_mainfile(filepath=str(assets/(prefix+'s.blend' if sets else 'Court.blend')))
+ # Pass --stills to render without saving the scene, for instance from a
+ # Blender newer than the project's, whose files the older one cannot open.
+ if '--rear' not in sys.argv and '--detail' not in sys.argv and '--stills' not in sys.argv:bpy.ops.wm.save_as_mainfile(filepath=str(assets/(prefix+'s.blend' if sets else 'Court.blend')))
