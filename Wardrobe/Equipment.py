@@ -76,6 +76,11 @@ class Trousers(Piece):
         fit={'Wayfarer':.010,'Enthraller':.004,'Ruler':.009,'May':.013,'Warden':.007}[self.path]
         cloth=[belt,brown,belt,brown,belt][list(paths).index(self.path)]
         if hasattr(self,'cloth'):cloth=self.cloth
+        # An outfit cut to its own sheet says how loose and how creased its
+        # trousers are and draws its own seams and trimmings.
+        own=getattr(self,'own',None)
+        if own:fit=own['fit']
+        crease=own['crease'] if own else 1.
         for side in (-1,1):
             def at(u,y,offset=0):
                 t=min(1.,(y-a)/(k-a))+max(0.,(y-k)/(h-k))
@@ -84,7 +89,8 @@ class Trousers(Piece):
                 extra=.004+fit*(.39+.61*min(1,max(0,(t-.51)*2)))
                 ripple=sin(42*t+1.6*cos(3*angle+5*t)+side*.8)+.5*sin(69*t+angle*4)
                 peak=exp(-((t-.97)/.24)**2)
-                extra+=.0032*ripple*(peak+.49)+.0022*sin(angle*11+4*t)
+                extra+=.0032*crease*ripple*(peak+.49)+.0022*sin(angle*11+4*t)
+                if own:extra+=own['bag']*exp(-((t-own['at'])/own['over'])**2)*(1+.3*sin(angle*3+side))
                 rx=min(cx-.002,rx+self.s*extra)
                 rz+=self.s*extra
                 X=cx+rx*sin(angle)
@@ -104,6 +110,10 @@ class Trousers(Piece):
             def bar(u,v):return at(u,bottom+(crotch-bottom)*v)
             self.patch(38,57,bar,cloth,side<0,(0,.02,1,.75))
             self.patch(38,16,lambda u,v:at(u,crotch+(top-crotch)*v),cloth,side<0,(0,.77,1,.22))
+            if own:
+                self.ring(bar,0,.0036,cloth)
+                own['trim'](self,at,side,k,h,bottom,top)
+                continue
             # Turned ankle, raised outseam and a curved double seam at the knee.
             if self.level<3:
                 for u in (.48,.513):
@@ -235,6 +245,12 @@ class Boots(Piece):
             cuff=lambda u,v:shaft(u,1-depth*(1-v),(.008+.003*sin(pi*v))*self.s)
             cuff_mat=leather if self.path!='Ruler' else red
             if getattr(self,'road',False) and self.i!=4:cuff_mat=self.accent
+            turned=getattr(self,'turned',None)
+            if turned:
+                # A broad cuff folded down from the top of the shaft, standing
+                # away from the leg at its free lower edge.
+                depth,cuff_mat=turned['depth'],turned['cloth']
+                cuff=lambda u,v:shaft(u,1-depth*(1-v),(.007+turned['flare']*(1-v)**.8+.003*sin(pi*v))*self.s)
             self.patch(44,7,cuff,cuff_mat,side<0)
             self.patch(44,2,lambda u,v:shaft(u,1-.092*v,(.008-.020*v)*self.s),leather,side<0)
             self.ring(cuff,.026,.0037,belt)

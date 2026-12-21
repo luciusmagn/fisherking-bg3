@@ -539,6 +539,15 @@ class Robe(Order,Garment):
         from Insignia import blossom
         blossom(self,pt,[pt[0],.016,pt[2]],size,petal,gold)
     def decorate(self):
+        # Outfits cut to their own concept sheet replace the shared pattern.
+        from Cuts import cuts
+        if self.title in cuts:
+            self.own_cut=True
+            cuts[self.title](self)
+            self.panels=np.zeros(len(self.p),dtype='u1')
+            for start,end,group in self.groups:self.panels[start:end]=group
+            if len(self.p)>=65535:raise ValueError((self.name,len(self.p),'excess vertices'))
+            return
         detailed=self.full
         if self.war:self.full=False
         self.arms()

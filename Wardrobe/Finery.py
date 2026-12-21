@@ -36,6 +36,12 @@ class Order:
         self.bead(pt+self.s*size*np.array([0,0,-.005]),.006*size,gold)
 
 class Hose(Order,Trousers):
+    def __init__(self,body,title,code,lod=0):
+        super().__init__(body,title,code,lod)
+        from Cuts import legs
+        if title in legs:
+            self.own_cut=True
+            self.own=legs[title](self)
     def breeches(self,at,side,k,h):
         # A double galloon with darted knee gussets. The thorn on the left
         # leg stays in the front panel inherited from the starter pattern.
@@ -57,7 +63,15 @@ class Hose(Order,Trousers):
                 self.points(25,lambda t:lamella(t,0),.003,self.metal)
 
 class Sabatons(Order,Boots):
+    def __init__(self,body,title,code,lod=0):
+        super().__init__(body,title,code,lod)
+        from Cuts import boots
+        if title in boots:
+            self.own_cut=True
+            self.turned=boots[title](self)
     def greave(self,shaft,shoe,cuff,side):
+        if hasattr(self,'turned'):
+            return self.turned['trim'](self,shaft,shoe,cuff,side)
         i=self.i
         body=self.base if self.war else self.leather
         def at(u,v,d=.015):return shaft(u,v,d*self.s)
@@ -122,6 +136,10 @@ class Sabatons(Order,Boots):
 
 class Crown(Order,Head):
     def diadem(self,at):
+        from Cuts import heads
+        if self.title in heads:
+            self.own_cut=True
+            return heads[self.title](self,at)
         i=self.i
         m=self.metal
         w=[.012,.025,.02][self.tier]
