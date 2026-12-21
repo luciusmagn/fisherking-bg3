@@ -6,13 +6,13 @@ from scipy.interpolate import PchipInterpolator
 def normal(v):
     return v/np.linalg.norm(v)
 
-def brooch(g,a,t,offset,gold):
+def brooch(g,a,t,offset,gold,size=1.):
     # Use the seam's average pitch so the cup keeps its own shape on the bust.
     at=lambda x,y:g.b.point(a+x,t+y,offset)
     right=normal(at(.084,0)-at(-.084,0))
     front=normal(np.cross(at(0,.039)-at(0,-.039),right))
     up=np.cross(right,front)
-    scale=.001*min(1.13,max(.76,g.s))
+    scale=.001*min(1.13,max(.76,g.s))*size
     origin=at(0,0)+front*scale*.9
     def local(x,y,z):
         return origin+scale*(right*x+up*y+front*z)
@@ -80,7 +80,7 @@ def seat(mesh,faces,span,full):
     offset=max(1.7-np.min(gap),4.3-np.median(gap))
     mesh[lo:hi]+=front*(offset*.001)
 
-def blossom(g,center,axis,size,ivory,gold):
+def blossom(g,center,axis,size,ivory,gold,outward=False):
     # Five individually veined and dished petals. The split in each rounded
     # tip and the twist along the edge catch side light, including on the band.
     radius=.001*size*g.s
@@ -113,7 +113,9 @@ def blossom(g,center,axis,size,ivory,gold):
             def pollen(u,v):
                 q=(v-.5)*3.12
                 return tip+radius*(.91*cos(q)*(right*cos(2*pi*u)+up*sin(2*pi*u))+out*.86*sin(q))
-            g.grid(5,4,pollen,gold,True,(.34,.42,.09,.07))
+            # The grains were first drawn facing in, and the older outfits are
+            # corrected after fitting. A pattern cut on its own asks for them outward.
+            g.grid(5,4,pollen,gold,not outward,(.34,.42,.09,.07))
 
 def hawthorn(g,willow,cord,petal,gold):
     """A pinned sprig follows the slope of the left breast above the flax."""
