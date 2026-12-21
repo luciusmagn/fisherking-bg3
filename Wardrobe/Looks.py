@@ -1,0 +1,300 @@
+"""What each panel is made of. Notes taken from the concept sheets in art/Armour.
+
+The tailor names sixteen swatches. A swatch stands for a different cloth on
+each outfit, so every collection has a table of defaults and an outfit can
+override them by item and swatch. A third key, 'big', picks out panels over
+900 square centimetres, which tells a cloak from the straps cut from the same
+swatch.
+
+Each entry gives a kind of material, its colour and a few options:
+  thread   colour of the topstitching
+  rows     rows of topstitching on a hem
+  edge     'hem', 'burnish', 'whip', 'gilt', 'bound', 'raw' or None
+  binding  colour of the thong, gold band or strip on that edge
+  flecks   stray fibre colours in wool
+"""
+
+# Dye channel written to the mask map for each swatch, as in the shared textures.
+CHANNEL = ['ff8000', 'ff0080', '8000ff', 'ff8080', 'ff8000', 'ff0000', 'ff8000', 'ff0000',
+           'ff8000', '8000ff', 'ff0000', 'ff8080', '00ff80', '0000ff', '8080ff', '0080ff']
+
+OCHRE, FLAX, GOLD, SILVER = 'c99446', 'e6d6b2', 'c9a24c', 'b9b6ae'
+BIG = 900.
+
+# Starter outfits. Colours are those of the shared Court swatches.
+COURT = {
+    'blue': dict(kind='canvas', colour='344858', thread=OCHRE, rows=2),
+    'orange': dict(kind='suede', colour='b36439', thread=FLAX),
+    'brown': dict(kind='leather', colour='694633', thread='c8a877'),
+    'linen': dict(kind='linen', colour='bda687', thread='9c8663'),
+    'wine': dict(kind='softhide', colour='623e41', thread='c9a28d'),
+    'rose': dict(kind='gauze', colour='a86d70', thread='c58f8e'),
+    'ink': dict(kind='wool', colour='303847', thread='7f8aa0'),
+    'quilt': dict(kind='quilt', colour='9c978f', thread='d9d2c0'),
+    'willow': dict(kind='canvas', colour='7b7845', thread='c9b76c'),
+    'suede': dict(kind='suede', colour='af875a', thread=FLAX),
+    'red': dict(kind='canvas', colour='914330', thread=FLAX),
+    'ivory': dict(kind='quilt', colour='c4ae8f', thread='9f8a68'),
+    'gold': dict(kind='metal', colour='d1a051'),
+    'belt': dict(kind='leather', colour='4f3526', thread='c1a06f'),
+    'cord': dict(kind='cord', colour='a78460'),
+    'petal': dict(kind='linen', colour='efe0c8', thread='b9a988'),
+}
+REGALIA = {
+    'blue': dict(kind='wool', colour='2a415b', thread=OCHRE),
+    'orange': dict(kind='suede', colour='a46132', thread=FLAX),
+    'brown': dict(kind='leather', colour='65412b', thread='c8a877'),
+    'linen': dict(kind='linen', colour='dac5a8', thread='a8946f'),
+    'wine': dict(kind='velvet', colour='501e2c', thread='c9a28d'),
+    'rose': dict(kind='gauze', colour='945c6a', thread='c58f8e'),
+    'ink': dict(kind='wool', colour='22293c', thread='7f8aa0'),
+    'quilt': dict(kind='metal', colour='48434a'),
+    'willow': dict(kind='wool', colour='495931', thread='c9b76c'),
+    'suede': dict(kind='suede', colour='966839', thread=FLAX),
+    'red': dict(kind='wool', colour='882620', thread=FLAX),
+    'ivory': dict(kind='linen', colour='cab683', thread='9f8a68'),
+    'gold': dict(kind='metal', colour='d7a755'),
+    'belt': dict(kind='leather', colour='34231f', thread='c1a06f'),
+    'cord': dict(kind='cord', colour='a19685'),
+    'petal': dict(kind='linen', colour='f3e6c6', thread='b9a988'),
+}
+# The Tattered Noble: soaked black wool in rags over old harness leather.
+NOBLE = {
+    'blue': dict(kind='wool', colour='292627', thread='6b6058', edge='raw', flecks=('4a423c', '151314')),
+    'orange': dict(kind='leather', colour='4d3c32', thread='9a826a'),
+    'brown': dict(kind='leather', colour='3a302a', thread='9a826a'),
+    'linen': dict(kind='homespun', colour='9a826a', thread='7a654f', edge='raw'),
+    'wine': dict(kind='wool', colour='402d2a', thread='7a654f', edge='raw', flecks=('5a403a', '1f1513')),
+    'rose': dict(kind='wool', colour='584a41', thread='86776a', edge='raw'),
+    'ink': dict(kind='wool', colour='353131', thread='6b6058', edge='raw', flecks=('554c45', '191616')),
+    'quilt': dict(kind='metal', colour='86776a'),
+    'willow': dict(kind='wool', colour='403a36', thread='766051', flecks=('5a5048', '221e1c')),
+    'suede': dict(kind='homespun', colour='695546', thread='9a826a', edge='raw'),
+    'red': dict(kind='homespun', colour='873530', thread='a78668', edge='raw'),
+    'ivory': dict(kind='homespun', colour='766051', thread='a78668', edge='raw'),
+    'gold': dict(kind='metal', colour='e4ad54'),
+    'belt': dict(kind='leather', colour='2a211e', thread='86776a'),
+    'cord': dict(kind='cord', colour='a78668'),
+    'petal': dict(kind='wool', colour='211d20', thread='584a41', edge='raw'),
+}
+
+STARTERS = ('Ferryman', 'Murmur', 'Ranks', 'Coppicer', 'Watch')
+BROWN_WOOL = dict(kind='wool', colour='4a3b31', thread='7d6a55', flecks=('7a6756', '2c2420'))
+
+# Per outfit: (item, swatch) or (item, swatch, 'big') -> changes.
+# The item '*' matches all four items of the set.
+OUTFITS = {
+    # Petrol-blue canvas over waxed chestnut leather, dark wool trousers,
+    # turned-down wading boots. Ochre thread throughout.
+    'Ferryman': {
+        ('Body', 'brown'): dict(colour='744530'),
+        ('Body', 'belt'): dict(colour='553726'),
+        ('Legs', 'belt'): BROWN_WOOL,
+        ('Boots', 'brown'): dict(colour='5d4232', thread='b9976b'),
+    },
+    # Matte mulberry hide with tan seams over a khaki homespun blouse. Plum
+    # wool trousers, a dusty-rose gauze veil.
+    'Murmur': {
+        ('Body', 'wine'): dict(kind='suede', colour='6b3a41', thread='b88f78'),
+        ('*', 'linen'): dict(kind='homespun', colour='978866', thread='7c6f52'),
+        ('*', 'rose'): dict(colour='b0747a', thread='c99a98'),
+        ('Legs', 'brown'): dict(kind='wool', colour='4e3238', thread='7a5a5c', flecks=('6d4b52', '2e1c20')),
+        ('Boots', 'belt'): dict(colour='4a3328'),
+    },
+    # Cream channel-quilted jack, madder band and kerchief, rawhide shoulder
+    # plates, brown leather girdle, brown wool breeches and red leg wraps.
+    'Ranks': {
+        ('Body', 'ivory'): dict(colour='c8b492', thread='a18a64', channel=21.),
+        ('*', 'red'): dict(kind='wool', colour='8e3b2d', thread='e2cfa9', flecks=('b0513d', '5c2219')),
+        ('Body', 'belt'): dict(colour='5b3b29'),
+        ('*', 'linen'): dict(kind='homespun', colour='c7b391', thread='a08a66'),
+        ('Legs', 'belt'): dict(kind='wool', colour='5d4939', thread='8a745c', flecks=('806a55', '3a2c22')),
+    },
+    # Tan buckskin whipped with thong, a moss homespun skirt, pale linen
+    # shirt, brown wool breeches and linen leg bindings.
+    'Coppicer': {
+        ('*', 'suede'): dict(colour='b18b59', edge='whip', binding='7a5434'),
+        ('Body', 'brown'): dict(kind='suede', colour='7c5437', edge='whip', binding='4f3422'),
+        ('*', 'willow'): dict(kind='homespun', colour='6d7648', thread='8f8a55'),
+        ('*', 'linen'): dict(kind='homespun', colour='c9b998', thread='a3926f'),
+        ('Legs', 'brown'): dict(kind='wool', colour='6b4d39', thread='8a6c52', flecks=('8a6b54', '3f2c20')),
+    },
+    # Taupe coat quilted in upright channels, ink-blue canvas trim with ochre
+    # stitching, dark leather straps, dark wool trousers.
+    'Watch': {
+        ('Body', 'quilt'): dict(colour='a49784', thread='cdc1aa', channel=30.),
+        ('*', 'ink'): dict(kind='canvas', colour='2e384b', thread=OCHRE, rows=1),
+        ('Legs', 'belt'): dict(kind='wool', colour='45362e', thread='6e5b4c', flecks=('67564a', '2a201b')),
+    },
+    # Felted teal mantle lined in burnt orange and whipped with ochre thread,
+    # over leather cut like wing feathers.
+    'Fordkeeper': {
+        ('*', 'blue'): dict(kind='wool', colour='2f5158', flecks=('8a7a3a', '1b2b2f', '4f8088'), edge='whip', binding=OCHRE),
+        ('Body', 'orange'): dict(kind='wool', colour='c2632b'),
+        ('Body', 'brown'): dict(colour='6b4631'),
+        ('Body', 'linen'): dict(kind='homespun', colour='bca988', thread='8f7d5e'),
+        ('Body', 'belt'): dict(colour='4a3226'),
+        ('Legs', 'brown'): BROWN_WOOL,
+        ('Boots', 'brown'): dict(colour='5a4030'),
+    },
+    # Plum and lilac shawls of coarse wool, frayed and edged with gold thread,
+    # over a cropped dark leather bodice.
+    'Whisper': {
+        ('*', 'rose'): dict(kind='homespun', colour='8f6f8a', thread=GOLD, edge='raw'),
+        ('Body', 'wine'): dict(kind='homespun', colour='6a2d3c', edge='gilt', binding=GOLD, band=7.),
+        ('Body', 'belt'): dict(colour='3d2c24'),
+        ('Body', 'brown'): dict(colour='4b3529'),
+        ('Body', 'linen'): dict(colour='d8c6a2'),
+        ('Legs', 'belt'): dict(colour='3a2c26'),
+        ('Boots', 'belt'): dict(colour='4a3528'),
+    },
+    # Frayed cream homespun, a madder herringbone sash, dark harness leather
+    # with brass chevrons and scales.
+    'FirstCall': {
+        ('*', 'red'): dict(kind='herringbone', colour='8c3324', flecks=('b0503a', '5a1f18'), edge='raw'),
+        ('Body', 'linen'): dict(kind='homespun', colour='cdbb98', thread='a08a66', edge='raw'),
+        ('Body', 'ivory'): dict(kind='homespun', colour='d2c19c', thread='a08a66', edge='raw'),
+        ('*', 'brown'): dict(colour='4b3529'),
+        ('*', 'belt'): dict(colour='3a2a22'),
+        ('*', 'gold'): dict(colour='c79a45'),
+        ('Legs', 'brown'): BROWN_WOOL,
+    },
+    # Moss felt blanket-stitched in yellow-green, hazel wicker over the shoulders.
+    'Hedgewalker': {
+        ('*', 'willow'): dict(kind='wool', colour='56622f', flecks=('7d8a44', '2f3a1f'), edge='whip', binding='b4ab4a'),
+        ('*', 'gold'): dict(kind='wood', colour='a8873c'),
+        ('Legs', 'brown'): dict(kind='wool', colour='6a4a36', thread='8a6c52', flecks=('8a6b54', '3f2c20')),
+        ('Boots', 'suede'): dict(kind='leather', colour='6b4a33'),
+    },
+    # Faded blue gambeson in upright channels, a charcoal wool half-cape with
+    # raw edges, brown waistcoat and bracers.
+    'Turnkey': {
+        ('Body', 'ink'): dict(kind='quilt', colour='46546b', thread='8a7a62', channel=26.),
+        ('Body', 'belt', 'big'): dict(kind='wool', colour='3b3531', edge='raw', flecks=('5a5048', '1f1b19')),
+        ('*', 'belt'): dict(colour='4a372b'),
+        ('*', 'cord'): dict(colour='b5a98f'),
+        ('Legs', 'ink'): dict(kind='wool', colour='3f342e', thread='6e5b4c', flecks=('5d4f45', '241c18')),
+        ('Boots', 'ink'): dict(kind='leather', colour='3f342e'),
+    },
+    # Black-plum brigandine and cloak, oxblood velvet, fine gold at the edges.
+    'WoundedCrown': {
+        ('Body', 'belt', 'big'): dict(kind='wool', colour='271d25', edge='gilt', binding='a8873c', band=5., flecks=('3a2c36',)),
+        ('Body', 'belt'): dict(colour='2f2229'),
+        ('*', 'wine'): dict(colour='5c1f26', edge='gilt', binding='a8873c', band=6.),
+        ('Legs', 'wine'): dict(kind='leather', colour='33262a', edge='burnish'),
+        ('Boots', 'brown'): dict(colour='2f2522'),
+        ('Boots', 'belt'): dict(colour='2b2220'),
+        ('Head', 'belt'): dict(kind='metal', colour='6a5631'),
+    },
+    # Scalloped black-plum leather tier on tier, mulberry velvet sleeves.
+    'LastWord': {
+        ('*', 'quilt'): dict(kind='leather', colour='3b2a31', thread=GOLD),
+        ('*', 'wine'): dict(colour='6b2f48'),
+        ('*', 'cord'): dict(colour='cdb27a'),
+        ('Legs', 'belt'): dict(colour='342629'),
+        ('Boots', 'belt'): dict(colour='3a2b27'),
+    },
+    # Dark bronze plate edged in gold, crimson brocade pennants and skirt.
+    'WarCry': {
+        ('*', 'quilt'): dict(colour='4b4036'),
+        ('*', 'red'): dict(kind='brocade', colour='8a231c', figure='6c1712', edge='gilt', binding=GOLD, band=6.),
+        ('Head', 'red'): dict(kind='wool', colour='8a1f1c', edge=None),
+        ('Head', 'wine'): dict(kind='wool', colour='6d1917', edge=None),
+        ('*', 'belt'): dict(colour='3a2a24'),
+        ('Body', 'ivory'): dict(kind='homespun', colour='cdbb98', edge='raw'),
+        ('Legs', 'brown'): BROWN_WOOL,
+    },
+    # Cherry bark plates with pale sapwood, a cloak of oak leaves.
+    'ThornGuard': {
+        ('Body', 'willow', 'big'): dict(kind='wool', colour='44582a', flecks=('6c8438', '283619')),
+        ('Body', 'willow'): dict(kind='leaf', colour='4f6b2b'),
+        ('Head', 'willow'): dict(kind='leaf', colour='5f7f2f'),
+        ('Body', 'brown'): dict(kind='bark', colour='6b2c20'),
+        ('Body', 'suede'): dict(kind='wood', colour='c9a878'),
+        ('Legs', 'willow'): dict(kind='wool', colour='5a4030', thread='7d6a55', flecks=('7a6756', '2c2420')),
+        ('Boots', 'suede'): dict(kind='leather', colour='6b4a33'),
+        ('Head', 'brown'): dict(kind='suede', colour='6f8a34'),
+    },
+    # Midnight wool edged pale, a blackened fluted cuirass with silver ribs.
+    'LivingPrison': {
+        ('*', 'ink'): dict(colour='1d2334', thread=SILVER, flecks=('2f3850',)),
+        ('*', 'quilt'): dict(colour='2f2d33'),
+        ('*', 'cord'): dict(colour=SILVER),
+        ('Legs', 'quilt'): dict(kind='leather', colour='332d2f'),
+    },
+    # Ivory figured silk banded in gold, a folded blue silk sash, marigold pleats.
+    'LivingCourt': {
+        ('Body', 'linen'): dict(kind='brocade', colour='dccfb0', figure='c9b88c', edge='gilt', binding=GOLD, band=12.),
+        ('Body', 'ivory'): dict(kind='pleated', colour='d9a23a', pleat=14.),
+        ('*', 'blue'): dict(kind='satin', colour='2f4270', thread='7f8fc0'),
+        ('Boots', 'suede'): dict(kind='satin', colour='c7a655', thread=GOLD),
+    },
+    # Garnet velvet, smoke-dark sheer sleeves.
+    'SilverTongue': {
+        ('*', 'wine'): dict(colour='6d1a24'),
+        ('Body', 'rose'): dict(kind='sheer', colour='4b3a42'),
+    },
+    # Scarlet damask banded in gold over cream silk.
+    'GoldenHerald': {
+        ('*', 'red'): dict(kind='brocade', colour='8b241d', figure='6f1814', edge='gilt', binding=GOLD, band=10.),
+        ('Body', 'linen'): dict(kind='satin', colour='dccba6', edge='gilt', binding=GOLD, band=7.),
+        ('Body', 'ivory'): dict(colour='d8c8a4'),
+        ('Legs', 'linen'): dict(colour='d2c19c'),
+        ('Boots', 'brown'): dict(colour='2f2420'),
+    },
+    # Cream linen and fresh green in fine pleats.
+    'MayRevel': {
+        ('*', 'willow'): dict(kind='pleated', colour='6c8c3a', pleat=13.),
+        ('Body', 'ivory'): dict(kind='pleated', colour='e3d5a8', pleat=13.),
+        ('Body', 'linen'): dict(colour='e6dcc0', edge='gilt', binding='7f9440', band=9.),
+        ('Legs', 'ivory'): dict(colour='e0d3ae'),
+        ('Boots', 'willow'): dict(kind='satin', colour='5f7f38', thread=GOLD),
+    },
+    # Navy wool edged with pale cord over floor-length ivory pleats.
+    'HighJustice': {
+        ('*', 'ink'): dict(colour='222a45', thread=SILVER, flecks=('34406a',)),
+        ('Body', 'linen'): dict(kind='pleated', colour='cfc3ab', pleat=16.),
+        ('*', 'cord'): dict(colour='bdb8aa'),
+        ('Boots', 'ink'): dict(kind='leather', colour='2a2a33'),
+    },
+}
+
+
+# Needlework on the printed panels, redrawn from the concept sheets as flat
+# embroidery and kept in art/Motifs. Positions are inside the named print
+# area: across from the wearer's side, up from the hem.
+#   ground   the cloth it is worked on: an (item, swatch) of the same outfit,
+#            a material of its own, or absent to keep the dyed wing pattern
+#   at       centre of the motif
+#   wide     width as a share of the area's width, or tall as a share of its height
+#   disc     take a round cut of the picture, for a motif dyed into the cloth
+PRINTS = {
+    'Fordkeeper': dict(ground=('Body', 'blue'), art=[dict(file='kingfisher', at=(.5, .50), wide=.80, solid=True)]),
+    'WoundedCrown': dict(ground=('Body', 'belt', 'big'), art=[dict(file='willow', at=(.5, .50), tall=.95)]),
+    'LivingCourt': dict(ground=dict(kind='sheer', colour='62818b', thread=GOLD, edge='gilt', binding='d9d2c0', band=4.),
+                        art=[dict(file='river', at=(.5, .50), tall=.97, metal=.6)]),
+    'GoldenHerald': dict(ground=('Body', 'red'), art=[dict(file='falcon', at=(.5, .64), wide=.86)],
+                         chevrons=dict(rows=(.16, .27, .38), rise=-.32, half=.40, colour=GOLD)),
+    'SilverTongue': dict(art=[dict(file='eyespot', at=(.186, .273), wide=.31, disc=True),
+                              dict(file='eyespot', at=(.814, .273), wide=.31, disc=True, mirror=True)]),
+    'LastWord': dict(art=[dict(file='eyespot', at=(.186, .273), wide=.31, disc=True),
+                          dict(file='eyespot', at=(.814, .273), wide=.31, disc=True, mirror=True)]),
+    'Whisper': dict(art=[dict(file='eyespot', at=(.228, .212), wide=.42, disc=True)]),
+}
+
+
+def collection(title):
+    return 'Noble' if title == 'TatteredNoble' else 'Court' if title in STARTERS else 'Regalia'
+
+
+def look(title, piece, swatch, panel=None, big=None):
+    """The material of one swatch on one item of an outfit."""
+    table = {'Court': COURT, 'Regalia': REGALIA, 'Noble': NOBLE}[collection(title)]
+    spec = dict(table[swatch])
+    changes = OUTFITS.get(title, {})
+    item = piece or 'Body'
+    if big is None:
+        big = panel is not None and panel['area'] > BIG
+    for key in (('*', swatch), (item, swatch)) + ((('*', swatch, 'big'), (item, swatch, 'big')) if big else ()):
+        spec.update(changes.get(key, {}))
+    return spec
