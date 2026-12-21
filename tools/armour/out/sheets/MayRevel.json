@@ -3312,7 +3312,7 @@
    ],
    "solved": true,
    "weight": 0.6,
-   "sky": 0.126,
+   "sky": 0.383,
    "turned": false,
    "size": [
     33.799,
@@ -4176,7 +4176,7 @@
    ],
    "solved": true,
    "weight": 0.6,
-   "sky": 0.144,
+   "sky": 0.489,
    "turned": false,
    "size": [
     34.561,
@@ -4464,7 +4464,7 @@
    ],
    "solved": true,
    "weight": 0.4,
-   "sky": 0.056,
+   "sky": 0.316,
    "turned": true,
    "size": [
     7.118,
@@ -4896,7 +4896,7 @@
    ],
    "solved": true,
    "weight": 0.6,
-   "sky": 0.132,
+   "sky": 0.39,
    "turned": true,
    "size": [
     9.816,
