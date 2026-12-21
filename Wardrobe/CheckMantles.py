@@ -24,7 +24,10 @@ def inspect(body,mesh,title,level):
     p[:,1]*=1000/body.sc
     p[:,2]=(p[:,2]-body.y)/body.h*250-110
     f=mesh.faces
-    coat=height(p,f[~cloth[f[:,0]]],1,-105)
+    # Channel 3 marks what an outfit wears over its mantle. The mantle is
+    # compared with the coat beneath it.
+    over=channel==3
+    coat=height(p,f[~(cloth|over)[f[:,0]]],1,-105)
     panel=height(p,f[cloth[f[:,0]]],1,-105)
     x,y=np.mgrid[-105:106,-105:106]
     xy=(abs(x)*.003*body.sc<body.width*.79)&(y>=-49)&(y<=79)
