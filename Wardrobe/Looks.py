@@ -87,19 +87,36 @@ NOBLE = {
 STARTERS = ('Ferryman', 'Murmur', 'Ranks', 'Coppicer', 'Watch')
 # Outfits cut to their own concept sheet. Nothing on their sheets comes from
 # the shared swatches: beads, stitches and caps take each item's own colours.
-OWN = ('Coppicer', 'FirstCall', 'Hedgewalker', 'LivingCourt', 'MayRevel', 'Murmur', 'ThornGuard', 'Turnkey', 'WarCry', 'Watch', 'Whisper',)
+OWN = ('Coppicer', 'Ferryman', 'FirstCall', 'Hedgewalker', 'LivingCourt', 'MayRevel', 'Murmur', 'ThornGuard', 'Turnkey', 'WarCry', 'Watch', 'Whisper',)
 BROWN_WOOL = dict(kind='wool', colour='4a3b31', thread='7d6a55', flecks=('7a6756', '2c2420'))
 
 # Per outfit: (item, swatch) or (item, swatch, 'big') -> changes.
 # The item '*' matches all four items of the set.
 OUTFITS = {
-    # Petrol-blue canvas over waxed chestnut leather, dark wool trousers,
-    # turned-down wading boots. Ochre thread throughout.
+    # Faded blue canvas sewn in ochre thread and faced with orange, a broad
+    # piece of chestnut leather held by wooden toggles, a linen shirt, dark
+    # wool trousers and worn brown boots.
     'Ferryman': {
-        ('Body', 'brown'): dict(colour='744530'),
-        ('Body', 'belt'): dict(colour='553726'),
-        ('Legs', 'belt'): BROWN_WOOL,
-        ('Boots', 'brown'): dict(colour='5d4232', thread='b9976b'),
+        ('Body', 'blue'): dict(kind='canvas', colour='38495a', thread=OCHRE, rows=2),
+        ('Body', 'orange'): dict(kind='suede', colour='b9642f', thread=FLAX),
+        ('Body', 'brown'): dict(kind='leather', colour='744530', thread='c8a877'),
+        ('Body', 'belt'): dict(kind='leather', colour='553726', thread='c1a06f'),
+        ('Body', 'linen'): dict(kind='homespun', colour='c2b08e', thread='9c8663'),
+        ('Body', 'cord'): dict(kind='cord', colour='c9b07a'),
+        ('Body', 'suede'): dict(kind='cord', colour='b59a6e'),
+        ('Body', 'willow'): dict(kind='wood', colour='8a6a48'),
+        ('*', 'ink'): dict(kind='satin', colour='2f6f9c', edge=None),
+        ('*', 'petal'): dict(kind='satin', colour='e8e2d0', edge=None),
+        ('Legs', 'belt'): dict(kind='wool', colour='4a3b31', thread='7d6a55', flecks=('7a6756', '2c2420'), share=.55),
+        ('Legs', 'brown'): dict(kind='wool', colour='3a2e27'),
+        ('Legs', 'red'): dict(kind='cord', colour='8c2f26'),
+        ('Boots', 'brown'): dict(kind='softhide', colour='5d4232', thread='b9976b'),
+        ('Boots', 'suede'): dict(kind='leather', colour='68492f', thread='b9976b', edge='burnish'),
+        ('Boots', 'belt'): dict(kind='leather', colour='38271b'),
+        ('Boots', 'cord'): dict(kind='cord', colour='9a7a55'),
+        ('Head', 'brown'): dict(kind='leather', colour='6a4a30'),
+        ('Head', 'belt'): dict(kind='leather', colour='4a3324'),
+        ('Head', 'orange'): dict(kind='suede', colour='b9642f', edge=None),
     },
     # Mulberry suede seamed in tan and laced with dark red cord over a khaki
     # homespun shirt. Plum wool trousers, slender brown boots bound with a

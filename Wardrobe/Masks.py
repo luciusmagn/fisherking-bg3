@@ -14,6 +14,7 @@ CHEST = ('Torso', 'decolletage_01', 'decolletage_02', 'Underwear_Bra')
 # Outfit: the parts of the chest its neckline leaves bare.
 bare = {
     'Coppicer': ('decolletage_01',),
+    'Ferryman': ('decolletage_01',),
     'FirstCall': ('decolletage_01',),
     'Hedgewalker': ('decolletage_01',),
     'LivingCourt': ('decolletage_01', 'decolletage_02'),
