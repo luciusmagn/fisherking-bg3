@@ -87,7 +87,7 @@ NOBLE = {
 STARTERS = ('Ferryman', 'Murmur', 'Ranks', 'Coppicer', 'Watch')
 # Outfits cut to their own concept sheet. Nothing on their sheets comes from
 # the shared swatches: beads, stitches and caps take each item's own colours.
-OWN = ('Coppicer', 'Hedgewalker', 'MayRevel',)
+OWN = ('Coppicer', 'Hedgewalker', 'MayRevel', 'ThornGuard',)
 BROWN_WOOL = dict(kind='wool', colour='4a3b31', thread='7d6a55', flecks=('7a6756', '2c2420'))
 
 # Per outfit: (item, swatch) or (item, swatch, 'big') -> changes.
@@ -251,16 +251,32 @@ OUTFITS = {
         ('Body', 'ivory'): dict(kind='homespun', colour='cdbb98', edge='raw'),
         ('Legs', 'brown'): BROWN_WOOL,
     },
-    # Cherry bark plates with pale sapwood, a cloak of oak leaves.
+    # Cherry bark wound on the slant with pale sapwood and resin, plates of
+    # olive and pale wood, a green tabard worked in gold, a cloak of oak leaves.
     'ThornGuard': {
-        ('Body', 'willow', 'big'): dict(kind='wool', colour='44582a', flecks=('6c8438', '283619')),
-        ('Body', 'willow'): dict(kind='leaf', colour='5f6e2c'),
-        ('Head', 'willow'): dict(kind='leaf', colour='5f7f2f'),
-        ('Body', 'brown'): dict(kind='bark', colour='663224'),
-        ('Body', 'suede'): dict(kind='wood', colour='c9a878'),
-        ('Legs', 'willow'): dict(kind='wool', colour='5a4030', thread='7d6a55', flecks=('7a6756', '2c2420')),
-        ('Boots', 'suede'): dict(kind='leather', colour='6b4a33'),
-        ('Head', 'brown'): dict(kind='suede', colour='6f8a34'),
+        ('Body', 'brown'): dict(kind='bark', colour='6a3327'),
+        ('Body', 'suede'): dict(kind='wood', colour='cdb083'),
+        ('Body', 'orange'): dict(kind='satin', colour='c98a1e', edge=None),
+        ('Body', 'belt'): dict(kind='leather', colour='4a3024'),
+        ('Body', 'willow'): dict(kind='leaf', colour='5f7030', share=.8),
+        ('Body', 'rose'): dict(kind='leaf', colour='7d8b3c', share=.8),
+        ('Body', 'ink'): dict(kind='wool', colour='36452a', flecks=('56703a', '202b18'), edge='hem', thread='b9a64a'),
+        ('Body', 'quilt'): dict(kind='wool', colour='4d6230', flecks=('6c8438', '283619'), edge='whip', binding='c2ad48'),
+        ('Body', 'wine'): dict(kind='cord', colour='c4b04a'),
+        ('Body', 'cord'): dict(kind='wood', colour='8e8a45', edge='burnish'),
+        ('Body', 'ivory'): dict(kind='wood', colour='c9bb86', edge='burnish'),
+        ('Body', 'linen'): dict(kind='wood', colour='9cc27a'),
+        ('Body', 'petal'): dict(kind='linen', colour='efe6cf'),
+        ('Legs', 'brown'): dict(kind='wool', colour='5a4030', thread='7d6a55', flecks=('7a6756', '2c2420'), share=.55),
+        ('Legs', 'belt'): dict(kind='wool', colour='41302a'),
+        ('Legs', 'red'): dict(kind='cord', colour='8c2f26'),
+        ('Boots', 'brown'): dict(kind='leather', colour='694c33'),
+        ('Boots', 'suede'): dict(kind='leather', colour='74563a', edge='burnish'),
+        ('Boots', 'belt'): dict(kind='leather', colour='38281c'),
+        ('Boots', 'cord'): dict(kind='cord', colour='a78460'),
+        ('Boots', 'willow'): dict(kind='cord', colour='8a9440'),
+        ('Head', 'willow'): dict(kind='wood', colour='74873a'),
+        ('Head', 'rose'): dict(kind='wood', colour='8a9a44'),
     },
     # Midnight wool edged pale, a blackened fluted cuirass with silver ribs.
     'LivingPrison': {

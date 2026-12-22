@@ -8,7 +8,8 @@ heads     builds the headpiece on its band
 import Copse
 import Hedge
 import Revel
-cuts={'Coppicer':Copse.cut,'Hedgewalker':Hedge.cut,'MayRevel':Revel.cut}
-trousers={'Coppicer':Copse.trousers,'Hedgewalker':Hedge.trousers,'MayRevel':Revel.trousers}
-shoes={'Coppicer':Copse.shoes,'Hedgewalker':Hedge.shoes,'MayRevel':Revel.shoes}
-heads={'Coppicer':Copse.head,'Hedgewalker':Hedge.head,'MayRevel':Revel.head}
+import Thorn
+cuts={'Coppicer':Copse.cut,'Hedgewalker':Hedge.cut,'MayRevel':Revel.cut,'ThornGuard':Thorn.cut}
+trousers={'Coppicer':Copse.trousers,'Hedgewalker':Hedge.trousers,'MayRevel':Revel.trousers,'ThornGuard':Thorn.trousers}
+shoes={'Coppicer':Copse.shoes,'Hedgewalker':Hedge.shoes,'MayRevel':Revel.shoes,'ThornGuard':Thorn.shoes}
+heads={'Coppicer':Copse.head,'Hedgewalker':Hedge.head,'MayRevel':Revel.head,'ThornGuard':Thorn.head}

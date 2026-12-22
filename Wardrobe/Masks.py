@@ -16,6 +16,7 @@ bare = {
     'Coppicer': ('decolletage_01',),
     'Hedgewalker': ('decolletage_01',),
     'MayRevel': ('decolletage_01', 'decolletage_02'),
+    'ThornGuard': ('decolletage_01',),
 }
 
 # Outfits whose footwear ends at the ankle.
