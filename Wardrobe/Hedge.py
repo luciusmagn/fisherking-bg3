@@ -1,23 +1,78 @@
 """The Hedgewalker, cut from its concept sheet in art/Armour/May King.
 
-A cream shirt with the sleeves rolled above the elbow, an open moss felt vest
-stitched with ferns, a wide sash with hanging tails, a pointed felt shawl down
-the back and a nest of woven withies over the shoulders, where the companion
-sits. Left and right are the wearer's.
+A coarse linen shirt open at the throat, the sleeves rolled above the elbow
+and the tails hanging out ragged. Over it a moss felt vest worked with fern
+croziers and blanket-stitched round every edge, the right front falling below
+the waist. A sash of twisted rags, a rope of thorn twigs, and torn strips of
+crinkled cloth hanging from them in front and behind. A felt shawl falls in
+points down the back, and over the shoulders lies a cape of woven withies,
+drawn together and bound on the right of the chest. Left and right are the
+wearer's.
 """
-from math import sin, cos, pi, sqrt, exp, radians
+from math import sin, cos, pi, sqrt, exp, radians, atan2
 
 import numpy as np
 from scipy.interpolate import CubicSpline
 
-from model import unit, orange, brown, linen, wine, rose, willow, suede, red, ivory, gold, belt, cord, petal
+from model import unit, orange, brown, linen, wine, rose, ink, quilt, willow, suede, red, ivory, gold, belt, cord, petal
 from Tailor import blend
 import Drape
-from Drape import Envelope, group, slab, table, sheet, sampler, outward, on_arm, ragged
+from Drape import Envelope, group, slab, table, sheet, sampler, outward, on_arm, ragged, couch, blanket
 
-SHIRT, FELT, SASH, FRINGE = linen, willow, suede, ivory
+SHIRT, FELT, SASH, RAG, TWIST = linen, willow, suede, ivory, ink
 WITHY, STRAW, SHADE, STRAP = brown, cord, belt, orange
-LEAF, BARK = rose, wine
+LEAF, BARK, THREAD = rose, wine, quilt
+
+
+def near(a, centre):
+    """Angle from centre, wrapped to half a turn either way."""
+    return (a - centre + pi) % (2 * pi) - pi
+
+
+def axis(g):
+    """Somewhere inside the wearer at the height of a point, for telling which side of a cloth faces out."""
+    middle = .5 * (g.b.point(0, .5, 0)[2] + g.b.point(pi, .5, 0)[2])
+    return lambda q: np.array([0., q[1], middle])
+
+
+def crozier(end, way, size, turn, coils=1.45, steps=20):
+    """A coil that begins at `end` heading `way` and winds in on itself. turn is 1 to the left, -1 to the right."""
+    way = np.asarray(way, float) / np.linalg.norm(way)
+    side = np.array([-way[1], way[0]]) * turn
+    centre = np.asarray(end, float) + side * size
+    start = atan2(-side[1], -side[0])
+    return [centre + size * (1 - .80 * (k / steps) ** .8) * np.array([cos(start + turn * 2 * pi * coils * k / steps), sin(start + turn * 2 * pi * coils * k / steps)]) for k in range(steps + 1)]
+
+
+def fern(g, face, at, tall, lean=1, mat=THREAD, core=None, thick=.0030):
+    """A fern frond worked in thick thread: a stem that ends in a crozier, two
+    lesser croziers off it and leaflets between. `at` is the foot of the stem
+    on the panel, tall its height in metres, lean 1 if it bends to the right."""
+    if g.level > 2:
+        return
+    wide, high = Drape.span(face)
+    wide, high = wide / g.s, high / g.s
+
+    def lay(points, radius):
+        couch(g, face, [(at[0] + x * tall / wide, at[1] + y * tall / high) for x, y in points], radius, mat, core=core)
+
+    def stem(t):
+        return np.array([lean * (.10 * t + .22 * t * t), .70 * t + .04 * sin(pi * t)])
+    main = [stem(t) for t in np.linspace(0, 1, 14)]
+    lay(main + crozier(main[-1], main[-1] - main[-2], .155, lean)[1:], thick)
+    if g.level > 1:
+        return
+    for t, way, size, turn in ((.30, (-lean * .9, .55), .085, -lean), (.58, (lean * 1., .30), .075, lean)):
+        root = stem(t)
+        twig = [root + np.array(way) * .17 * k / 5 + np.array([0, .012 * sin(pi * k / 5)]) for k in range(6)]
+        lay(twig + crozier(twig[-1], twig[-1] - twig[-2], size, turn, 1.3, 14)[1:], thick * .86)
+    if g.level > 0:
+        return
+    for k, t in enumerate((.08, .17, .44, .50, .72, .80, .90)):
+        root = stem(t)
+        sign = lean * (1 if k % 2 else -1)
+        tip = root + np.array([sign * .085, .050])
+        lay([root, (root + tip) / 2 + np.array([0, .014]), tip], thick * .62)
 
 
 def sleeves(g):
@@ -42,22 +97,38 @@ def sleeves(g):
         outward(g, start, lambda q: cut.center(.47))
 
 
-def shirt(g):
+def shirt(g, neck):
+    """Coarse linen, open at the throat: it stands round the back of the neck
+    and falls open in front, the two points of the collar turned back."""
+    pt, s = g.b.point, g.s
+
     def folds(a, v):
-        return (.0042 * sin(13 * a + v * 1.6) + .0026 * sin(24 * a - v)) * (1 - .6 * v)
-    start = len(g.p)
-    g.wrap(.035, 1.008, SHIRT, .007, wave=folds, m=20, n=56)
+        return (.0052 * sin(11 * a + v * 1.6) + .0032 * sin(23 * a - 2 * v) + .0022 * sin(5 * a + 9 * v)) * (1 - .55 * v)
+
+    edge = neck.vee(lambda a: max(1.014 + .030 * (.5 - .5 * cos(a)), neck.floor(a) + .004), .79, .46, .85)
+    start, first = len(g.p), len(g.f)
+    cloth = g.wrap(.035, .90, SHIRT, .007, hi=lambda a: edge(a) - .90, wave=folds, m=24, n=80)
     g.tucked = [(start, len(g.p))]
+    neck.finish(start, first, SHIRT)
     # The placket and its horn buttons show between the fronts of the vest.
-    pt = g.b.point
-    g.wrap(.31, .93, SHIRT, .0105, span=(-.048, .048), n=4, m=20)
+    low = edge(0.) - .025
+    g.wrap(.31, low, SHIRT, .0105, span=(-.048, .048), n=4, m=18)
     if g.level < 3:
-        for t in (.40, .50, .60, .70, .79):
+        for t in np.arange(.40, low - .02, .10):
             g.bead(pt(0, t, .014), (.0052, .0052, .0026), STRAW)
+    # The collar is turned back along the opening and over the stand.
+    for side in (-1, 1):
+        def leaf(u, v, side=side):
+            a = side * (.03 + 1.55 * u)
+            deep = (.030 * min(1., u / .22) ** .7 + .016 * exp(-((u - .27) / .10) ** 2)) * (1 - .35 * blend(u, .6, 1.))
+            rise = .006 * sin(pi * min(1., v / .2)) if v < .2 else 0.
+            t = edge(a) + (rise - deep * max(0., v - .1) / .9) / (g.b.h / s)
+            return pt(a, t, .0070 + .0050 * min(1., v / .1) + .0012 * sin(pi * v))
+        slab(g, 20, 6, leaf, SHIRT, .0020, flip=side < 0, edges=(1, 2))
 
 
 def vest(g):
-    """Two felt fronts, and a plain back and sides that the shawl and the nest cover."""
+    """Two felt fronts, and a plain back and sides that the shawl and the cape cover."""
     pt = g.b.point
 
     def opening(t):
@@ -67,21 +138,27 @@ def vest(g):
         return 1.45 - .40 * blend(t, .56, .74) + .45 * blend(t, .78, .90)
 
     def front(side):
-        low = .168 if side > 0 else .15
+        low = .305 if side > 0 else .15
 
         def at(u, v):
-            edge = low + (.020 * u if side > 0 else 0)
+            edge = low + (.012 * u if side > 0 else 0)
             t = edge + (.955 - .075 * u - edge) * v
             a = opening(t) + (seam(t) - opening(t)) * u
-            # The left front hangs outside the sash to the hip. The right one
-            # is caught under it and comes out below as the long panel.
-            hang = (.044 * (1 - blend(t, .30, .40)) + .008 * (1 - v) ** 2) if side > 0 else 0
-            fold = .0028 * sin(9 * a + 3 * v) * (1 - v)
+            # The left front hangs outside the sash and ends square on it. The
+            # right one is caught under it and comes out below as the long flap.
+            hang = (.046 * (1 - blend(t, .33, .46)) + .008 * (1 - v) ** 2) if side > 0 else 0
+            fold = .0030 * sin(9 * a + 3 * v) * (1 - v)
             return pt(side * a, t, .021 + hang + fold)
         if side < 0:
             return slab(g, 18, 32, lambda u, v: at(1 - u, v), FELT, .0032)
         return slab(g, 18, 32, at, FELT, .0032)
     fronts = {side: front(side) for side in (1, -1)}
+    core = axis(g)
+    # The left front is worked with a fern from its lower corner to the cape.
+    fern(g, fronts[1], (.42, .03), .175, 1, core=core)
+    blanket(g, fronts[1], 'u0', 34, .10, THREAD, core=core, hi=.62)
+    blanket(g, fronts[1], 'v0', 16, .035, THREAD, core=core)
+    blanket(g, fronts[-1], 'u1', 22, .10, THREAD, core=core, lo=.22, hi=.62)
 
     def top(a):
         return (.56 - .20) + .37 * (1 - blend(abs(a - pi), 1.0, 1.32))
@@ -90,23 +167,33 @@ def vest(g):
 
 
 def sash(g):
-    """A long cloth wound four times round the waist, each turn lying across the last."""
+    """Strips of rag twisted into ropes and wound five times round the waist,
+    no two of them level."""
     start = len(g.p)
-    for k in range(4):
-        low = .092 + .043 * k
-
+    for k, (low, tall, cloth, out) in enumerate(((.128, .058, SASH, .034), (.160, .052, TWIST, .040), (.196, .060, SASH, .037),
+                                                 (.232, .050, RAG, .043), (.262, .056, SASH, .039))):
         def tilt(a, k=k):
-            return .030 * sin(a + .9 + 1.9 * k) + .008 * sin(3 * a + k)
+            return .020 * sin(a + .9 + 1.9 * k) + .009 * sin(3 * a + k) + .010 * sin(a)
 
         def crush(a, v, k=k):
-            roll = .0075 * sin(pi * v) ** .6
-            return roll + .0052 * sin(11 * v + 3 * sin(2 * a + k) + 5 * a) + .003 * cos(7 * a + k)
-        g.wrap(low, low + .092, SASH, .037 + .004 * k + .004 * (k % 2), hem=tilt, hi=tilt, wave=crush, n=64, m=8)
+            roll = .0100 * sin(pi * v) ** .55
+            twist = .0036 * sin(2 * pi * (2.2 * v + (5.5 + k) * a / pi) + k) + .0018 * sin(2 * pi * (4 * v - 9 * a / pi))
+            return roll + twist + .0026 * cos(7 * a + k)
+        g.wrap(low, low + tall, cloth, out, hem=tilt, hi=tilt, wave=crush, n=72, m=8)
     g.band_range = (start, len(g.p))
-    # Tied off on the right hip: a flat knot with the two ends turned through it.
+
+
+def cowl(g):
+    """The felt of the shawl stands up round the back of the neck."""
     pt = g.b.point
-    for da, dt, size in [(0, 0, (.034, .030, .017)), (-.085, .020, (.026, .019, .014)), (.075, -.022, (.024, .021, .014))]:
-        g.bead(pt(-.62 + da, .200 + dt, .056), size, SASH)
+
+    def at(u, v):
+        a = pi + (u - .5) * 5.0
+        back = sin(pi * u) ** .6
+        t = .925 + (.030 + .100 * back) * v
+        return pt(a, t, .024 + .020 * v ** 1.4 * back + .003 * sin(9 * a + 3 * v))
+    face = slab(g, 40, 6, at, FELT, .0034)
+    blanket(g, face, 'v1', 44, .34, THREAD, core=lambda q: np.array([0., q[1] - .05, 0.]))
 
 
 def strap(g):
@@ -141,65 +228,74 @@ def fall(g, a, y, off=0.):
     return p
 
 
-def near(a, centre):
-    """Angle from centre, wrapped to half a turn either way."""
-    return (a - centre + pi) % (2 * pi) - pi
-
-
 # The pieces that hang from the sash, from the skin outwards. Heights are
 # shares of the hip height, so the lengths follow the leg and not the torso.
-#   name: (cloth, from angle, to angle, hem, how far out, columns, rows, seed)
-def hems(b):
-    def shirt(a):
-        return .805 + .018 * ragged(a, 1.) + .012 * sin(2 * a + .8)
+#   name: cloth, from angle, to angle, hem, how far out, columns, rows, seed,
+#         depth of the flutes, flutes to a turn, depth of the crinkle
+def hems():
+    def tails(a):
+        return .945 - .050 * exp(-(near(a, .95) / .62) ** 2) - .050 * exp(-(near(a, pi) / 1.1) ** 2) + .022 * ragged(a, 1.)
 
-    def green(a):
-        return .79 + .040 * ragged(a, 3., fine=.6)
+    def under(a):
+        return .845 + .045 * ragged(a, 3., fine=.8) + .03 * abs(near(a, -.8) / .55) ** 2
 
-    def olive(a):
-        return .775 - .195 * exp(-(near(a, pi - .06) / .17) ** 2) + .026 * ragged(a, 4.)
+    def behind(a):
+        return .990 - .050 * exp(-(near(a, pi + .45) / .30) ** 2) - .040 * exp(-(near(a, pi - .55) / .26) ** 2) + .026 * ragged(a, 4.)
 
-    def panel(a):
-        return .735 + .10 * abs(near(a, -.74) / .56) ** 1.35 + .008 * ragged(a, 5.)
+    def tail(a):
+        return .555 + .30 * abs(near(a, pi - .04) / .27) ** 1.6 + .030 * ragged(a, 5., fine=1.5)
 
-    def fringe(a):
-        return .565 + .11 * abs(near(a, -.16) / .20) ** 1.6 + .020 * ragged(a, 6., fine=1.6)
-
-    def end(a):
-        return .70 + .08 * abs(near(a, -.34) / .2) ** 1.4 + .012 * ragged(a, 7., fine=1.5)
+    def over(a):
+        return .715 + .24 * abs(near(a, pi + .06) / .33) ** 1.4 + .018 * ragged(a, 6., fine=1.5)
 
     def side(a):
-        return .845 + .022 * ragged(a, 8.)
+        return .925 + .022 * ragged(a, 8.)
 
-    def knot(a):
-        return .80 + .05 * abs(near(a, -.60) / .12) + .01 * ragged(a, 9., fine=2.)
-    return [(SHIRT, -pi, pi, shirt, 0., 80, 10, 1.),
-            (FELT, pi - 1.25, pi + 1.25, green, .009, 36, 9, 3.),
-            (FRINGE, pi - .62, pi + .50, olive, .015, 24, 15, 4.),
-            (FELT, .95, 2.20, side, .012, 18, 7, 8.),
-            (FELT, -1.30, -.18, panel, .013, 22, 13, 5.),
-            (SASH, -.54, -.14, end, .019, 10, 12, 7.),
-            (FRINGE, -.36, .04, fringe, .024, 12, 18, 6.),
-            (SASH, -.72, -.48, knot, .030, 7, 8, 9.)]
+    def flap(a):
+        return .925 - .018 * near(a, -.72) + .006 * ragged(a, 5.)
+
+    def long(a):
+        return .640 + .26 * abs(near(a, -.20) / .20) ** 1.7 + .026 * ragged(a, 7., fine=1.6)
+
+    def short(a):
+        return .825 + .16 * abs(near(a, -.13) / .21) ** 1.5 + .024 * ragged(a, 9., fine=1.6)
+    return {'tails': (SHIRT, -pi, pi, tails, 0., 84, 9, 1., .016, 17, 0.),
+            'under': (RAG, -1.36, -.26, under, .008, 22, 10, 3., .005, 9, .0055),
+            'behind': (FELT, pi - 1.30, pi + 1.30, behind, .010, 40, 10, 4., .012, 9, 0.),
+            'tail': (RAG, pi - .31, pi + .23, tail, .017, 14, 18, 5., .004, 7, .0066),
+            'over': (RAG, pi - .27, pi + .39, over, .021, 14, 12, 6., .004, 7, .0060),
+            'side': (FELT, .95, 2.20, side, .012, 18, 7, 8., .007, 8, 0.),
+            'flap': (FELT, -1.26, -.21, flap, .015, 24, 13, 5., .006, 7, 0.),
+            'long': (RAG, -.40, .00, long, .021, 11, 20, 7., .003, 9, .0062),
+            'short': (RAG, -.34, .08, short, .026, 11, 12, 9., .003, 9, .0062)}
 
 
 def tails(g):
+    """Everything that hangs from the waist: the tails of the shirt, the long
+    right front of the vest, and the torn strips before and behind."""
     b = g.b
-    pieces = hems(b)
+    pieces = hems()
 
     def top(a):
         return b.y + b.h * (.125 + .012 * sin(a + 1.1))
-    for cloth, a0, a1, hem, off, n, m, seed in pieces:
-        def at(u, v, a0=a0, a1=a1, hem=hem, off=off, seed=seed):
+    faces = {}
+    for name, (cloth, a0, a1, hem, off, n, m, seed, flute, count, crinkle) in pieces.items():
+        def at(u, v, a0=a0, a1=a1, hem=hem, off=off, seed=seed, flute=flute, count=count, crinkle=crinkle):
             a = a0 + (a1 - a0) * u
             low = b.y * hem(a)
             y = low + (top(a) - low) * v
-            return fall(g, a, y, off + .0035 * sin(7 * a + seed) * (1 - v))
-        slab(g, n, m, at, cloth, .0016, edges=())
+            wave = flute * sin(count * a + seed) * (1 - v) ** .8 + crinkle * sin(58 * a + 3 * v + seed + 1.5 * sin(9 * v)) * (.35 + .65 * (1 - v))
+            return fall(g, a, y, off + wave)
+        faces[name] = slab(g, n, m, at, cloth, .0016, edges=())
+    core = axis(g)
+    # The long front is worked like the rest of the vest.
+    fern(g, faces['flap'], (.60, .10), .21, -1, core=core)
+    blanket(g, faces['flap'], 'v0', 34, .055, THREAD, core=core)
+    blanket(g, faces['flap'], 'u1', 22, .07, THREAD, core=core, hi=.9)
 
     # The simulated skirt reaches as low as the longest piece at each angle.
     def lowest(a):
-        return min(hem(a) for cloth, a0, a1, hem, *rest in pieces if abs(near(a, (a0 + a1) / 2)) <= (a1 - a0) / 2)
+        return min(hem(a) for cloth, a0, a1, hem, *rest in pieces.values() if abs(near(a, (a0 + a1) / 2)) <= (a1 - a0) / 2)
 
     def skirt(u, v):
         a = (u - .5) * 2 * pi
@@ -207,12 +303,12 @@ def tails(g):
         return fall(g, a, low + (b.y + .205 * b.h - low) * v, .012)
     g.skirt = skirt
 
-    # A rope of twisted thorn twigs slung low across the hips.
+    # A rope of twisted thorn twigs hangs in a swag from the sash to the left hip.
     def rope(t, k):
         a = 2 * pi * t - pi
-        y = b.y + b.h * (.030 - .055 * cos(a - .9))
+        y = b.y + b.h * (.060 - .075 * exp(-(near(a, .95) / .85) ** 2) - .020 * cos(a - .9))
         twist = 2 * pi * (38 * t + k / 2)
-        return fall(g, a, y + .0045 * g.s * sin(twist), .034 + .0045 * cos(twist))
+        return fall(g, a, y + .0045 * g.s * sin(twist), .036 + .0045 * cos(twist))
     for k in (0, 1):
         g.points(150, lambda t: rope(t, k), .0041, WITHY if k else STRAW)
     if g.level < 2:
@@ -224,30 +320,34 @@ def tails(g):
 
 
 def shawl(g):
-    """A felt triangle down the back, and the ends of it that lie over the arms.
+    """A felt shawl down the back, and the ends of it that lie over the arms.
 
-    The triangle hangs free from under the nest and follows the simulated
+    It hangs free from under the cape in deep waves, high on the left hip and
+    falling to a point below the seat on the right, and follows the simulated
     mantle. Each end is cut round the back of its sleeve and moves with the
-    arm, so nothing is stretched across the armpit. Returns where its
-    vertices begin."""
+    arm, so nothing is stretched across the armpit. Returns where its vertices
+    begin."""
     b = g.b
     s = g.s
-    split = b.width * 1.02
-    tip = np.array([-.03 * s, b.y - .11 * b.h])
-    corner = b.y + .56 * b.h
+    split = b.width * 1.10
+    tip = np.array([-.050 * s, b.y * .815])
+    left, right = b.y + .17 * b.h, b.y + .055 * b.h
 
     def crest(x):
         return b.y + b.h * (.80 - .05 * (x / b.width) ** 2)
 
     def low(x):
-        share = min(1., abs(x - tip[0]) / (split - abs(tip[0])))
-        tear = .017 * s * ragged(7 * x / split, 2., fine=.7) * (1 - share ** 6)
-        return tip[1] + (corner - tip[1]) * share ** 1.08 + tear
+        if x >= tip[0]:
+            share, end = min(1., (x - tip[0]) / (split - tip[0])), left
+        else:
+            share, end = min(1., (tip[0] - x) / (split + tip[0])), right
+        wave = .030 * s * sin(8 * x / split + 1.3) * (1 - share ** 4) * min(1., share * 5)
+        return tip[1] + (end - tip[1]) * share ** .82 + wave + .008 * s * ragged(7 * x / split, 2., fine=.7) * (1 - share ** 6)
 
     def rest(x, y, wide, v, lift):
         """A point of the back panel at this place, resting on whatever is already behind the wearer there."""
         z = b.point(pi, max(-.24, min((y - b.y) / b.h, .87)), .05)[2] - .020 * s * wide ** 2
-        z += s * (.009 * sin(9 * wide + 2 * v) + .005 * cos(17 * wide - 3 * v)) * (1 - v) ** .7
+        z += s * (.040 * sin(12 * wide + 2.0 * v + .6) + .014 * cos(25 * wide - 3 * v)) * (1 - v) ** .45 * min(1., (1 - v) * 6)
         q = np.array([x, y, z])
         ix = 105 + q[0] / (.004 * s)
         iy = q[1] / (.009 * s)
@@ -261,27 +361,19 @@ def shawl(g):
         q[2] += lift * s
         return q
 
-    def spread(x, v, lift=.010):
-        bottom = low(x)
-        return rest(x, bottom + (crest(x) - bottom) * v, x / split, v, lift)
-
     def middle(u, v):
-        return spread(-split + 2 * split * u, v)
+        x = -split + 2 * split * u
+        bottom = low(x)
+        return rest(x, bottom + (crest(x) - bottom) * v, x / split, v, .010)
     g.mantle = middle
     start = len(g.p)
     with group(g, 2):
-        if g.level < 3:
-            # A yellowed layer torn shorter on the left shows below the felt.
-            # It lies under the felt and is rested on the coat where it hangs.
-            def under(u, v):
-                wide = (2 * u - 1) * .94
-                x = wide * split
-                bottom = low(x)
-                y = bottom + (crest(x) - bottom) * v * .80
-                y -= (.050 + .028 * sin(3 * wide + 1.) + .024 * ragged(9 * wide, 5., fine=.8)) * s * (1 - v) ** 1.5
-                return rest(x, y, wide, v * .8, 0.)
-            slab(g, 30, 12, under, FRINGE, .0016, flip=True, edges=())
-        slab(g, 36, 30, middle, FELT, .0032, flip=True, edges=(0, 1, 2))
+        face = slab(g, 50, 26, middle, FELT, .0032, flip=True, edges=(0, 1, 2))
+        behind = lambda q: q - np.array([0., 0., 1.])
+        fern(g, face, (.30, .20), .25, 1, core=behind, thick=.0034)
+        fern(g, face, (.70, .36), .19, -1, core=behind, thick=.0032)
+        fern(g, face, (.47, .50), .16, 1, core=behind, thick=.0030)
+        blanket(g, face, 'v0', 80, .030, THREAD, core=behind, radius=.0017)
     with group(g, 3):
         for side in (1, -1):
             def wing(u, v, side=side):
@@ -291,33 +383,39 @@ def shawl(g):
                 q = on_arm(g, side, t, angle, .033 + .004 * sin(7 * u + 3 * v) + .004 * ragged(5 * u, 3. + side, fine=.5) * (1 - v) ** 3)
                 q[1] -= .022 * s * (1 - v) ** 2 * u
                 return q
-            slab(g, 14, 18, wing, FELT, .0032, flip=side > 0, edges=(1, 2, 3))
+            face = slab(g, 14, 18, wing, FELT, .0032, flip=side > 0, edges=(1, 2, 3))
+            if side < 0:
+                cut = Drape.arm(g, side)
+                core = lambda q, cut=cut: cut.center(.25)
+                blanket(g, face, 'u1', 26, .06, THREAD, core=core)
+                blanket(g, face, 'v0', 14, .05, THREAD, core=core)
+                fern(g, face, (.55, .30), .15, 1, core=core, thick=.0028)
     return start
 
 
-def nest(g, env):
-    """A basket of woven withies over the shoulders and the upper back.
+def cape(g, env):
+    """A cape of woven withies over the shoulders and the upper back.
 
     The shape bridges the chest and the tops of the arms, then settles on
     whatever the wearer already has on. Angles run round the neck from the
-    front; the left shoulder is a quarter turn. It is fullest on the left
-    shoulder and across the back, and narrows to a bound knot on the right
-    of the chest."""
+    front; the left shoulder is a quarter turn. It is fullest behind and over
+    the left arm, where it hangs to the elbow, and both ends are drawn in to
+    one bound knot low on the right of the chest, leaving the throat open."""
     b, s, r = g.b, g.s, g.b.r
     centre = np.array([0., b.y + .79 * b.h, .5 * (b.point(0, .79, 0)[2] + b.point(pi, .79, 0)[2])])
     y = r.pos[:, 1]
     chest = np.isin(r.major, ['Spine2_M', 'Chest_M', 'Neck_M', 'Scapula_L', 'Scapula_R']) & (y > b.y + .38 * b.h) & (y < b.y + b.h)
     cloud = [r.pos[chest]]
-    for side, far in ((1, .46), (-1, .38)):
+    for side, far in ((1, .54), (-1, .40)):
         cut = Drape.arm(g, side)
         upper = np.char.startswith(r.major, 'Shoulder_' + ('L' if side > 0 else 'R'))
         along = (r.pos - cut.sh) @ unit(cut.wr - cut.sh) / np.linalg.norm(cut.wr - cut.sh)
         cloud.append(r.pos[upper & (along < far)])
     planes = Drape.hull(np.vstack(cloud).astype(float))
-    turn = np.radians([-180, -150, -120, -90, -60, -38, -15, 10, 35, 60, 90, 120, 150, 180])
-    low = CubicSpline(turn, np.radians([-58, -55, -42, -9, -15, -17, -25, -34, -40, -40, -11, -45, -56, -58]), bc_type='periodic')
-    high = CubicSpline(turn, np.radians([36, 37, 40, 43, 32, 22, 20, 22, 28, 36, 43, 40, 37, 36]), bc_type='periodic')
-    bulk = CubicSpline(turn, [.074, .068, .056, .050, .040, .042, .036, .040, .050, .062, .080, .070, .072, .074], bc_type='periodic')
+    turn = np.radians([-180, -150, -120, -90, -60, -38, -17, 5, 35, 60, 90, 120, 150, 180])
+    low = CubicSpline(turn, np.radians([-64, -60, -38, 4, -2, -20, -31, -33, -36, -38, -25, -48, -61, -64]), bc_type='periodic')
+    high = CubicSpline(turn, np.radians([36, 37, 40, 43, 28, -3, -21, -6, 14, 30, 43, 40, 37, 36]), bc_type='periodic')
+    bulk = CubicSpline(turn, [.070, .064, .050, .040, .030, .017, .010, .024, .040, .056, .074, .068, .070, .070], bc_type='periodic')
     n, m = 96, 18
 
     def design(u, v):
@@ -340,7 +438,7 @@ def nest(g, env):
     start = len(g.p)
     g.grid(a, c, lambda u, v: at(u, v), SHADE)
     outward(g, start, lambda q: centre)
-    # Turn both rims in towards the body so nobody sees under the basket.
+    # Turn both rims in towards the body so nobody sees under the cape.
     # The lip at the neck is seen from above and the outer one from below.
     for v, seen in ((0., 1.), (1., -1.)):
         def lip(u, w, v=v):
@@ -356,32 +454,37 @@ def nest(g, env):
     return at, rise, lean
 
 
+KNOT = (radians(-17) + pi) / (2 * pi)
+
+
 def weave(g, rise):
-    """Long withies that wander round the basket and cross one another, with
-    shorter rods worked in on top and a bundle of thick rods at each rim."""
+    """Withies that cross one another on the slant all round the cape, each
+    passing over one and under the next, with a twisted bundle at either rim.
+    All of them run into the knot on the right of the chest and are bound there."""
     rng = np.random.default_rng(7)
     shades = [WITHY, WITHY, STRAW, WITHY, BARK]
-    sides = 5 if g.level == 0 else 4
-    rows = 14 if g.level < 2 else 10 if g.level < 3 else 6
-    for k in range(rows):
-        thick = rng.uniform(.0048, .0068)
-        middle = (k + .5) / rows + rng.uniform(-.012, .012)
-        sway = rng.uniform(.028, .062), rng.integers(1, 4), rng.uniform(0, 6)
-        ripple = rng.uniform(.008, .022), rng.integers(5, 10), rng.uniform(0, 6)
-        beat = rng.uniform(0, 6)
+    sides = 3
+    rods = 32 if g.level < 2 else 18 if g.level < 3 else 8
+    for k in range(rods):
+        thick = rng.uniform(.0036, .0052)
+        middle = (k + .5) / rods
+        sway = rng.uniform(.10, .26) * (1 if k % 2 else -1), int(rng.integers(2, 5)), rng.uniform(0, 6)
+        ripple = rng.uniform(.006, .016), int(rng.integers(3, 7)), rng.uniform(0, 6)
 
-        def withy(t, k=k, thick=thick, middle=middle, sway=sway, ripple=ripple, beat=beat):
-            v = middle + sway[0] * sin(2 * pi * sway[1] * t + sway[2]) + ripple[0] * sin(2 * pi * ripple[1] * t + ripple[2])
-            over = 1.1 + .9 * cos(2 * pi * 13 * t + pi * k) + .5 * sin(2 * pi * 3 * t + beat)
+        def withy(t, k=k, thick=thick, middle=middle, sway=sway, ripple=ripple):
+            # Every rod comes level into the knot and leaves it level.
+            slack = min(1., abs(near(2 * pi * t, 2 * pi * KNOT)) / .55) ** 1.2
+            v = middle + slack * (sway[0] * sin(2 * pi * sway[1] * (t - KNOT) + sway[2] * 0) + ripple[0] * sin(2 * pi * ripple[1] * t + ripple[2]))
+            over = 1.1 + .8 * cos(2 * pi * 11 * t + pi * k)
             return rise(t, min(.975, max(.025, v)), thick * over)
-        g.tube([withy(t) for t in np.linspace(0, 1, 81)], thick, shades[k % 5], sides)
-    # More of the short rods go where the basket is deepest.
+        g.tube([withy(t) for t in np.linspace(0, 1, 97)], thick, shades[k % 5], sides)
+    # More short rods go where the cape is deepest.
     spots = np.linspace(0, 1, 97)[:-1]
     depth = np.array([g.tall(u) for u in spots]) ** 2
-    for j in range(26 if g.level < 2 else 12 if g.level < 3 else 0):
-        start, span = rng.choice(spots, p=depth / depth.sum()) - .08, rng.uniform(.10, .26)
-        level, climb = rng.uniform(.12, .88), rng.uniform(-.5, .5)
-        thick = rng.uniform(.0042, .0058)
+    for j in range(15 if g.level < 2 else 8 if g.level < 3 else 0):
+        start, span = rng.choice(spots, p=depth / depth.sum()) - .08, rng.uniform(.10, .24)
+        level, climb = rng.uniform(.12, .88), rng.uniform(-.9, .9)
+        thick = rng.uniform(.0040, .0054)
         phase = rng.uniform(0, 6)
 
         def stray(t, start=start, span=span, level=level, climb=climb, thick=thick, phase=phase):
@@ -389,17 +492,23 @@ def weave(g, rise):
             return rise(start + span * t, v, thick * (.3 + 2.6 * sin(pi * t) ** .5) + .003 * sin(9 * t + phase))
         g.tube([stray(t) for t in np.linspace(0, 1, max(9, round(80 * span)))], thick, shades[(j + 2) % 5], 4)
     # Both rims are bundles of thick rods that turn slowly round one another.
-    for v, strands, thick in ((.972, 4, .0068), (.03, 3, .0058)):
+    for v, strands, thick in ((.972, 3, .0062), (.03, 2, .0050)):
         for k in range(strands if g.level < 3 else 2):
             def rod(t, v=v, k=k, strands=strands, thick=thick):
                 wind = 2 * pi * (2 * t + k / strands)
                 return rise(t, v + .021 * cos(wind), thick * (1.1 + 1.15 * (1 + sin(wind))) + .002 * sin(2 * pi * 9 * t + k))
-            g.tube([rod(t) for t in np.linspace(0, 1, 81)], thick, shades[(k + 1) % 5], sides)
-    # Bound on the right of the chest with a few turns of split withy.
+            g.tube([rod(t) for t in np.linspace(0, 1, 73)], thick, shades[(k + 1) % 5], 4)
     if g.level < 3:
-        for k in range(6):
-            u = (radians(-38) + pi) / (2 * pi) + (k - 2.5) * .0085
-            g.tube([rise(u + .004 * sin(7 * v + k), v, .0165 * sin(pi * min(1, max(0, v))) ** .4 + .002 * sin(k * 2.2)) for v in np.linspace(-.04, 1.04, 19)], .0046, STRAW if k % 2 else WITHY, sides)
+        # Bound with a few turns of split withy, the cut ends standing out beyond.
+        for k in range(8):
+            u = KNOT + (k - 3.5) * .0058
+            g.tube([rise(u + .003 * sin(7 * v + k), v, .0190 * sin(pi * min(1, max(0, v))) ** .4 + .002 * sin(k * 2.2)) for v in np.linspace(-.30, 1.30, 17)], .0048, STRAW, 5)
+        for k in range(9):
+            v = .15 + .70 * rng.random()
+            reach = rng.uniform(.030, .075)
+            root = rise(KNOT - .012, v, .012)
+            way = unit(rise(KNOT - .030, v + rng.uniform(-.5, .5), .020 + reach) - root)
+            g.tube([root, root + way * reach * .6 * g.s + np.array([0, .004 * g.s, 0]), root + way * reach * g.s], rng.uniform(.0036, .0048), shades[k % 5], sides)
 
 
 def growth(g, at, rise, lean):
@@ -449,60 +558,16 @@ def growth(g, at, rise, lean):
     g.full = detailed
 
 
-def companion(g, seat, face):
-    """The leshy rides on the left shoulder with its legs over the front of the basket."""
-    across = unit(np.cross([0, 1, 0], face))
-
-    def local(x, y, z):
-        return seat + g.s * (across * x + np.array([0, y, 0]) + face * z)
-    g.bead(local(0, .029, 0), (.029, .040, .024), BARK)
-    g.bead(local(0, .082, .01), (.043, .043, .041), BARK)
-    for j in range(7):
-        # A ruff of small leaves round the neck.
-        def ruff(u, v, j=j):
-            a = 2 * pi * j / 7 + .5 * (u - .5) * sin(pi * v) ** .7
-            reach = .020 + .034 * v
-            return local(reach * sin(a), .060 - .030 * v + .004 * sin(pi * u), .004 + reach * cos(a) * .9)
-        for under in (0, 1):
-            start = len(g.p)
-            g.grid(3, 4, lambda u, v: ruff(u, v) + np.array([0, -.0008 * g.s * under, 0]), LEAF)
-            outward(g, start, (lambda q: q + np.array([0, 1, 0])) if under else (lambda q: q - np.array([0, 1, 0])))
-    for d in (-1, 1):
-        g.bead(local(d * .016, .085, .048), .005, SHADE)
-        g.bead(local(d * .016 - .0014, .086, .052), .00182, petal)
-        g.points(12, lambda t: local(d * (.022 + .018 * t), .049 - .049 * t, .008 + .028 * t), .0075, BARK)
-        g.bead(local(d * .04, 0, .036), (.009, .008, .01), BARK)
-        g.points(15, lambda t: local(d * (.009 + .011 * t), .008 - .092 * t * t, .016 + .044 * sin(t * 2.15)), .008, BARK)
-        g.bead(local(d * .021, -.085, .054), (.009, .008, .014), SHADE)
-    g.points(14, lambda t: local(.032 * (t - .5), .067 + .022 * (t - .5) ** 2, .048), .00194, SHADE)
-    g.bead(local(0, .078, .05), .004, STRAW)
-    # Its cap is three rounds of leaves, one above another, ending in a point.
-    for tier, (count, wide, high) in enumerate(((9, 1., .143), (7, .74, .176), (5, .46, .205))):
-        for j in range(count):
-            def leaf(u, v, j=j, count=count, wide=wide, high=high, tier=tier):
-                a = 2 * pi * (j + .5 * tier) / count + .74 * (u - .5) * sin(pi * v) ** .61
-                reach = .055 * wide * sin(v * 1.73)
-                return local(reach * sin(a), high - .048 * v + .006 * cos(j) * v + .005 * sin(pi * u), .01 + reach * cos(a))
-            crown = local(0, high - .045, .01)
-            for under in (0, 1):
-                start = len(g.p)
-                g.panel(4 if tier else 6, 5 if tier else 6, lambda u, v: leaf(u, v) + (crown - leaf(u, v)) * .035 * under, LEAF)
-                outward(g, start, (lambda q: 2 * q - crown) if under else (lambda q: crown))
-            if not tier:
-                g.points(12, lambda v: leaf(.5, v), .00131, BARK)
-    g.points(9, lambda v: local(.006 * sin(3 * v), .200 + .034 * v, .010), .0034, LEAF)
-    g.bead(local(0, .238, .010), (.006, .012, .006), LEAF)
-
-
 def cut(g):
+    neck = Drape.Neck(g)
     with group(g, 0):
         sleeves(g)
         g.after_sleeves = len(g.p)
-        shirt(g)
+        shirt(g, neck)
         vest(g)
         strap(g)
         sash(g)
-        g.neckband(FELT, SHIRT, FRINGE, 'coat')
+        cowl(g)
     fitted = len(g.p)
     with group(g, 1):
         tails(g)
@@ -512,73 +577,156 @@ def cut(g):
     env.lay(g, 0, fitted)
     env.lay(g, start)
     with group(g, 3):
-        at, rise, lean = nest(g, env)
+        at, rise, lean = cape(g, env)
         weave(g, rise)
         growth(g, at, rise, lean)
-        u = (radians(78) + pi) / (2 * pi)
-        if g.level < 3:
-            companion(g, rise(u, .26, .004), unit(np.array([sin(.55), 0, -cos(.55)])))
     with group(g, 0):
-        # The cup of the Fisher King, pinned where the basket crosses the heart.
+        # The cup of the Fisher King, pinned where the cape crosses the heart.
         if g.level < 3:
             from Insignia import brooch
             pin = len(g.p)
-            brooch(g, .40, .735, .075, gold, 1.9)
+            brooch(g, .34, .715, .075, gold, 1.9)
             g.pin = (pin, len(g.p))
 
 
-def legs(g):
-    """Baggy brown wool that bunches over the boot tops, a thorn stitched in red down the right thigh."""
-    def trim(g, at, side, k, h, bottom, top):
+def trousers(g, leg):
+    """Rough brown wool, loose and much creased, pushed into the tops of the
+    boots. A thorn is stitched in red down the right thigh."""
+    s, k, h = g.s, leg.knee, leg.hip
+    WOOL, SEAM = brown, belt
+    tuck = k * .935
+
+    def ease(angle, y, side):
+        t = leg.t(y)
+        if y < tuck - k * .03:
+            return .0050
+        swell = .017 + .009 * exp(-((t - 1.06) / .16) ** 2) + .006 * exp(-((t - 1.45) / .30) ** 2) - .009 * blend(t, 1.62, 1.95)
+        # Pushed-down cloth lies in rings above the boot and behind the knee.
+        rings = sin(46 * t + 1.6 * cos(2 * angle + side) + 2.1 * side) + .55 * sin(71 * t + 3 * angle + side)
+        swell += .0040 * rings * (.40 + 1.1 * exp(-((t - 1.04) / .20) ** 2) + .5 * exp(-((t - 1.62) / .14) ** 2))
+        swell += .0028 * sin(4 * angle + 6 * t + side) * blend(t, 1.0, 1.3)
+        return .0050 + (swell - .0050) * blend(y, tuck - k * .03, tuck + k * .05)
+    leg.cloth(WOOL, ease, 40, 62)
+    for side in (-1, 1):
         if g.level < 3:
-            g.tube([at(.5, y, .0006) for y in np.linspace(bottom, top, 50)], .0022, belt)
-        if side != -1:
-            return
-
-        def vine(t, across=0., along=0.):
-            u = .285 + .040 * t + .017 * sin(t * 9) + .006 * cos(t * 22) + across
-            return at(u, k + (h - k) * (.13 + .56 * t + along), .004)
-        g.tube([vine(t) for t in np.linspace(0, 1, 33)], .0035, red, 6)
-        for j in range(9):
-            t = .06 + .105 * j
+            g.tube([leg.at(side, pi / 2, y, ease(pi / 2, y, side), .0008) for y in np.linspace(tuck, leg.waist, 46)], .0024, SEAM, 4)
+    if g.level < 3:
+        def thorn(t, across=0., along=0.):
+            y = k + (h - k) * (.14 + .62 * t + along)
+            angle = .42 + .10 * t + .13 * sin(t * 9) + .05 * cos(t * 21) + across
+            return leg.at(-1, angle, y, ease(angle, y, -1), .0036)
+        g.tube([thorn(t) for t in np.linspace(0, 1, 37)], .0034, red, 6)
+        for j in range(10):
+            t = .05 + .095 * j
             sign = (-1) ** j
-            g.tube([vine(t, sign * w * .052, .070 * w * w) for w in np.linspace(0, 1, 8)], .0021, red)
+            g.tube([thorn(t, sign * w * .34, .060 * w * w) for w in np.linspace(0, 1, 8)], .0022, red, 4)
             if g.level < 2 and j % 2:
-                g.tube([vine(t + .05, -sign * w * .030, .034 * w) for w in np.linspace(0, 1, 5)], .0016, red)
-    return dict(fit=.019, crease=1.9, bag=.011, at=.97, over=.21, trim=trim)
+                g.tube([thorn(t + .045, -sign * w * .20, .030 * w) for w in np.linspace(0, 1, 5)], .0017, red, 4)
 
 
-def boots(g):
-    """Tall plain boots with a broad cuff folded down, a strap and buckle at the ankle."""
-    def trim(g, shaft, shoe, cuff, side):
-        s = g.s
-        g.ring(cuff, .02, .0040, belt)
-        g.ring(cuff, .97, .0030, belt)
-        if g.level > 2:
-            return
+def shoes(g, foot):
+    """Tall soft boots, much wrinkled, with a broad cuff turned down below the
+    knee and worked with a vine. A strap lies round the ankle."""
+    s, leg = g.s, foot.leg
+    k = leg.knee
+    HIDE, CUFF, SOLE, SEAM, VINE = brown, suede, belt, cord, quilt
+    top = k * .935
+    ankle = foot.ankle + .050 * s
+    long = foot.long + .024 * s
+    back = foot.back + .012 * s
+    thick = .014 * s
+    ax, az = foot.x, foot.z
+    for side in foot.sides():
+        def loose(angle, v, side=side):
+            # Soft leather sinks into folds, most of them above the ankle.
+            folds = sin(24 * v + 2 * cos(3 * angle - 4 * v) + side) + .45 * sin(43 * v + 2 * angle)
+            return max(.0070, .0150 + .0072 * folds * (.40 + .9 * exp(-(v / .30) ** 2) + .5 * exp(-((v - .62) / .2) ** 2)) * min(1, v * 7) + .0026 * cos(9 * angle + 3 * v))
 
-        def band(u, v):
-            turn = 2 * pi * u - pi
-            return shaft(u, .062 + .080 * v - .046 * cos(turn), .0065 * s)
-        g.patch(40, 3, band, brown, side < 0)
-        for v in (0., 1.):
-            g.ring(band, v, .0019, belt)
-        # The buckle sits on the outside of the ankle.
+        def shaft(u, v, lift=0., side=side):
+            angle = 2 * pi * u
+            y = ankle + (top - ankle) * v
+            return leg.at(side, angle, y, loose(angle, v), lift)
+        g.patch(44, 26, shaft, HIDE, side < 0)
 
-        def frame(k):
-            x, y = [(-.028, -.25), (.028, -.25), (.028, 1.25), (-.028, 1.25), (-.028, -.25)][k]
-            return shaft(.75 + x, .062 + .080 * y, .011 * s)
-        g.tube([frame(k) for k in range(5)], .0031, gold)
-        g.tube([shaft(.75, .062 + .080 * .5, .0125 * s), shaft(.778, .062 + .080 * .5, .012 * s)], .0023, gold)
-        # A seam down the front of the shaft, and a stitched toe cap.
-        g.tube([shaft(.5, v, .0015 * s) for v in np.linspace(.16, 1 - g.turned['depth'], 24)], .0021, belt)
-        if g.level < 2:
-            def cap(u, v):
-                return shoe(.293 + .414 * u, 1.35 + .091 * sin(pi * u) + .054 * v, .002)
-            g.patch(26, 3, cap, belt, side < 0, (.1, .38, .55, .084))
-            g.stitch(cap, .51, 33, r=.0012)
-            g.stitch(cuff, .12, 40, cord, r=.0012)
-    return dict(depth=.31, flare=.013, cloth=brown, trim=trim)
+        # The cuff is turned down from the top and stands away from the leg below.
+        def cuff(u, v, side=side):
+            angle = 2 * pi * u
+            y = top - k * .205 * (1 - v) * (1 + .05 * sin(angle + side))
+            return leg.at(side, angle, y, loose(angle, 1.) + .004, .004 + .017 * (1 - v) ** .8 + .002 * sin(5 * angle + 3 * v))
+        face = slab(g, 44, 7, cuff, CUFF, .0034, flip=side < 0, edges=(2,))
+        g.patch(44, 2, lambda u, v: cuff(u, 1.) + (shaft(u, .97, -.004) - cuff(u, 1.)) * v, CUFF, side < 0)
+        if g.level < 3:
+            # A vine runs round the cuff, throwing a curl up and a curl down by turns.
+            out = lambda q, side=side: leg.middle(side, q[1])
+            couch(g, face, [(u, .50 + .16 * sin(2 * pi * 4 * u)) for u in np.linspace(0, 1, 49)], .0026, VINE, core=out)
+            wide, tall = Drape.span(face)
+            for j in range(8):
+                u = (j + .5) / 8
+                sign = 1 if j % 2 else -1
+                root = np.array([u, .50 + .16 * sin(2 * pi * 4 * u)])
+                coil = crozier((0, 0), (.6, sign * .8), .020 * s, sign, 1.2, 12)
+                couch(g, face, [(root[0] + x / wide, root[1] + y_ / tall) for x, y_ in coil], .0021, VINE, core=out)
+            g.tube([shaft(.0, v, .0016) for v in np.linspace(.10, .78, 22)], .0020, SEAM, 4)
+
+        # The foot: a round toe a little turned up, and a stout sole with a low heel.
+        def plan(u, grow=0., side=side):
+            turn = 2 * pi * u
+            f = .5 - .5 * cos(turn)
+            inner, outer, high = foot.section(min(max(f * foot.long / long, 0.), 1.))
+            half = .5 * foot.wide * (.74 + .28 * blend(f, .10, .62) - .12 * blend(f, .78, 1.)) + .007 * s + grow
+            spread = np.sign(sin(turn)) * abs(sin(turn)) ** .66
+            lift = .010 * s * blend(f, .78, 1.) ** 2
+            return np.array([side * (.5 * (inner + outer) + half * spread), lift, back - f * long + grow * cos(turn)]), f
+
+        def welt(u):
+            q, f = plan(u, .0035 * s)
+            q[1] += thick
+            return q
+
+        def wall(u):
+            q, f = plan(u)
+            q[1] += thick + (.028 + .008 * blend(f, .6, .2)) * s
+            return q
+
+        def girth(u):
+            q, f = plan(u)
+            pull = .30 + .22 * blend(f, .40, .95)
+            q[0] += (side * ax - q[0]) * pull
+            q[2] += (az - .026 * s - q[2]) * pull * .80
+            reach = max(0., min(1., (back - q[2]) / foot.long))
+            q[1] = max(thick + .044 * s, foot.section(reach)[2] * (.70 + .30 * blend(f, .25, .85)) + .014 * s)
+            return q
+
+        def collar(u, side=side):
+            # Round the ankle the same way as round the sole: heel behind, outside out.
+            return shaft(.5 - u, 0.)
+        upper = Drape.through([welt, wall, girth, collar])
+        g.patch(44, 18, upper, HIDE, side > 0)
+
+        def sole(u, v):
+            q, f = plan(u, .0035 * s)
+            q[1] = (q[1] + thick) * v - .001 * (1 - v) + (0 if v else .006 * s * blend(f, .30, .36) * (1 - blend(f, .80, 1.)))
+            return q
+        g.patch(44, 3, sole, SOLE, side > 0, (0, .32, 1, .12))
+
+        def tread(u, v):
+            q = sole(u, 0.)
+            middle = np.array([side * ax, q[1], back - .5 * long])
+            return q + (middle - q) * v
+        g.patch(44, 4, tread, SOLE, side < 0)
+        if g.level < 3:
+            g.ring(lambda u, v: welt(u), 0, .0030, SOLE)
+            g.stitch(lambda u, v: welt(u) + [0, .004 * s, 0], 0, 54, SEAM, r=.0011)
+            g.points(21, lambda t: upper(.5, .12 + .80 * t) + [0, .0014 * s, 0], .0018, SEAM)
+        # A strap passes round the ankle, low over the instep and high behind the heel.
+        def band(u, v, side=side):
+            angle = 2 * pi * u
+            y = ankle + (.012 + .030 * v + .010 * (1 - cos(angle))) * s
+            return leg.at(side, angle, y, .0135 + .0048 * 1.6, .0030 + .0012 * sin(pi * v))
+        g.patch(40, 3, band, CUFF, side < 0)
+        if g.level < 3:
+            for v in (0., 1.):
+                g.ring(band, v, .0017, SOLE)
 
 
 def head(g, at):

@@ -1,12 +1,12 @@
 """Outfits cut to their own concept sheet.
 
-cuts    builds the upper garment
-legs    says how the trousers fit and draws their trimmings
-boots   says how the cuff is turned and draws the boot's fittings
-heads   builds the headpiece on its band
+cuts      builds the upper garment
+trousers  draws the trousers on the measured legs
+shoes     draws the footwear round the measured feet
+heads     builds the headpiece on its band
 """
 import Hedge
 cuts={'Hedgewalker':Hedge.cut}
-legs={'Hedgewalker':Hedge.legs}
-boots={'Hedgewalker':Hedge.boots}
+trousers={'Hedgewalker':Hedge.trousers}
+shoes={'Hedgewalker':Hedge.shoes}
 heads={'Hedgewalker':Hedge.head}
