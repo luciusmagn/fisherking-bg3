@@ -107,6 +107,18 @@ def inspect(file, level, bare, body=None):
             if not hit.any():
                 seen = True
                 break
+            if turn is None:
+                # Where the body swells out through a coarse copy of the cloth, the hidden
+                # skin stands a little outside it. None of that skin is drawn. What matters
+                # there is whether the cloth can be looked under, so look out from just
+                # beneath the cloth instead of from the skin.
+                met = t[hit & ~either_all[pick]]
+                if len(met):
+                    nearest = float(met[np.argmin(abs(met))])
+                    if nearest < 0:
+                        origin = skin[i] + n * (nearest - .002)
+                        rel = middle - origin
+                        apart = (rel * rel).sum(1)
         if seen:
             exposed += 1
             if worst is None or far[i] < far[worst]:
