@@ -865,6 +865,19 @@ def separate(position, normal, uv):
                 continue
             step = 4 * float(np.spacing(np.float16(max(uv[vertex, 0], .01))))
             uv[vertex, 0] += -k * step if uv[vertex, 0] > .5 else k * step
+    # A second look. Twins whose first neighbour in that place faced another
+    # way were passed over above, though they are alike among themselves.
+    half = uv.astype(np.float16)
+    key = np.column_stack([np.round(position.astype(np.float64) * 1e5), half.astype(np.float64) * 1e6, np.round(normal.astype(np.float64) * 127)]).astype(np.int64)
+    _, inverse, counts = np.unique(key, axis=0, return_inverse=True, return_counts=True)
+    inverse = inverse.ravel()
+    twins = np.flatnonzero(counts[inverse] > 1)
+    order = twins[np.argsort(inverse[twins], kind='stable')]
+    if len(order):
+        for group in np.split(order, np.flatnonzero(np.diff(inverse[order])) + 1):
+            for k, vertex in enumerate(group[1:], 1):
+                step = 4 * float(np.spacing(np.float16(max(uv[vertex, 0], .01))))
+                uv[vertex, 0] += -k * step if uv[vertex, 0] > .5 else k * step
     return uv
 
 
