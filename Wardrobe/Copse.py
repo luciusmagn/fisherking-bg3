@@ -1,8 +1,9 @@
 """The Coppicer, cut from its concept sheet in art/Armour/May King.
 
 A linen shirt open at the throat with the sleeves rolled, under a buckskin
-jerkin: a front and a back joined by straps over the shoulders and tied
-together down both sides, whipped round every edge with thong, with a broad
+jerkin in one piece with a hole for the head, the front running on over the
+shoulders into the back, tied together down both sides under the arms and
+whipped round every edge with thong, with a broad
 band of plaited rush let in across the chest. A linen sash knotted on the
 right hip with its two ends hanging, a patch pocket on the left, and a green
 kilt slit at both sides. Left and right are the wearer's.
@@ -72,19 +73,41 @@ def shirt(g, neck):
 
 
 def vest(g):
-    """Buckskin in two pieces, front and back, joined over the shoulders and tied under the arms."""
+    """Buckskin in one piece with a hole for the head: the front and the back run on
+    over the shoulders into each other, and are tied together under the arms."""
     pt = g.b.point
     low, edge = -.160, 1.40
     core = axis(g)
+    before = len(g.p)
+
+    # Over each shoulder the leather lies from well out past the shirt's collar to a
+    # little short of the point of the shoulder, where the shirt shows.
+    widest = min(abs(pt(pi / 2, .945, .0185)[0]), abs(pt(-pi / 2, .945, .0185)[0]))
+    outer = min(.90 * g.b.width, .95 * widest)
+    inner = outer - .050 * g.s
+
+    def reach(x, back):
+        """The angle from the middle of the front or back at which the panel's top is x out from the middle."""
+        lo, hi = 0., pi / 2
+        for _ in range(24):
+            mid = (lo + hi) / 2
+            if abs(pt(pi + mid if back else mid, .945, .0185)[0]) < x:
+                lo = mid
+            else:
+                hi = mid
+        return (lo + hi) / 2
+    span = {back: (reach(inner, back), reach(outer, back)) for back in (False, True)}
 
     def top(a, back):
         over = abs(a)
-        if over < .32:
-            neck = .945 - (.030 if back else .165) * (1 - (over / .32) ** (2. if back else 1.4))
+        a0, a1 = span[back]
+        if over < a0:
+            # A deep round neck in front, nearly straight across behind.
+            neck = .945 - (.030 if back else .160) * (1 - (over / a0) ** (2.6 if back else 1.8))
         else:
             neck = .945
-        # The strap ends at the armhole, which is cut down to the rush band.
-        return neck - (.945 - .640) * blend(over, .74, 1.02)
+        # Past the strap the armhole is cut down to the rush band.
+        return neck - (.945 - .640) * blend(over, a1, a1 + .30)
     pieces = {}
     for back in (False, True):
         def at(u, v, back=back):
@@ -101,9 +124,13 @@ def vest(g):
         for name in ('u0', 'u1'):
             blanket(g, face, name, 30, .030, THONG, radius=.0021, core=core, hi=.60)
         if g.level < 2:
-            for k in range(15):
-                u = .385 + .23 * (k + .5) / 15
-                couch(g, face, [(u, .996), (u + .005, .968)], .0019, THONG, core=core, sides=3)
+            # And round the neck and the armholes: everywhere along the top but where it runs on over the shoulder.
+            a0, a1 = span[back]
+            for lo, hi in ((0., .5 - a1 / (2 * edge)), (.5 - a0 / (2 * edge), .5 + a0 / (2 * edge)), (.5 + a1 / (2 * edge), 1.)):
+                count = max(3, round((hi - lo) * 66))
+                for k in range(count):
+                    u = lo + (hi - lo) * (k + .5 + .2 * sin(2.7 * k)) / count
+                    couch(g, face, [(u, .996), (u + .005, .968)], .0019, THONG, core=core, sides=3)
 
         # A broad band of plaited rush is let in across the chest, a twisted cord along each edge.
         def band(u, v, back=back):
@@ -114,7 +141,23 @@ def vest(g):
             for v in (0., 1.):
                 for k in (0, 1):
                     g.points(97, lambda u, v=v, k=k: strip(u, v) + unit(strip(u, v) - core(strip(u, v))) * (.0036 + .0022 * cos(2 * pi * 30 * u + k * pi)) * g.s + np.array([0, .0026 * g.s * sin(2 * pi * 30 * u + k * pi), 0]), .0026, THONG if k else VEST)
-    # Thongs tie the two pieces together down each side, each in a bow.
+    # Over each shoulder the front runs on into the back, lying on the shirt: each
+    # slice across the strap is laid round the shoulder just outside whatever is
+    # outermost there, measured along rays from inside the shoulder.
+    cloth = Drape.samples(g, before)
+    n, m = 10, 18
+    for side in (-1, 1):
+        xs = [inner + (outer - inner) * i / n for i in range(n + 1)]
+        fronts = [pt(side * reach(x, False), .945, .0185) for x in xs]
+        rears = [pt(pi - side * reach(x, True), .945, .0185) for x in xs]
+        over = Drape.over_shoulder(g, cloth, fronts, rears)
+        out = Drape.normals(over)
+        inside = np.array([side * .5 * (inner + outer), over[:, :, 1].mean() - .09 * g.s, over[:, :, 2].mean()])
+        face = slab(g, n, m, sampler(over), VEST, .0030, flip=bool((out * (over - inside)).sum() < 0), edges=(0, 1))
+        # Whipped along the neck and the armhole like every other edge.
+        for name in ('u0', 'u1'):
+            blanket(g, face, name, 13, .10, THONG, radius=.0021, core=lambda q, inside=inside: inside)
+    # Thongs tie the front to the back down each side under the arms, each in a bow.
     if g.level < 3:
         for side in (-1, 1):
             for t in (.56, .40, .28, .04, -.08):
