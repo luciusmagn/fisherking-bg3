@@ -87,7 +87,7 @@ NOBLE = {
 STARTERS = ('Ferryman', 'Murmur', 'Ranks', 'Coppicer', 'Watch')
 # Outfits cut to their own concept sheet. Nothing on their sheets comes from
 # the shared swatches: beads, stitches and caps take each item's own colours.
-OWN = ('Coppicer', 'FirstCall', 'Hedgewalker', 'MayRevel', 'ThornGuard',)
+OWN = ('Coppicer', 'FirstCall', 'Hedgewalker', 'MayRevel', 'ThornGuard', 'Turnkey',)
 BROWN_WOOL = dict(kind='wool', colour='4a3b31', thread='7d6a55', flecks=('7a6756', '2c2420'))
 
 # Per outfit: (item, swatch) or (item, swatch, 'big') -> changes.
@@ -226,15 +226,29 @@ OUTFITS = {
         ('Head', 'cord'): dict(kind='wood', colour='ad8450'),
         ('Head', 'rose'): dict(kind='leaf', colour='6f8c3a'),
     },
-    # Faded blue gambeson in upright channels, a charcoal wool half-cape with
-    # raw edges, brown waistcoat and bracers.
+    # A slate-blue gambeson quilted in upright channels over a linen shirt, a
+    # corset belt of dark leather, a cape of coarse charcoal wool with raw
+    # edges and the gate sewn on in tape, an iron key, brown breeches and boots.
     'Turnkey': {
-        ('Body', 'ink'): dict(kind='quilt', colour='414d60', thread='8a7a62', channel=26.),
-        ('Body', 'belt', 'big'): dict(kind='wool', colour='3b3531', edge='raw', flecks=('5a5048', '1f1b19')),
-        ('*', 'belt'): dict(colour='4a372b'),
-        ('*', 'cord'): dict(colour='b5a98f'),
-        ('Legs', 'ink'): dict(kind='wool', colour='3f342e', thread='6e5b4c', flecks=('5d4f45', '241c18')),
-        ('Boots', 'ink'): dict(kind='leather', colour='3f342e'),
+        ('Body', 'linen'): dict(kind='linen', colour='c9b99a', thread='a39474'),
+        ('Body', 'blue'): dict(kind='canvas', colour='3d4559', thread='9a8a6a'),
+        ('Body', 'brown'): dict(kind='leather', colour='4a3628', thread='8f7350', edge='burnish'),
+        ('Body', 'belt'): dict(kind='leather', colour='38281f', thread='8f7350', edge='burnish'),
+        ('Body', 'orange'): dict(kind='leather', colour='5c4330', thread='a98a5e', edge='burnish'),
+        ('Body', 'ink'): dict(kind='wool', colour='453e38', flecks=('6a6055', '26211e'), thread='5a5048', edge='raw'),
+        ('Body', 'willow'): dict(kind='wool', colour='3b3530', flecks=('5d554c', '201c19'), thread='4f463f', edge='raw'),
+        ('Body', 'wine'): dict(kind='wool', colour='57483a', flecks=('77664f', '332a20'), edge=None),
+        ('Body', 'ivory'): dict(kind='homespun', colour='b3a283', thread='8d7c5e', edge=None),
+        ('Body', 'cord'): dict(kind='cord', colour='b9a57e'),
+        ('Body', 'quilt'): dict(kind='metal', colour='4b4743'),
+        ('Legs', 'brown'): dict(kind='wool', colour='4b3a2f', thread='7a6450', flecks=('6a5646', '2a201a'), share=.55),
+        ('Legs', 'belt'): dict(kind='wool', colour='3a2d25'),
+        ('Legs', 'red'): dict(kind='cord', colour='8c2f26'),
+        ('Boots', 'brown'): dict(kind='leather', colour='5a4333', thread='9a7f5c'),
+        ('Boots', 'suede'): dict(kind='leather', colour='624a38', thread='9a7f5c', edge='burnish'),
+        ('Boots', 'belt'): dict(kind='leather', colour='33251d'),
+        ('Boots', 'cord'): dict(kind='cord', colour='a08460'),
+        ('Head', 'quilt'): dict(kind='metal', colour='4b4743'),
     },
     # Black-plum brigandine and cloak, oxblood velvet, fine gold at the edges.
     'WoundedCrown': {

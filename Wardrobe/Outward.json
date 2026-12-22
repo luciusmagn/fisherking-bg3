@@ -1,10 +1,4 @@
 {
- "Turnkey": {
-  "Body": [
-   {"order": 512, "swatch": "linen", "n": 3, "m": 11, "rect": [0.0, 0.0, 1.0, 1.0], "cells": true, "facing": [0.741, 0.0, 0.671], "area": 28.54, "why": "met from behind 1231 times against 0"},
-   {"order": 514, "swatch": "belt", "n": 3, "m": 11, "rect": [-0.0, 0.0, 1.0, 1.0], "cells": false, "facing": [-0.741, 0.0, -0.671], "area": 28.54, "why": "met from behind 1082 times against 0"}
-  ]
- },
  "WoundedCrown": {
   "Head": [
    {"order": 28, "swatch": "belt", "n": 6, "m": 11, "rect": [-0.0, 0.0, 1.0, 1.0], "cells": true, "facing": [0.048, 0.041, 0.998], "area": 5.46, "why": "met from behind 901 times against 405"},
