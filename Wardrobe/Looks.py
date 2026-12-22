@@ -87,7 +87,7 @@ NOBLE = {
 STARTERS = ('Ferryman', 'Murmur', 'Ranks', 'Coppicer', 'Watch')
 # Outfits cut to their own concept sheet. Nothing on their sheets comes from
 # the shared swatches: beads, stitches and caps take each item's own colours.
-OWN = ('Coppicer', 'FirstCall', 'Hedgewalker', 'LivingCourt', 'MayRevel', 'ThornGuard', 'Turnkey', 'WarCry', 'Whisper',)
+OWN = ('Coppicer', 'FirstCall', 'Hedgewalker', 'LivingCourt', 'MayRevel', 'ThornGuard', 'Turnkey', 'WarCry', 'Watch', 'Whisper',)
 BROWN_WOOL = dict(kind='wool', colour='4a3b31', thread='7d6a55', flecks=('7a6756', '2c2420'))
 
 # Per outfit: (item, swatch) or (item, swatch, 'big') -> changes.
@@ -142,12 +142,29 @@ OUTFITS = {
         ('Head', 'rose'): dict(kind='leaf', colour='6f8c3a'),
         ('Head', 'petal'): dict(kind='linen', colour='efe6cf'),
     },
-    # Taupe coat quilted in upright channels, ink-blue canvas trim with ochre
-    # stitching, dark leather straps, dark wool trousers.
+    # A sleeveless coat of taupe linen quilted in upright channels, faced and
+    # bound in dark blue wool, over a blue woollen shirt; dark leather straps
+    # and belt, a small iron key on a blue cord, brown wool trousers and boots.
     'Watch': {
-        ('Body', 'quilt'): dict(colour='a58f78', thread='cdc1aa', channel=30.),
-        ('*', 'ink'): dict(kind='canvas', colour='2e384b', thread=OCHRE, rows=1),
-        ('Legs', 'belt'): dict(kind='wool', colour='45362e', thread='6e5b4c', flecks=('67564a', '2a201b')),
+        ('Body', 'quilt'): dict(kind='homespun', colour='8f8371', thread='5f574c'),
+        ('Body', 'blue'): dict(kind='wool', colour='2f3648', flecks=('4a5268', '1c2130'), thread='b9a57e', edge='hem'),
+        ('Body', 'ink'): dict(kind='wool', colour='30374a', flecks=('4b5368', '1d2231'), thread='4a5268'),
+        ('Body', 'brown'): dict(kind='leather', colour='4a3829', thread='8f7350', edge='burnish'),
+        ('Body', 'belt'): dict(kind='leather', colour='38291f', edge='burnish'),
+        ('Body', 'ivory'): dict(kind='homespun', colour='b8ad98', thread='8d8370', edge=None),
+        ('Body', 'cord'): dict(kind='cord', colour='b9a57e'),
+        ('Body', 'orange'): dict(kind='metal', colour='5a5651'),
+        ('Body', 'red'): dict(kind='cord', colour='3d4f7c'),
+        ('Body', 'petal'): dict(kind='cord', colour='c99a3a'),
+        ('Legs', 'brown'): dict(kind='wool', colour='46362c', thread='6e5a4a', flecks=('63503f', '281e18'), share=.55),
+        ('Legs', 'belt'): dict(kind='wool', colour='372a22'),
+        ('Legs', 'red'): dict(kind='cord', colour='8c2f26'),
+        ('Boots', 'brown'): dict(kind='leather', colour='5c4534', thread='9a7f5c'),
+        ('Boots', 'suede'): dict(kind='leather', colour='554030', thread='9a7f5c', edge='burnish'),
+        ('Boots', 'belt'): dict(kind='leather', colour='33251d'),
+        ('Boots', 'cord'): dict(kind='cord', colour='a08460'),
+        ('Head', 'blue'): dict(kind='wool', colour='2f3648', flecks=('4a5268', '1c2130'), thread='b9a57e'),
+        ('Head', 'cord'): dict(kind='cord', colour='b9a57e'),
     },
     # Felted teal mantle lined in burnt orange and whipped with ochre thread,
     # over leather cut like wing feathers.
