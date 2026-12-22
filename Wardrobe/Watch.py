@@ -120,7 +120,7 @@ def gate(g, at, lean, wide, tall, strip=.0125, lift=.0022):
 
 
 def sleeves(g):
-    """The shirt's sleeves, gathered into buttoned cuffs, and the bound shoulders of the coat over them."""
+    """The shirt's sleeves, gathered into buttoned cuffs."""
     for side in (-1, 1):
         g.sleeve(side, -.20, .875, SHIRT, .014, None, .026, seam=SHIRT)
         cuff = g.sleeve(side, .862, .952, SHIRT, .0062, None)
@@ -129,8 +129,6 @@ def sleeves(g):
                 g.tube([cuff(i / 24, v) for i in range(25)], .0015, THREAD)
             for v in (.30, .70):
                 g.bead(cuff(.72, v), .0040, DARK)
-        cap = g.sleeve(side, -.20, .050, QUILT, .024, None, 0, seam=QUILT)
-        g.tube([cap(i / 32, .985) for i in range(33)], .0050, FACING)
 
 
 def coat(g, neck):
@@ -141,9 +139,33 @@ def coat(g, neck):
         return 0. if g.level else .0046 * abs(sin(LANES / 2 * a)) ** .7 * (1 - blend(v, .84, .97))
     edge = neck.vee(lambda a: max(1.052 + .010 * (.5 - .5 * cos(a)), neck.floor(a) + .004), .935, .20, .9)
 
+    # The coat has no sleeves. Over the shoulder it reaches from the collar to a
+    # little short of the point of the shoulder; past that the shoulder and the
+    # arm are the shirt's, and under the arm the armhole is cut down.
+    widest = min(abs(pt(pi / 2, .945, .0160)[0]), abs(pt(-pi / 2, .945, .0160)[0]))
+    outer = min(.80 * g.b.width, .82 * widest)
+
+    def reach(x, back):
+        """The angle from the middle of the front or the back at which the coat's top is x out."""
+        lo, hi = 0., pi / 2
+        for _ in range(24):
+            mid = (lo + hi) / 2
+            if abs(pt(pi + mid if back else mid, .945, .0160)[0]) < x:
+                lo = mid
+            else:
+                hi = mid
+        return (lo + hi) / 2
+    armhole = {back: reach(outer, back) for back in (False, True)}
+
     def top(a):
-        return min(.968, edge(a) - .012)
-    g.wrap(.30, .90, QUILT, .0160, hi=lambda a: top(a) - .90, wave=rolls, n=88, m=28)
+        back = abs(near(a, 0)) > pi / 2
+        over = abs(near(a, pi if back else 0))
+        return min(.968, edge(a) - .012) - .25 * blend(over, armhole[back], armhole[back] + .24)
+    # Past the armhole the shoulder is the shirt's, which runs on under the coat.
+    for side in (-1, 1):
+        lo, hi = armhole[False] - .10, pi - armhole[True] + .10
+        g.wrap(.80, .90, SHIRT, .0125, hi=lambda a: .990 - .90, span=(lo, hi) if side > 0 else (-hi, -lo), n=20, m=8)
+    g.wrap(.30, .90, QUILT, .0160, hi=lambda a: top(a) - .90, wave=rolls, n=132, m=28)
     if g.level < 2:
         # The stitching that holds the wadding, in the furrow between one roll and the next.
         for k in range(LANES):
