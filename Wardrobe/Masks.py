@@ -14,10 +14,11 @@ CHEST = ('Torso', 'decolletage_01', 'decolletage_02', 'Underwear_Bra')
 # Outfit: the parts of the chest its neckline leaves bare.
 bare = {
     'Hedgewalker': ('decolletage_01',),
+    'MayRevel': ('decolletage_01', 'decolletage_02'),
 }
 
 # Outfits whose footwear ends at the ankle.
-low = ()
+low = ('MayRevel',)
 
 
 def body(title):

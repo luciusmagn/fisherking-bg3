@@ -87,7 +87,7 @@ NOBLE = {
 STARTERS = ('Ferryman', 'Murmur', 'Ranks', 'Coppicer', 'Watch')
 # Outfits cut to their own concept sheet. Nothing on their sheets comes from
 # the shared swatches: beads, stitches and caps take each item's own colours.
-OWN = ('Hedgewalker',)
+OWN = ('Hedgewalker', 'MayRevel',)
 BROWN_WOOL = dict(kind='wool', colour='4a3b31', thread='7d6a55', flecks=('7a6756', '2c2420'))
 
 # Per outfit: (item, swatch) or (item, swatch, 'big') -> changes.
@@ -277,13 +277,37 @@ OUTFITS = {
         ('Legs', 'linen'): dict(colour='d2c19c'),
         ('Boots', 'brown'): dict(colour='2f2420'),
     },
-    # Cream linen and fresh green in fine pleats.
+    # A cream robe worked with ferns over pleats of cream, yellow and green,
+    # a green sash and stoles, hawthorn in flower, ribbons in three colours.
     'MayRevel': {
-        ('*', 'willow'): dict(kind='pleated', colour='6f8a40', pleat=13.),
-        ('Body', 'ivory'): dict(kind='pleated', colour='e6d19c', pleat=13.),
-        ('Body', 'linen'): dict(colour='e9d8ae', edge='gilt', binding='7f9440', band=9.),
-        ('Legs', 'ivory'): dict(colour='e0d3ae'),
+        ('Body', 'linen'): dict(kind='pleated', colour='f0dfb0', pleat=11.),
+        ('Body', 'quilt'): dict(kind='satin', colour='f1e0b0', thread='b9ad4c', edge='gilt', binding='c2a546', band=9.,
+                                ferns=dict(colour='7d9440', pitch=150., size=70.)),
+        ('Body', 'ivory'): dict(kind='pleated', colour='edcb6c', pleat=11.),
+        ('Body', 'willow'): dict(kind='pleated', colour='98a548', pleat=10.),
+        ('Body', 'suede'): dict(kind='satin', colour='66783a', thread='d0ac48', edge='gilt', binding='d0ac48', band=8.,
+                                ferns=dict(colour='d8b450', pitch=70., size=34., metal=.5)),
+        ('Body', 'wine'): dict(kind='satin', colour='8a9a4c', thread='d0ac48', edge='gilt', binding='d0ac48', band=7.,
+                               ferns=dict(colour='d8b450', pitch=85., size=44., metal=.5)),
+        ('Body', 'rose'): dict(kind='leaf', colour='5f8236', share=.7),
+        ('Body', 'rose', 'big'): dict(kind='wool', colour='33491f', flecks=('4c6c2c', '22341a'), edge=None, share=.5),
+        ('Body', 'petal'): dict(kind='linen', colour='f6efd8'),
+        ('Body', 'brown'): dict(kind='wood', colour='7a8a3c'),
+        ('Body', 'red'): dict(kind='satin', colour='b84a3a', edge=None),
+        ('Body', 'orange'): dict(kind='satin', colour='e4b63e', edge=None),
+        ('Body', 'blue'): dict(kind='satin', colour='6b93b4', edge=None),
+        ('Body', 'ink'): dict(kind='cord', colour='5d7c2c'),
+        ('*', 'cord'): dict(kind='cord', colour='d2ae4a'),
+        ('Legs', 'ivory'): dict(kind='linen', colour='e0d3ae'),
         ('Boots', 'willow'): dict(kind='satin', colour='5f7f38', thread=GOLD),
+        ('Boots', 'belt'): dict(kind='leather', colour='4a4a26'),
+        ('Boots', 'petal'): dict(kind='linen', colour='f6efd8'),
+        ('Head', 'rose'): dict(kind='leaf', colour='5f8236'),
+        ('Head', 'petal'): dict(kind='linen', colour='f6efd8'),
+        ('Head', 'brown'): dict(kind='wood', colour='7a8a3c'),
+        ('Head', 'red'): dict(kind='satin', colour='b84a3a', edge=None),
+        ('Head', 'orange'): dict(kind='satin', colour='e4b63e', edge=None),
+        ('Head', 'blue'): dict(kind='satin', colour='6b93b4', edge=None),
     },
     # Navy wool edged with pale cord over floor-length ivory pleats.
     'HighJustice': {
