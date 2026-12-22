@@ -181,6 +181,59 @@ def turnup(g, grid, mat, rows=1, thick=.003, closed=False, flip=False):
     g.grid(a, rows, lambda u, v: under[round(v * rows), round(u * a)], mat, not flip)
 
 
+def samples(g, upto, step=.004):
+    """Everything drawn up to vertex upto, and the body, as points a few millimetres apart."""
+    faces = np.asarray(g.f)
+    faces = faces[faces.max(1) < upto]
+    corners = np.asarray(g.p, dtype=float)[faces]
+    longest = np.max([np.linalg.norm(corners[:, k] - corners[:, (k + 1) % 3], axis=1) for k in range(3)], axis=0)
+    steps = np.clip(np.ceil(longest / (step * g.s)), 2, 30).astype(int)
+    found = [g.b.r.pos.astype(float)]
+    for k in np.unique(steps):
+        i, j = np.meshgrid(np.arange(k + 1), np.arange(k + 1), indexing='ij')
+        ok = i + j <= k
+        w = np.stack([1 - (i[ok] + j[ok]) / k, i[ok] / k, j[ok] / k], 1)
+        found.append(np.einsum('sk,tkd->tsd', w, corners[steps == k]).reshape(-1, 3))
+    return np.vstack(found)
+
+
+def over_shoulder(g, cloth, fronts, rears, margin=.0085, m=18):
+    """A strap over the shoulder from the top edge of a front to that of a back.
+
+    fronts and rears are the points, one for each slice across the strap, where
+    it starts and ends. Each slice is laid round the shoulder just outside
+    whatever of cloth is outermost there, measured along rays from inside the
+    shoulder, so a puffed sleeve or a collar beneath can never come through.
+    Returns the grid, front to back by slice."""
+    rows = []
+    for front, rear in zip(fronts, rears):
+        x = .5 * (front[0] + rear[0])
+        centre = np.array([x, min(front[1], rear[1]) - .070 * g.s, .5 * (front[2] + rear[2])])
+        slab_ = cloth[np.abs(cloth[:, 0] - x) < .005 * g.s]
+        d = slab_[:, 1:] - centre[1:]
+        angle, far = np.arctan2(d[:, 0], d[:, 1]), np.hypot(d[:, 0], d[:, 1])
+        ends = [np.arctan2(q[1] - centre[1], q[2] - centre[2]) for q in (front, rear)]
+        column = []
+        for j in range(m + 1):
+            v = j / m
+            th = ends[0] + (ends[1] - ends[0]) * v
+            near = np.abs(angle - th) < .05
+            r = far[near].max() + margin * g.s if near.any() else -1.
+            # The two ends are the edges of the front and the back themselves.
+            r0 = np.hypot(*(front - centre)[1:]) * (1 - v) + np.hypot(*(rear - centre)[1:]) * v
+            lean = min(1., 4 * min(v, 1 - v))
+            r = r0 if r < 0 else r0 * (1 - lean) + max(r, r0 if lean < 1 else 0.) * lean
+            column.append(centre + r * np.array([0., sin(th), cos(th)]))
+        rows.append(column)
+    grid = np.array(rows).transpose(1, 0, 2)
+    # Eased a little along the strap, never in towards the shoulder.
+    for _ in range(3):
+        padded = np.pad(grid, ((1, 1), (0, 0), (0, 0)), mode='edge')
+        eased = (padded[:-2] + 2 * grid + padded[2:]) / 4
+        grid[1:-1] = np.where((eased - grid)[1:-1, :, 1:2] > 0, eased[1:-1], grid[1:-1])
+    return grid
+
+
 def hull(points):
     """Planes of the convex hull, as outward normals and offsets."""
     planes = ConvexHull(points).equations
