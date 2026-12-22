@@ -39,24 +39,45 @@ The painted PNG maps are not kept in the repository. `Sheet.py` rebuilds one out
 
 ## Outfits cut from their own concept sheet
 
-The fifteen later outfits were all drawn by one pattern in [Vestments.py](Wardrobe/Vestments.py): sleeves, a wrapped torso, skirt tabs and a mantle, varied by tables of numbers per house and collection. None was cut from its sheet, so the silhouettes, layers and whole garments differ from the concept art. Each outfit is now being cut again on its own. Nothing is shared between sets except the fitting tools.
+The fifteen later outfits were all drawn by one pattern in [Vestments.py](Wardrobe/Vestments.py) and the five starters by one in [model.py](Wardrobe/model.py): sleeves, a wrapped torso, skirt tabs and a mantle, varied by tables of numbers. Trousers, boots and headpieces came from one pattern each in [Equipment.py](Wardrobe/Equipment.py) and [Finery.py](Wardrobe/Finery.py). None was cut from its sheet, so the silhouettes, layers and whole garments differed from the concept art. Each outfit is being cut again on its own: its upper garment, its trousers, its footwear and its headpiece. Nothing is shared between sets except the fitting tools.
 
-| Outfit | Pattern | State |
-|---|---|---|
-| The Hedgewalker | [Hedge.py](Wardrobe/Hedge.py) | all four items cut, fitted to 14 bodies, own sheet |
+| Outfit | Pattern | Neck | Footwear |
+|---|---|---|---|
+| The Hedgewalker | [Hedge.py](Wardrobe/Hedge.py) | open | tall |
+| The May Revel | [Revel.py](Wardrobe/Revel.py) | open | to the ankle |
+| The Coppicer | [Copse.py](Wardrobe/Copse.py) | open | tall |
+| The Thorn Guard | [Thorn.py](Wardrobe/Thorn.py) | open | tall |
+| The First Call | [Call.py](Wardrobe/Call.py) | open | tall |
+| The Turnkey | [Turnkey.py](Wardrobe/Turnkey.py) | open | tall |
+| The Whisper | [Whisper.py](Wardrobe/Whisper.py) | open | tall |
+| The Living Court | [Court.py](Wardrobe/Court.py) | open | to the ankle |
+| The War Cry | [Cry.py](Wardrobe/Cry.py) | open | tall |
+| The Watch | [Watch.py](Wardrobe/Watch.py) | open | to the ankle |
+| The Murmur | [Murmur.py](Wardrobe/Murmur.py) | open | tall |
+| The Ferryman | [Ferry.py](Wardrobe/Ferry.py) | open | tall |
+| The Ranks | [Ranks.py](Wardrobe/Ranks.py) | open | tall |
+| The Fordkeeper | [Ford.py](Wardrobe/Ford.py) | open | tall |
 
-[Cuts.py](Wardrobe/Cuts.py) lists the outfits that have their own pattern. `cuts` builds the upper garment in place of the shared one. `legs` says how loose and creased the trousers are and draws their trimmings. `boots` says how the cuff is turned and draws the fittings. `heads` builds the headpiece on its band.
+[Cuts.py](Wardrobe/Cuts.py) lists the outfits that have their own pattern. `cuts` builds the upper garment in place of the shared one, for a starter as well. `trousers` draws the trousers on the measured legs and `shoes` the footwear round the measured feet; only the line that a tall boot hides on the trousers is still common. `heads` builds the headpiece on its band.
+
+[Masks.py](Wardrobe/Masks.py) says which skin each outfit hides. The game does not draw hidden skin, so whatever is hidden must lie under cloth. An outfit with an open neckline is listed in `bare` and leaves the top of the chest to be drawn. An outfit whose shoes end at the ankle is listed in `low` and hides only the feet. `items.py` reads the file when the mod is built.
 
 [Drape.py](Wardrobe/Drape.py) holds the tools a pattern uses:
 
 * `Envelope` is the body and whatever lies on it so far, as points with outward normals. A loose piece such as a basket or a mantle is drawn where it looks right, then `clear` moves it out until it is a set distance from everything beneath. `settle` smooths a grid and clears it again.
 * `hull` and `reach` give the shape that bridges the chest and the tops of the arms, for anything that sits on the shoulders.
-* `slab` draws a panel with a back and turned edges, for felt and strap leather. `outward` winds a piece so that it faces away from a given point. The game draws one side of every face, so check each new piece with `Outward.py --watch` and `--decide`. They should find nothing.
+* `table`, `sheet` and `slab` sample and draw a panel; a slab has a back and turned edges, for felt and strap leather. `sampler` and `normals` turn a drawn panel into something to lay other things on.
+* `Neck` cuts an open neckline. `floor(a)` is the lowest the edge of the cloth may come at each angle on this body without uncovering skin that the outfit hides. `vee` gives a V as deep as the body allows; it closes at the two farthest levels of detail. `finish` clears the root of the neck and adds the lip that runs in to the skin. A pattern with an open neck does not call `g.neckband`.
+* `Leg` and `Foot` measure the legs and feet. `Leg.at(side, angle, y, ease)` is a point round a leg and `Leg.cloth` draws each leg as a front and a back panel with a separate seat, which keeps the sheet from being stretched. `Foot.section(f)` is the foot's cross-section along its length.
+* `couch` lays a cord along a path on a panel and is how embroidery is worked: a design drawn this way does not bend with the sheet. `blanket` whips an edge with uneven hand stitches. `turnup` gives a hem its under side.
 * `group` marks what is drawn as fitted (0), hanging from the waist (1), hanging from the shoulders (2) or fitted and worn over the mantle (3). Groups 1 and 2 follow the simulated skirt and mantle, which the pattern supplies as `g.skirt` and `g.mantle`. [CheckMantles.py](Wardrobe/CheckMantles.py) compares the mantle with the coat beneath it and leaves group 3 out.
+* `outward` winds a piece so that it faces away from a given point.
 
-A pattern still has to set `g.after_sleeves`, call `g.neckband` once, and set `g.tucked` and `g.band_range` if the outfit has a sash, because the fitting checks read them.
+The game draws one side of every face. Check each new piece with `Outward.py --watch` and `--decide`; they should find nothing. Three things have left holes that the previews did not show, because they draw both sides. A lining that faces inwards must lie deeper than every fold of the cloth in front of it. A hem turned up at a slope of its own comes out through pleats steeper than it is, so use `turnup`. A leaf or petal drawn on one side is gone when seen from the other, so draw both sides wherever the far one can be seen.
 
-An outfit listed in `Looks.OWN` takes nothing from the shared swatches. Its beads, stitches and caps are painted in the plain colour of their own material, in a quarter of the sheet's corner for each of the four items. [Looks.py](Wardrobe/Looks.py) gained three options for these outfits: `vine` embroiders a fern scroll along the free edges of a cloth, the `wicker` kind paints woven rods with `tones` and a `gap` colour, and `share` gives plain rods less room on the sheet.
+A pattern has to set `g.after_sleeves`, and `g.tucked` and `g.band_range` if the outfit has a sash, because the fitting checks read them. With a closed collar it calls `g.neckband` once. With an open neck [CheckNeck.py](Wardrobe/CheckNeck.py) looks instead for hidden skin that shows in the opening, on every body and level of detail; `FitAudit.py` calls it.
+
+An outfit listed in `Looks.OWN` takes nothing from the shared swatches. Its beads, stitches and caps are painted in the plain colour of their own material, in a quarter of the sheet's corner for each of the four items. Each of the sixteen swatches means one material of that outfit, named at the top of its pattern and described in its block of [Looks.py](Wardrobe/Looks.py). Options added for these outfits: `vine` embroiders a fern scroll along the free edges of a cloth, `ferns` works ferns in rows up a cloth, the `wicker` kind paints woven rods and `plait` plaited rush with `tones` and a `gap` colour, and `share` gives plain pieces less room on the sheet.
 
 To work on one outfit, sketch it on its reference body first, then run the whole chain:
 
@@ -75,7 +96,9 @@ $python = "$HOME/.cache/codex-runtimes/codex-primary-runtime/dependencies/python
 & $python Wardrobe/Press.py Hedgewalker
 ```
 
-Keep the full-detail upper garment under about 93,000 triangles. The largest one tested in the game has 95,368.
+A starter is tailored by its path instead: `Wardrobe/Refit.py May` for the Coppicer, then `Wardrobe/Equipment.py`, which makes the trousers, boots and headpieces of all five starters.
+
+Keep the full-detail upper garment under about 93,000 triangles and every mesh under 65,535 vertices. The largest garment tested in the game has 95,368 triangles. None of the outfits cut again since the Hedgewalker's first cut has been seen in the game yet: their open necklines and low shoes rest on `Masks.py`, which is new.
 
 ## The Tattered Noble and the Thorn Guard
 
@@ -83,7 +106,7 @@ The [Wayfarer reference](art/Armour/Wayfarer/The%20Tattered%20Noble.jpg) shows t
 
 Run `Wardrobe/textiles.py --noble`, `Wardrobe/Refit.py TatteredNoble`, `Wardrobe/MakeRegalia.py TatteredNoble --accessories --all --force` and `Wardrobe/CheckHood.py` with the project Python. Render using `./Open-Blender.cmd -b -t 5 --python-exit-code 1 --python Wardrobe/show.py -- --sets --Noble --front`. Substitute `--rear`, `--detail` or `--icons`.
 
-The [Thorn Guard](art/ThornGuard-back.png) has overlapping blades with curved faces and backs. [Oak.py](Wardrobe/Oak.py) builds the train and [Battle.py](Wardrobe/Battle.py) fits the shorter shoulder leaves. Rebuild with `Wardrobe/Refit.py ThornGuard`, then `Wardrobe/CheckOak.py` and `Wardrobe/CheckMantles.py`. Use `--sets --War --rear --oak` in the preview script to inspect the train. Its small leaves ride on the same simulated panel.
+The Thorn Guard is cut in [Thorn.py](Wardrobe/Thorn.py) now, like the other outfits in the table above: its cloak is a cloth with a fern worked down the middle and oak leaves, drawn on both sides, shingled over the rest. [Oak.py](Wardrobe/Oak.py) and the Thorn Guard's parts of [Battle.py](Wardrobe/Battle.py) built its earlier train and are no longer used for it. Use `--sets --War --rear --oak` in the preview script to inspect the cloak from behind.
 
 ## Open Blender
 
