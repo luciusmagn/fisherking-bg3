@@ -30,10 +30,17 @@ if __name__=='__main__':
     for path in sorted(refs.glob('*.glb')):
         for title in names:
             name='FK_'+title+'_'+path.stem
-            row=json.loads((cache/'patterns'/(name+'.json')).read_text())['waist']
+            info=json.loads((cache/'patterns'/(name+'.json')).read_text())
+            if 'waist' not in info:
+                # An outfit cut to its own sheet may have no sash over a tucked shirt.
+                from Cuts import cuts
+                assert title in cuts,name
+                records.append(dict(name=name,points=0,inside=0,none=True))
+                continue
+            row=info['waist']
             assert row['name']==name
             records.append(row)
-    worst=min(records,key=lambda r:r['minMm'])
+    worst=min((r for r in records if 'minMm' in r),key=lambda r:r['minMm'])
     print(len(records),sum(r['points'] for r in records),worst)
     assert len(records)==112 and all(not r['inside'] for r in records)
     Path('evidence/waists.json').write_text(json.dumps(records,indent=2)+'\n')

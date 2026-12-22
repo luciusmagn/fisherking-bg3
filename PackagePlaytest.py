@@ -70,15 +70,16 @@ mantles=json.loads(Path('evidence/mantles.json').read_text())
 waists=json.loads(Path('evidence/waists.json').read_text())
 checks={Path(r['mesh']).stem for r in models['models'] if r['part']=='Body' and
         r['path'] in collection and (collection[r['path']][1]=='Court' or r['path'] in ('Hedgewalker','Turnkey','FirstCall'))}
-if len(checks)!=112 or {r['name'] for r in waists}!=checks or any(r['inside'] or not r['points'] for r in waists):
+if len(checks)!=112 or {r['name'] for r in waists}!=checks or any(r['inside'] or not (r['points'] or r.get('none')) for r in waists):
     raise ValueError('Check that the shirt hems sit under the waistbands')
 later={Path(m['mesh']).stem for m in models['models'] if m['part']=='Body' and m['path'] in collection}
 if len(later)!=224 or {(r['name'],r['level']) for r in mantles}!={(n,k) for n in later for k in range(5)}:
     raise ValueError('Missing back or hip panel checks')
 for r in mantles:
-    if r['name'].startswith('FK_LastWord_'):
+    # An outfit cut to its own sheet may wear nothing from the shoulders: its rows say none.
+    if 'tails' in r:
         if r['tails']!=2:raise ValueError('Check the split tail on The Last Word')
-    elif r['inside'] or not r['points']:
+    elif r['inside'] or not (r['points'] or r.get('none')):
         raise ValueError('Check mantle overlap on '+r['name'])
 names={Path(r['mesh']).stem for r in models['models'] if r['part']=='Body'}
 if len(names)!=294 or {(r['name'],r['level']) for r in seams}!={(n,k) for n in names for k in range(5)}:

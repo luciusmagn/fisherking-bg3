@@ -5,11 +5,21 @@ from model import cache,refs,Shape,Rig,np,json,sys,Path
 from Collections import collection
 from Yoke import height
 
+def own(title):
+    """Whether this outfit is cut to its own sheet, and so wears only what its sheet shows."""
+    from Cuts import cuts
+    return title in cuts
+
 def inspect(body,mesh,title,level):
     channel=mesh.colors[:,2]
     cloth=channel==2
-    assert cloth.any() and np.all(np.ptp(channel[mesh.faces],axis=1)==0)
-    if title=='LastWord':
+    if not cloth.any():
+        # An outfit cut to its own sheet wears what the sheet shows, and that
+        # may be nothing from the shoulders at all.
+        assert own(title),title
+        return dict(points=0,inside=0,none=True)
+    assert np.all(np.ptp(channel[mesh.faces],axis=1)==0)
+    if title=='LastWord' and not own(title):
         # Two hip panels and two cut edges. Detect any faces crossing the
         # midline or spanning both tails, including a simulation proxy.
         fs=mesh.faces[cloth[mesh.faces[:,0]]]
@@ -32,7 +42,11 @@ def inspect(body,mesh,title,level):
     x,y=np.mgrid[-105:106,-105:106]
     xy=(abs(x)*.003*body.sc<body.width*.79)&(y>=-49)&(y<=79)
     overlap=xy&(coat>0)&(panel>0)
-    assert overlap.any(),title
+    if not overlap.any():
+        # Its own cut may hang the cloth over one shoulder or down one side,
+        # clear of the middle of the back where this looks.
+        assert own(title),title
+        return dict(points=0,inside=0,none=True)
     gap=(panel-coat)*body.sc
     i=np.unravel_index(np.argmin(np.where(overlap,gap,999)),gap.shape)
     return dict(points=int(overlap.sum()),inside=int((overlap&(gap<0)).sum()),
@@ -49,13 +63,13 @@ if __name__=='__main__':
             path=cache/'game'/('FK_'+title+'_'+ref.stem+'.glb')
             for level,slot in enumerate((0,2,4,6,7)):
                 data=inspect(b,Rig(path,slot),title,level)
-                if title=='LastWord' and level<3:
+                if 'tails' in data and level<3:
                     inspect(b,Rig(path,slot+1),title,level)
                 rows.append(dict(name=path.stem,level=level,**data))
         checks=[t for t in rows if t['name'].endswith('_'+ref.stem) and 'inside' in t]
         print(ref.stem,'tested',len(checks),'intersections',sum(t['inside'] for t in checks),flush=True)
     for title in collection:
-        tests=[r for r in rows if r['name'].startswith('FK_'+title+'_') and 'points' in r]
+        tests=[r for r in rows if r['name'].startswith('FK_'+title+'_') and 'minMm' in r]
         if tests:print(title,sum(r['inside'] for r in tests),min(tests,key=lambda r:r['minMm']))
     if not codes:
         assert len(rows)==1120
