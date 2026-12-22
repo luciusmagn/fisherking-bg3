@@ -240,7 +240,8 @@ def hems():
         return .845 + .045 * ragged(a, 3., fine=.8) + .03 * abs(near(a, -.8) / .55) ** 2
 
     def behind(a):
-        return .990 - .050 * exp(-(near(a, pi + .45) / .30) ** 2) - .040 * exp(-(near(a, pi - .55) / .26) ** 2) + .026 * ragged(a, 4.)
+        # A second piece of felt under the shawl: it falls to a ragged point on the thigh and shows all across below it.
+        return .705 + .225 * abs(near(a, pi - .22) / .95) ** 1.25 + .030 * ragged(a, 4., fine=1.3)
 
     def tail(a):
         return .555 + .30 * abs(near(a, pi - .04) / .27) ** 1.6 + .030 * ragged(a, 5., fine=1.5)
@@ -259,9 +260,9 @@ def hems():
 
     def short(a):
         return .825 + .16 * abs(near(a, -.13) / .21) ** 1.5 + .024 * ragged(a, 9., fine=1.6)
-    return {'tails': (SHIRT, -pi, pi, tails, 0., 84, 9, 1., .016, 17, 0.),
+    return {'tails': (SHIRT, -pi, pi, tails, 0., 72, 9, 1., .016, 17, 0.),
             'under': (RAG, -1.36, -.26, under, .008, 22, 10, 3., .005, 9, .0055),
-            'behind': (FELT, pi - 1.30, pi + 1.30, behind, .010, 40, 10, 4., .012, 9, 0.),
+            'behind': (FELT, pi - 1.17, pi + .52, behind, .027, 30, 12, 4., .017, 11, 0.),
             'tail': (RAG, pi - .31, pi + .23, tail, .017, 14, 18, 5., .004, 7, .0066),
             'over': (RAG, pi - .27, pi + .39, over, .021, 14, 12, 6., .004, 7, .0060),
             'side': (FELT, .95, 2.20, side, .012, 18, 7, 8., .007, 8, 0.),
@@ -292,6 +293,10 @@ def tails(g):
     fern(g, faces['flap'], (.60, .10), .21, -1, core=core)
     blanket(g, faces['flap'], 'v0', 34, .055, THREAD, core=core)
     blanket(g, faces['flap'], 'u1', 22, .07, THREAD, core=core, hi=.9)
+    # So is the felt behind: a fern above its point and the same stitches along its torn edge.
+    fern(g, faces['behind'], (.50, .10), .20, 1, core=core, thick=.0032)
+    fern(g, faces['behind'], (.24, .30), .15, -1, core=core, thick=.0030)
+    blanket(g, faces['behind'], 'v0', 34, .050, THREAD, core=core, radius=.0017)
 
     # The simulated skirt reaches as low as the longest piece at each angle.
     def lowest(a):
