@@ -87,7 +87,7 @@ NOBLE = {
 STARTERS = ('Ferryman', 'Murmur', 'Ranks', 'Coppicer', 'Watch')
 # Outfits cut to their own concept sheet. Nothing on their sheets comes from
 # the shared swatches: beads, stitches and caps take each item's own colours.
-OWN = ('Coppicer', 'FirstCall', 'Hedgewalker', 'MayRevel', 'ThornGuard', 'Turnkey',)
+OWN = ('Coppicer', 'FirstCall', 'Hedgewalker', 'MayRevel', 'ThornGuard', 'Turnkey', 'Whisper',)
 BROWN_WOOL = dict(kind='wool', colour='4a3b31', thread='7d6a55', flecks=('7a6756', '2c2420'))
 
 # Per outfit: (item, swatch) or (item, swatch, 'big') -> changes.
@@ -160,16 +160,30 @@ OUTFITS = {
         ('Legs', 'brown'): BROWN_WOOL,
         ('Boots', 'brown'): dict(colour='5a4030'),
     },
-    # Plum and lilac shawls of coarse wool, frayed and edged with gold thread,
-    # over a cropped dark leather bodice.
+    # Wine wool shawls and a lilac scarf, frayed and edged with gilt thread,
+    # figured violet cloth worked with a moth's eye, a cropped bodice and
+    # trousers of dark leather, cream linen sleeves, pearls on gilt chains.
     'Whisper': {
-        ('*', 'rose'): dict(kind='homespun', colour='8a6866', thread=GOLD, edge='raw'),
-        ('Body', 'wine'): dict(kind='homespun', colour='6a3d3f', edge='gilt', binding=GOLD, band=7.),
-        ('Body', 'belt'): dict(colour='3d2c24'),
-        ('Body', 'brown'): dict(colour='4b3529'),
-        ('Body', 'linen'): dict(colour='d8c6a2'),
-        ('Legs', 'belt'): dict(colour='3a2c26'),
-        ('Boots', 'belt'): dict(colour='4a3528'),
+        ('*', 'wine'): dict(kind='wool', colour='5d2733', flecks=('7a3a45', '3e1820'), edge='gilt', binding='b08a45', band=5.),
+        ('*', 'ink'): dict(kind='brocade', colour='5c3f58', figure='b3904e', repeat=58., edge='gilt', binding='b08a45', band=5.),
+        ('*', 'rose'): dict(kind='homespun', colour='8b6f8a', thread='a98d6a', edge='raw'),
+        ('Body', 'linen'): dict(kind='linen', colour='d9c9a6', thread='b3a07a'),
+        ('Body', 'brown'): dict(kind='leather', colour='3d2c25', thread='8f7352'),
+        ('Body', 'belt'): dict(kind='leather', colour='2c211c', thread='8f7352'),
+        ('Body', 'cord'): dict(kind='cord', colour='6e5236'),
+        ('*', 'quilt'): dict(kind='cord', colour='b8913f'),
+        ('*', 'petal'): dict(kind='metal', colour='e9e1d2'),
+        ('Body', 'blue'): dict(kind='wool', colour='1c1826', edge=None),
+        ('Body', 'orange'): dict(kind='wool', colour='b06a35', flecks=('c98a4a', '8a4a25'), edge=None),
+        ('Body', 'red'): dict(kind='wool', colour='93434d', edge=None),
+        ('Body', 'willow'): dict(kind='wool', colour='37283f', edge=None),
+        ('Legs', 'brown'): dict(kind='softhide', colour='3a2b24', share=.55),
+        ('Legs', 'belt'): dict(kind='leather', colour='2a1f1a'),
+        ('Legs', 'red'): dict(kind='cord', colour='8c2f26'),
+        ('Boots', 'brown'): dict(kind='softhide', colour='44332a'),
+        ('Boots', 'suede'): dict(kind='leather', colour='4a382d', edge='burnish'),
+        ('Boots', 'belt'): dict(kind='leather', colour='2a1f1a'),
+        ('Boots', 'cord'): dict(kind='cord', colour='7a6248'),
     },
     # Frayed cream homespun banded in madder, a madder herringbone sash with
     # figured borders and fringe, dark harness leather set with brass chevrons,

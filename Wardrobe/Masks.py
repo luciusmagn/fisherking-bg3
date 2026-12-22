@@ -19,6 +19,7 @@ bare = {
     'MayRevel': ('decolletage_01', 'decolletage_02'),
     'ThornGuard': ('decolletage_01',),
     'Turnkey': ('decolletage_01',),
+    'Whisper': ('decolletage_01',),
 }
 
 # Outfits whose footwear ends at the ankle.
