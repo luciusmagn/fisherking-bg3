@@ -47,6 +47,7 @@ assert not unknown,unknown
 gear=set(re.findall('add equipment entry "([^"]+)"',load(src/'Stats/Generated/Equipment.txt')))
 from Wardrobe.items import outfits,accessories,slots,benefits,skills
 from Wardrobe import Masks
+from Wardrobe.Looks import OWN
 clothes=load(src/'Stats/Generated/Data/FK_StarterArmour.txt')
 armours=set(re.findall(r'new entry "(ARM_FK_\w+)"',clothes))
 from Wardrobe.Heirlooms import records,sites,treasure
@@ -160,7 +161,9 @@ for r in resources:
             assert black<.001*4096*4096,(r['Name'],black)
         if r['Name'].endswith('_MSK'):
             # The corner of each sheet keeps a small copy of all sixteen shared swatches.
-            assert len({texture.getpixel((x,y)) for x in range(128,1024,256) for y in range(128,1024,256)})>=8
+            # An outfit cut to its own sheet keeps the plain materials of its four items there
+            # instead, and those are fewer: cloth, hide and metal.
+            assert len({texture.getpixel((x,y)) for x in range(128,1024,256) for y in range(128,1024,256)})>=(2 if r['Name'][3:-4] in OWN else 8)
 vectors=rows(root.parent/'wardrobeCheck.lsx','Vector3Parameters')
 assert len(vectors)==12*21 and all(t['Enabled']=='True' for t in vectors)
 mapping=rows(root.parent/'outfitsCheck.lsx','MapValue')
