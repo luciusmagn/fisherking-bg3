@@ -191,8 +191,15 @@ def leather(f, p, grain=1.5, creases=.6, scuff=.5, gloss=.50, soft=False):
 
 
 def pleats(f, p, pitch=15., depth=1.1):
-    """Knife pleats pressed along the length of the panel: a soft face, a sharp shadowed fold."""
-    lane = np.mod(f.su + 2.5 * f.noise((60., 8.)), pitch) / pitch
+    """Knife pleats pressed along the length of the panel: a soft face, a sharp shadowed fold.
+
+    A pleat keeps to its place across the cloth from top to bottom, so on a
+    skirt that widens towards the hem the pleats fan out with it. Measuring
+    along each row instead would let them drift sideways, further with every
+    row that is longer than the one above."""
+    reach = f.su[f.inside] if f.inside.any() else f.su
+    wide = float(np.percentile(reach, 98) - np.percentile(reach, 2))
+    lane = np.mod(f.u * max(wide * .85, pitch) + 2.5 * f.noise((60., 8.)), pitch) / pitch
     p.height += depth * lane - .5 * depth
     fold = ridge(lane, .09) + ridge(lane - 1, .09)
     p.tone *= 1 - .26 * fold + .07 * ramp(lane, .35, .95)
