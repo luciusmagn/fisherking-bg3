@@ -5,9 +5,10 @@ trousers  draws the trousers on the measured legs
 shoes     draws the footwear round the measured feet
 heads     builds the headpiece on its band
 """
+import Copse
 import Hedge
 import Revel
-cuts={'Hedgewalker':Hedge.cut,'MayRevel':Revel.cut}
-trousers={'Hedgewalker':Hedge.trousers,'MayRevel':Revel.trousers}
-shoes={'Hedgewalker':Hedge.shoes,'MayRevel':Revel.shoes}
-heads={'Hedgewalker':Hedge.head,'MayRevel':Revel.head}
+cuts={'Coppicer':Copse.cut,'Hedgewalker':Hedge.cut,'MayRevel':Revel.cut}
+trousers={'Coppicer':Copse.trousers,'Hedgewalker':Hedge.trousers,'MayRevel':Revel.trousers}
+shoes={'Coppicer':Copse.shoes,'Hedgewalker':Hedge.shoes,'MayRevel':Revel.shoes}
+heads={'Coppicer':Copse.head,'Hedgewalker':Hedge.head,'MayRevel':Revel.head}

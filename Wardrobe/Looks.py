@@ -87,7 +87,7 @@ NOBLE = {
 STARTERS = ('Ferryman', 'Murmur', 'Ranks', 'Coppicer', 'Watch')
 # Outfits cut to their own concept sheet. Nothing on their sheets comes from
 # the shared swatches: beads, stitches and caps take each item's own colours.
-OWN = ('Hedgewalker', 'MayRevel',)
+OWN = ('Coppicer', 'Hedgewalker', 'MayRevel',)
 BROWN_WOOL = dict(kind='wool', colour='4a3b31', thread='7d6a55', flecks=('7a6756', '2c2420'))
 
 # Per outfit: (item, swatch) or (item, swatch, 'big') -> changes.
@@ -119,15 +119,28 @@ OUTFITS = {
         ('*', 'linen'): dict(kind='homespun', colour='c7b391', thread='a08a66'),
         ('Legs', 'belt'): dict(kind='wool', colour='5d4939', thread='8a745c', flecks=('806a55', '3a2c22')),
     },
-    # Tan buckskin whipped with thong, a moss homespun skirt, pale linen
-    # shirt, brown wool breeches and linen leg bindings.
+    # Tan buckskin whipped with thong and laced at the sides, a band of
+    # plaited rush, a moss homespun kilt, pale linen shirt and sash, brown
+    # wool breeches and linen bands up the shin.
     'Coppicer': {
-        ('*', 'suede'): dict(colour='b18b59', edge='whip', binding='7a5434'),
-        ('Body', 'brown'): dict(kind='suede', colour='7c5437', edge='whip', binding='4f3422'),
+        ('*', 'suede'): dict(kind='suede', colour='b18b59', edge='whip', binding='7a5434'),
+        ('Body', 'brown'): dict(kind='suede', colour='8e6842', edge='whip', binding='5a3d28'),
+        ('Body', 'quilt'): dict(kind='plait', colour='8c9146', tones=('8c9146', '9f9a4e', '767f3c', 'a9a258'), edge=None),
         ('*', 'willow'): dict(kind='homespun', colour='706d41', thread='8f8a55'),
-        ('Boots', 'suede'): dict(kind='leather', colour='5f432e', edge='burnish'),
         ('*', 'linen'): dict(kind='homespun', colour='c9b998', thread='a3926f'),
+        ('*', 'ivory'): dict(kind='homespun', colour='cdbf9e', thread='a3926f', edge='raw'),
+        ('Body', 'belt'): dict(kind='leather', colour='5a3d28'),
+        ('Body', 'rose'): dict(kind='leaf', colour='6f8c3a'),
+        ('Body', 'wine'): dict(kind='wood', colour='9a6f44'),
+        ('Body', 'blue'): dict(kind='linen', colour='efe6cf'),
+        ('Body', 'petal'): dict(kind='cord', colour='d6a437'),
         ('Legs', 'brown'): dict(kind='wool', colour='6b4d39', thread='8a6c52', flecks=('8a6b54', '3f2c20')),
+        ('Legs', 'red'): dict(kind='cord', colour='8c2f26'),
+        ('Boots', 'suede'): dict(kind='homespun', colour='a3845a', thread='7d6440', edge=None),
+        ('Boots', 'brown'): dict(kind='leather', colour='5a3f2c'),
+        ('Head', 'brown'): dict(kind='wood', colour='7a5230'),
+        ('Head', 'rose'): dict(kind='leaf', colour='6f8c3a'),
+        ('Head', 'petal'): dict(kind='linen', colour='efe6cf'),
     },
     # Taupe coat quilted in upright channels, ink-blue canvas trim with ochre
     # stitching, dark leather straps, dark wool trousers.
