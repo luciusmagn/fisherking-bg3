@@ -33,16 +33,6 @@
    {"order": 138, "swatch": "gold", "n": 6, "m": 9, "rect": [0.0, 0.0, 1.0, 1.0], "cells": false, "facing": [-0.906, 0.03, 0.422], "area": 8.49, "why": "met from behind 1699 times against 55"}
   ]
  },
- "LivingCourt": {
-  "Body": [
-   {"order": 51, "swatch": "gold", "n": 38, "m": 1, "rect": [0.0, 0.39, 1.0, 0.399], "cells": true, "facing": [-0.827, -0.553, -0.096], "area": 5.05, "why": "met from behind 247 times against 0"},
-   {"order": 56, "swatch": "gold", "n": 38, "m": 1, "rect": [0.0, 0.39, 1.0, 0.399], "cells": false, "facing": [0.972, 0.209, 0.105], "area": 18.01, "why": "met from behind 257 times against 0"},
-   {"order": 120, "swatch": "gold", "n": 38, "m": 1, "rect": [0.0, 0.39, 1.0, 0.399], "cells": false, "facing": [0.827, -0.553, -0.096], "area": 5.05, "why": "met from behind 257 times against 0"},
-   {"order": 125, "swatch": "gold", "n": 38, "m": 1, "rect": [0.0, 0.39, 1.0, 0.399], "cells": true, "facing": [-0.972, 0.209, 0.105], "area": 18.01, "why": "met from behind 247 times against 0"},
-   {"order": 511, "swatch": "linen", "n": 44, "m": 1, "rect": [0.0, 0.25, 1.0, 0.259], "cells": false, "facing": [-0.137, 0.978, 0.157], "area": 40.09, "why": "met from behind 2175 times against 10"},
-   {"order": 575, "swatch": "linen", "n": 44, "m": 1, "rect": [0.0, 0.25, 1.0, 0.259], "cells": false, "facing": [0.137, 0.978, 0.158], "area": 40.57, "why": "met from behind 2175 times against 10"}
-  ]
- },
  "SilverTongue": {
   "Body": [
    {"order": 51, "swatch": "gold", "n": 38, "m": 1, "rect": [0.0, 0.39, 1.0, 0.399], "cells": true, "facing": [-0.827, -0.553, -0.096], "area": 5.07, "why": "met from behind 508 times against 0"},

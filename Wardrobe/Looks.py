@@ -87,7 +87,7 @@ NOBLE = {
 STARTERS = ('Ferryman', 'Murmur', 'Ranks', 'Coppicer', 'Watch')
 # Outfits cut to their own concept sheet. Nothing on their sheets comes from
 # the shared swatches: beads, stitches and caps take each item's own colours.
-OWN = ('Coppicer', 'FirstCall', 'Hedgewalker', 'MayRevel', 'ThornGuard', 'Turnkey', 'Whisper',)
+OWN = ('Coppicer', 'FirstCall', 'Hedgewalker', 'LivingCourt', 'MayRevel', 'ThornGuard', 'Turnkey', 'Whisper',)
 BROWN_WOOL = dict(kind='wool', colour='4a3b31', thread='7d6a55', flecks=('7a6756', '2c2420'))
 
 # Per outfit: (item, swatch) or (item, swatch, 'big') -> changes.
@@ -328,12 +328,24 @@ OUTFITS = {
         ('Head', 'cord'): dict(colour='56534f'),
         ('Legs', 'quilt'): dict(kind='leather', colour='332d2f'),
     },
-    # Ivory figured silk banded in gold, a folded blue silk sash, marigold pleats.
+    # Ivory figured silk with worked bands, close blue sleeves and a folded
+    # blue sash, marigold pleats, a collar and veil of sea-green gauze.
     'LivingCourt': {
-        ('Body', 'linen'): dict(kind='brocade', colour='dccfb0', figure='c9b88c', edge='gilt', binding=GOLD, band=12.),
-        ('Body', 'ivory'): dict(kind='pleated', colour='d9a23a', pleat=14.),
-        ('*', 'blue'): dict(kind='satin', colour='37446a', thread='7f8fc0'),
+        ('Body', 'linen'): dict(kind='brocade', colour='e6d6ae', figure='bfa565', edge='gilt', binding='c9a84c', band=7.),
+        ('Body', 'quilt'): dict(kind='satin', colour='ddd0aa', thread='5f7fa0', edge='gilt', binding='c9a84c', band=5.),
+        ('Body', 'ivory'): dict(kind='pleated', colour='dba33a', pleat=13.),
+        ('Body', 'orange'): dict(kind='satin', colour='d9a13a', edge=None),
+        ('*', 'blue'): dict(kind='satin', colour='39446c', thread='7f8fc0'),
+        ('Body', 'rose'): dict(kind='sheer', colour='7fa3a6', thread=GOLD, edge='gilt', binding='e0d8c4', band=3.),
+        ('Body', 'red'): dict(kind='cord', colour='8c2f26'),
+        ('*', 'cord'): dict(kind='cord', colour='d2ae4a'),
+        ('Body', 'ink'): dict(kind='cord', colour='5f84a0'),
+        ('Body', 'petal'): dict(kind='linen', colour='efe9dc'),
+        ('Legs', 'blue'): dict(kind='satin', colour='39446c', thread='7f8fc0', share=.5),
         ('Boots', 'suede'): dict(kind='satin', colour='c7a655', thread=GOLD),
+        ('Boots', 'belt'): dict(kind='leather', colour='7a6238'),
+        ('Boots', 'petal'): dict(kind='cord', colour='e6cf86'),
+        ('Head', 'petal'): dict(kind='linen', colour='efe9dc'),
     },
     # Garnet velvet, smoke-dark sheer sleeves.
     'SilverTongue': {

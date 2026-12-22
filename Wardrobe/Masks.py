@@ -16,6 +16,7 @@ bare = {
     'Coppicer': ('decolletage_01',),
     'FirstCall': ('decolletage_01',),
     'Hedgewalker': ('decolletage_01',),
+    'LivingCourt': ('decolletage_01', 'decolletage_02'),
     'MayRevel': ('decolletage_01', 'decolletage_02'),
     'ThornGuard': ('decolletage_01',),
     'Turnkey': ('decolletage_01',),
@@ -23,7 +24,7 @@ bare = {
 }
 
 # Outfits whose footwear ends at the ankle.
-low = ('MayRevel',)
+low = ('LivingCourt', 'MayRevel')
 
 
 def body(title):
