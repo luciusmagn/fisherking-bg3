@@ -167,6 +167,20 @@ def slab(g, n, m, fn, mat, thick=.003, flip=False, lining=None, rect=(0, 0, 1, 1
     return sampler(outer)
 
 
+def turnup(g, grid, mat, rows=1, thick=.003, closed=False, flip=False):
+    """The under side of a hem: the lowest rows of a hanging cloth again, just inside it and facing the other way.
+
+    grid is the cloth as drawn by sheet, hem first. A hem turned up at a slope
+    of its own pokes out through pleats that stand steeper than it does, and
+    the game then shows a hole there; this one lies along the cloth itself."""
+    rows = min(rows, grid.shape[0] - 1)
+    out = normals(grid, closed) * (-1 if flip else 1)
+    under = grid[:rows + 1] - out[:rows + 1] * thick * g.s
+    under[0] = grid[0]
+    a = grid.shape[1] - 1
+    g.grid(a, rows, lambda u, v: under[round(v * rows), round(u * a)], mat, not flip)
+
+
 def hull(points):
     """Planes of the convex hull, as outward normals and offsets."""
     planes = ConvexHull(points).equations
