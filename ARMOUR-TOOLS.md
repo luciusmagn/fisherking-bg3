@@ -41,22 +41,22 @@ The painted PNG maps are not kept in the repository. `Sheet.py` rebuilds one out
 
 The fifteen later outfits were all drawn by one pattern in [Vestments.py](Wardrobe/Vestments.py) and the five starters by one in [model.py](Wardrobe/model.py): sleeves, a wrapped torso, skirt tabs and a mantle, varied by tables of numbers. Trousers, boots and headpieces came from one pattern each in [Equipment.py](Wardrobe/Equipment.py) and [Finery.py](Wardrobe/Finery.py). None was cut from its sheet, so the silhouettes, layers and whole garments differed from the concept art. Each outfit is being cut again on its own: its upper garment, its trousers, its footwear and its headpiece. Nothing is shared between sets except the fitting tools.
 
-| Outfit | Pattern | Neck | Footwear |
+| Outfit | Pattern | Neck | Footwear hides |
 |---|---|---|---|
-| The Hedgewalker | [Hedge.py](Wardrobe/Hedge.py) | open | tall |
-| The May Revel | [Revel.py](Wardrobe/Revel.py) | open | to the ankle |
-| The Coppicer | [Copse.py](Wardrobe/Copse.py) | open | tall |
-| The Thorn Guard | [Thorn.py](Wardrobe/Thorn.py) | open | tall |
-| The First Call | [Call.py](Wardrobe/Call.py) | open | tall |
-| The Turnkey | [Turnkey.py](Wardrobe/Turnkey.py) | open | tall |
-| The Whisper | [Whisper.py](Wardrobe/Whisper.py) | open | tall |
-| The Living Court | [Court.py](Wardrobe/Court.py) | open | to the ankle |
-| The War Cry | [Cry.py](Wardrobe/Cry.py) | open | tall |
-| The Watch | [Watch.py](Wardrobe/Watch.py) | open | to the ankle |
-| The Murmur | [Murmur.py](Wardrobe/Murmur.py) | open | tall |
-| The Ferryman | [Ferry.py](Wardrobe/Ferry.py) | open | tall |
-| The Ranks | [Ranks.py](Wardrobe/Ranks.py) | open | tall |
-| The Fordkeeper | [Ford.py](Wardrobe/Ford.py) | open | tall |
+| The Hedgewalker | [Hedge.py](Wardrobe/Hedge.py) | open | feet, shins and the trouser legs inside |
+| The May Revel | [Revel.py](Wardrobe/Revel.py) | open | the feet only |
+| The Coppicer | [Copse.py](Wardrobe/Copse.py) | open | feet, shins and the trouser legs inside |
+| The Thorn Guard | [Thorn.py](Wardrobe/Thorn.py) | open | feet, shins and the trouser legs inside |
+| The First Call | [Call.py](Wardrobe/Call.py) | open | feet, shins and the trouser legs inside |
+| The Turnkey | [Turnkey.py](Wardrobe/Turnkey.py) | open | feet, shins and the trouser legs inside |
+| The Whisper | [Whisper.py](Wardrobe/Whisper.py) | open | feet, shins and the trouser legs inside |
+| The Living Court | [Court.py](Wardrobe/Court.py) | open | the feet only |
+| The War Cry | [Cry.py](Wardrobe/Cry.py) | open | feet, shins and the trouser legs inside |
+| The Watch | [Watch.py](Wardrobe/Watch.py) | open | the feet only |
+| The Murmur | [Murmur.py](Wardrobe/Murmur.py) | open | feet, shins and the trouser legs inside |
+| The Ferryman | [Ferry.py](Wardrobe/Ferry.py) | open | feet, shins and the trouser legs inside |
+| The Ranks | [Ranks.py](Wardrobe/Ranks.py) | open | feet, shins and the trouser legs inside |
+| The Fordkeeper | [Ford.py](Wardrobe/Ford.py) | open | feet, shins and the trouser legs inside |
 
 [Cuts.py](Wardrobe/Cuts.py) lists the outfits that have their own pattern. `cuts` builds the upper garment in place of the shared one, for a starter as well. `trousers` draws the trousers on the measured legs and `shoes` the footwear round the measured feet; only the line that a tall boot hides on the trousers is still common. `heads` builds the headpiece on its band.
 
