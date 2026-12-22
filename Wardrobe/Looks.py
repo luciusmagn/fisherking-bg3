@@ -87,7 +87,7 @@ NOBLE = {
 STARTERS = ('Ferryman', 'Murmur', 'Ranks', 'Coppicer', 'Watch')
 # Outfits cut to their own concept sheet. Nothing on their sheets comes from
 # the shared swatches: beads, stitches and caps take each item's own colours.
-OWN = ('Coppicer', 'Ferryman', 'FirstCall', 'Hedgewalker', 'LivingCourt', 'MayRevel', 'Murmur', 'Ranks', 'ThornGuard', 'Turnkey', 'WarCry', 'Watch', 'Whisper',)
+OWN = ('Coppicer', 'Ferryman', 'FirstCall', 'Fordkeeper', 'Hedgewalker', 'LivingCourt', 'MayRevel', 'Murmur', 'Ranks', 'ThornGuard', 'Turnkey', 'WarCry', 'Watch', 'Whisper',)
 BROWN_WOOL = dict(kind='wool', colour='4a3b31', thread='7d6a55', flecks=('7a6756', '2c2420'))
 
 # Per outfit: (item, swatch) or (item, swatch, 'big') -> changes.
@@ -209,16 +209,34 @@ OUTFITS = {
         ('Head', 'blue'): dict(kind='wool', colour='2f3648', flecks=('4a5268', '1c2130'), thread='b9a57e'),
         ('Head', 'cord'): dict(kind='cord', colour='b9a57e'),
     },
-    # Felted teal mantle lined in burnt orange and whipped with ochre thread,
-    # over leather cut like wing feathers.
+    # A teal felt shawl lined in burnt orange and whipped with ochre thread, a
+    # kingfisher worked on it; russet leather cut like long leaves over a
+    # linen shirt; a quilted skirt, rust-red rags, dark wool and plain boots.
     'Fordkeeper': {
-        ('*', 'blue'): dict(kind='wool', colour='2f5158', flecks=('8a7a3a', '1b2b2f', '4f8088'), edge='whip', binding=OCHRE),
-        ('Body', 'orange'): dict(kind='wool', colour='c2632b'),
-        ('Body', 'brown'): dict(colour='6b4631'),
-        ('Body', 'linen'): dict(kind='homespun', colour='a8966f', thread='8f7d5e'),
-        ('Body', 'belt'): dict(colour='4a3226'),
-        ('Legs', 'brown'): BROWN_WOOL,
-        ('Boots', 'brown'): dict(colour='5a4030'),
+        ('Body', 'blue'): dict(kind='wool', colour='2c4a52', flecks=('8a7a3a', '1b2b2f', '4f8088'), edge='whip', binding=OCHRE),
+        ('Body', 'orange'): dict(kind='wool', colour='c2632b', flecks=('d98a4a', '8f4520'), edge=None),
+        ('Body', 'brown'): dict(kind='leather', colour='6b4530', thread='b08a5a'),
+        ('Body', 'suede'): dict(kind='leather', colour='7d4d30', thread='b08a5a'),
+        ('Body', 'belt'): dict(kind='leather', colour='452f24', thread='b08a5a'),
+        ('Body', 'linen'): dict(kind='homespun', colour='cbbda2', thread='6b5a48'),
+        ('Body', 'quilt'): dict(kind='quilt', colour='8b7b55', thread='5c4e36', diamond=True, channel=30., edge='bound', binding='5e4d36'),
+        ('Body', 'red'): dict(kind='homespun', colour='9c4429', thread='7a2f22', edge='raw'),
+        ('Body', 'wine'): dict(kind='cord', colour='8c1f1c'),
+        ('Body', 'rose'): dict(kind='sheer', colour='5f908a', thread=GOLD, edge='raw'),
+        ('Body', 'cord'): dict(kind='cord', colour='b79c6c'),
+        ('*', 'ivory'): dict(kind='cord', colour='d2aa48'),
+        ('*', 'willow'): dict(kind='cord', colour='4fb3ae'),
+        ('*', 'ink'): dict(kind='satin', colour='2f6f9c', edge=None),
+        ('Body', 'petal'): dict(kind='satin', colour='e8e2d0', edge=None),
+        ('Legs', 'brown'): dict(kind='wool', colour='40352d', thread='6e5b4c', flecks=('5d4f45', '241c18'), share=.55),
+        ('Legs', 'belt'): dict(kind='wool', colour='2e2620'),
+        ('Legs', 'red'): dict(kind='cord', colour='8c2f26'),
+        ('Boots', 'brown'): dict(kind='softhide', colour='6a4a31'),
+        ('Boots', 'suede'): dict(kind='leather', colour='74532f', thread='a8875a', edge='burnish'),
+        ('Boots', 'belt'): dict(kind='leather', colour='3a281b'),
+        ('Boots', 'cord'): dict(kind='cord', colour='9a7a55'),
+        ('Head', 'orange'): dict(kind='satin', colour='c2632b', edge=None),
+        ('Head', 'cord'): dict(kind='cord', colour='e4d9bc'),
     },
     # Wine wool shawls and a lilac scarf, frayed and edged with gilt thread,
     # figured violet cloth worked with a moth's eye, a cropped bodice and

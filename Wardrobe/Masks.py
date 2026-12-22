@@ -16,6 +16,7 @@ bare = {
     'Coppicer': ('decolletage_01',),
     'Ferryman': ('decolletage_01',),
     'FirstCall': ('decolletage_01',),
+    'Fordkeeper': ('decolletage_01',),
     'Hedgewalker': ('decolletage_01',),
     'LivingCourt': ('decolletage_01', 'decolletage_02'),
     'MayRevel': ('decolletage_01', 'decolletage_02'),
