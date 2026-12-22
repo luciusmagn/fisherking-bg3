@@ -87,7 +87,7 @@ NOBLE = {
 STARTERS = ('Ferryman', 'Murmur', 'Ranks', 'Coppicer', 'Watch')
 # Outfits cut to their own concept sheet. Nothing on their sheets comes from
 # the shared swatches: beads, stitches and caps take each item's own colours.
-OWN = ('Coppicer', 'FirstCall', 'Hedgewalker', 'LivingCourt', 'MayRevel', 'ThornGuard', 'Turnkey', 'WarCry', 'Watch', 'Whisper',)
+OWN = ('Coppicer', 'FirstCall', 'Hedgewalker', 'LivingCourt', 'MayRevel', 'Murmur', 'ThornGuard', 'Turnkey', 'WarCry', 'Watch', 'Whisper',)
 BROWN_WOOL = dict(kind='wool', colour='4a3b31', thread='7d6a55', flecks=('7a6756', '2c2420'))
 
 # Per outfit: (item, swatch) or (item, swatch, 'big') -> changes.
@@ -101,14 +101,25 @@ OUTFITS = {
         ('Legs', 'belt'): BROWN_WOOL,
         ('Boots', 'brown'): dict(colour='5d4232', thread='b9976b'),
     },
-    # Matte mulberry hide with tan seams over a khaki homespun blouse. Plum
-    # wool trousers, a dusty-rose gauze veil.
+    # Mulberry suede seamed in tan and laced with dark red cord over a khaki
+    # homespun shirt. Plum wool trousers, slender brown boots bound with a
+    # thong, a dusty-rose gauze scarf and veil.
     'Murmur': {
         ('Body', 'wine'): dict(kind='suede', colour='5e3a38', thread='b88f78'),
-        ('*', 'linen'): dict(kind='homespun', colour='9a8470', thread='7d6a58'),
-        ('*', 'rose'): dict(colour='a77a74', thread='c09a92'),
-        ('Legs', 'brown'): dict(kind='wool', colour='4b3432', thread='77595a', flecks=('66494a', '2c1e1d')),
-        ('Boots', 'belt'): dict(colour='4a3328'),
+        ('*', 'linen'): dict(kind='homespun', colour='8a7d62', thread='6f6650'),
+        ('*', 'rose'): dict(kind='gauze', colour='a77a74', thread='c09a92', edge='raw'),
+        ('Body', 'belt'): dict(kind='leather', colour='5a4030', thread='b9976b'),
+        ('Body', 'red'): dict(kind='cord', colour='6b2a28'),
+        ('Body', 'cord'): dict(kind='cord', colour='b08a6a'),
+        ('*', 'suede'): dict(kind='cord', colour='8a6a4c'),
+        ('Body', 'ink'): dict(kind='wool', colour='5c3a3c', edge=None),
+        ('Legs', 'brown'): dict(kind='wool', colour='4b3432', thread='77595a', flecks=('66494a', '2c1e1d'), share=.55, edge=None),
+        ('Body', 'petal'): dict(kind='cord', colour='c9a24c'),
+        ('Legs', 'belt'): dict(kind='wool', colour='3a2826'),
+        ('Legs', 'red'): dict(kind='cord', colour='8c2f26'),
+        ('Boots', 'brown'): dict(kind='softhide', colour='5a4030'),
+        ('Boots', 'belt'): dict(kind='leather', colour='33251d'),
+        ('Boots', 'cord'): dict(kind='cord', colour='6e5238'),
     },
     # Cream channel-quilted jack, madder band and kerchief, rawhide shoulder
     # plates, brown leather girdle, brown wool breeches and red leg wraps.
