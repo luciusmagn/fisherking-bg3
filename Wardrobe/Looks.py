@@ -87,7 +87,7 @@ NOBLE = {
 STARTERS = ('Ferryman', 'Murmur', 'Ranks', 'Coppicer', 'Watch')
 # Outfits cut to their own concept sheet. Nothing on their sheets comes from
 # the shared swatches: beads, stitches and caps take each item's own colours.
-OWN = ('Coppicer', 'Ferryman', 'FirstCall', 'Hedgewalker', 'LivingCourt', 'MayRevel', 'Murmur', 'ThornGuard', 'Turnkey', 'WarCry', 'Watch', 'Whisper',)
+OWN = ('Coppicer', 'Ferryman', 'FirstCall', 'Hedgewalker', 'LivingCourt', 'MayRevel', 'Murmur', 'Ranks', 'ThornGuard', 'Turnkey', 'WarCry', 'Watch', 'Whisper',)
 BROWN_WOOL = dict(kind='wool', colour='4a3b31', thread='7d6a55', flecks=('7a6756', '2c2420'))
 
 # Per outfit: (item, swatch) or (item, swatch, 'big') -> changes.
@@ -138,14 +138,29 @@ OUTFITS = {
         ('Boots', 'belt'): dict(kind='leather', colour='33251d'),
         ('Boots', 'cord'): dict(kind='cord', colour='6e5238'),
     },
-    # Cream channel-quilted jack, madder band and kerchief, rawhide shoulder
-    # plates, brown leather girdle, brown wool breeches and red leg wraps.
+    # A cream tunic quilted in upright channels with one band of it dyed
+    # madder, a madder wool neckerchief, three leaves of red leather on the
+    # left shoulder, a wide brown belt laced with pale thong, linen bindings
+    # on the forearms, brown wool breeches and madder leg wraps.
     'Ranks': {
-        ('Body', 'ivory'): dict(colour='c8b492', thread='a18a64', channel=21.),
-        ('*', 'red'): dict(kind='wool', colour='7a3a2d', thread='e2cfa9', flecks=('96503f', '4f241b')),
-        ('Body', 'belt'): dict(colour='5b3b29'),
-        ('*', 'linen'): dict(kind='homespun', colour='c7b391', thread='a08a66'),
-        ('Legs', 'belt'): dict(kind='wool', colour='5d4939', thread='8a745c', flecks=('806a55', '3a2c22')),
+        ('Body', 'linen'): dict(kind='quilt', colour='c8b492', thread='a18a64', channel=24., edge='raw'),
+        ('Body', 'red'): dict(kind='quilt', colour='7f3a2c', thread='5a2a20', channel=24., edge=None),
+        ('Body', 'wine'): dict(kind='wool', colour='7a3529', thread='96503f', flecks=('96503f', '4f241b')),
+        ('Body', 'rose'): dict(kind='leather', colour='7c3f30', thread='d8c6a0', edge='whip', binding='d8c6a0'),
+        ('Body', 'brown'): dict(kind='leather', colour='5b3b29', thread='c9b48a'),
+        ('Body', 'cord'): dict(kind='cord', colour='c9b48a'),
+        ('Body', 'ivory'): dict(kind='homespun', colour='cdbd9c', thread='a8966f', edge='raw'),
+        ('Body', 'ink'): dict(kind='wool', colour='82352a', flecks=('9a4c3a', '4f241b')),
+        ('Body', 'willow'): dict(kind='cord', colour='9c2a22'),
+        ('Legs', 'brown'): dict(kind='wool', colour='5d4939', thread='8a745c', flecks=('806a55', '3a2c22'), share=.55),
+        ('Legs', 'belt'): dict(kind='wool', colour='4a392b'),
+        ('Legs', 'red'): dict(kind='cord', colour='9c2a22'),
+        ('Boots', 'red'): dict(kind='wool', colour='7a3529', thread='96503f', flecks=('96503f', '4f241b'), edge='raw'),
+        ('Boots', 'brown'): dict(kind='softhide', colour='5a4333'),
+        ('Boots', 'belt'): dict(kind='leather', colour='3c2c22'),
+        ('Boots', 'cord'): dict(kind='cord', colour='8a745c'),
+        ('Head', 'red'): dict(kind='wool', colour='7a3529', thread='96503f', flecks=('96503f', '4f241b')),
+        ('Head', 'gold'): dict(kind='metal', colour='c79a45'),
     },
     # Tan buckskin whipped with thong and laced at the sides, a band of
     # plaited rush, a moss homespun kilt, pale linen shirt and sash, brown

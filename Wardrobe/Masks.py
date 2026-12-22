@@ -20,6 +20,7 @@ bare = {
     'LivingCourt': ('decolletage_01', 'decolletage_02'),
     'MayRevel': ('decolletage_01', 'decolletage_02'),
     'Murmur': ('decolletage_01',),
+    'Ranks': ('decolletage_01',),
     'ThornGuard': ('decolletage_01',),
     'Turnkey': ('decolletage_01',),
     'WarCry': ('decolletage_01',),
