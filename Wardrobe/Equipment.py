@@ -353,7 +353,9 @@ class Head(Piece):
         z0=(z+f)*.5
         dragon=self.code.startswith('DGB')
         color=self.accent
-        if self.path=='Enthraller' and not hasattr(self,'diadem'):
+        # An outfit cut to its own sheet brings its own headpiece, further down.
+        from Cuts import heads as crowns
+        if self.path=='Enthraller' and not hasattr(self,'diadem') and (getattr(self,'title',None) or paths[self.path]) not in crowns:
             # A narrow, bias-cut band over the lips with a separately measured
             # fall for each jaw. The top curves round the nose into the ties.
             base,tip={
