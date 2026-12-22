@@ -87,7 +87,7 @@ NOBLE = {
 STARTERS = ('Ferryman', 'Murmur', 'Ranks', 'Coppicer', 'Watch')
 # Outfits cut to their own concept sheet. Nothing on their sheets comes from
 # the shared swatches: beads, stitches and caps take each item's own colours.
-OWN = ('Coppicer', 'Hedgewalker', 'MayRevel', 'ThornGuard',)
+OWN = ('Coppicer', 'FirstCall', 'Hedgewalker', 'MayRevel', 'ThornGuard',)
 BROWN_WOOL = dict(kind='wool', colour='4a3b31', thread='7d6a55', flecks=('7a6756', '2c2420'))
 
 # Per outfit: (item, swatch) or (item, swatch, 'big') -> changes.
@@ -171,19 +171,33 @@ OUTFITS = {
         ('Legs', 'belt'): dict(colour='3a2c26'),
         ('Boots', 'belt'): dict(colour='4a3528'),
     },
-    # Frayed cream homespun, a madder herringbone sash, dark harness leather
-    # with brass chevrons and scales.
+    # Frayed cream homespun banded in madder, a madder herringbone sash with
+    # figured borders and fringe, dark harness leather set with brass chevrons,
+    # brass scales over a quilted leather sleeve.
     'FirstCall': {
-        ('*', 'red'): dict(kind='herringbone', colour='7f3b2c', flecks=('a05440', '522019'), edge='raw'),
-        # The back is the cream tunic with two madder stripes, not a red cloak.
-        ('Body', 'red', 'cloak'): dict(kind='homespun', colour='cdbb98', thread='a08a66', edge='raw', dye='ff8080',
-                                       stripes=dict(at=(.3, .7), wide=.075, colour='7f3b2c')),
-        ('Body', 'linen'): dict(kind='homespun', colour='cdbb98', thread='a08a66', edge='raw'),
-        ('Body', 'ivory'): dict(kind='homespun', colour='d2c19c', thread='a08a66', edge='raw'),
-        ('*', 'brown'): dict(colour='4b3529'),
-        ('*', 'belt'): dict(colour='3a2a22'),
-        ('*', 'gold'): dict(colour='c79a45'),
-        ('Legs', 'brown'): BROWN_WOOL,
+        ('Body', 'linen'): dict(kind='homespun', colour='cdb893', thread='a08a66', edge='raw'),
+        ('Body', 'red'): dict(kind='herringbone', colour='7f3b2c', flecks=('a05440', '522019'), edge=None),
+        ('Body', 'petal'): dict(kind='cord', colour='9c2a22'),
+        ('Body', 'wine'): dict(kind='herringbone', colour='74332a', flecks=('9a4c3a', '4a1c17'), edge='raw'),
+        ('Body', 'orange'): dict(kind='brocade', colour='8a4a30', figure='c08a5a', repeat=26., edge=None),
+        ('Body', 'rose'): dict(kind='cord', colour='9a5236'),
+        ('Body', 'brown'): dict(kind='leather', colour='4b3529', thread='a8845a'),
+        ('Body', 'belt'): dict(kind='leather', colour='3a2a22', thread='a8845a'),
+        ('Body', 'quilt'): dict(kind='quilt', colour='54392b', thread='8a6a4a', diamond=True, channel=36.),
+        ('Body', 'suede'): dict(kind='metal', colour='a8853f'),
+        ('Body', 'gold'): dict(kind='metal', colour='c79a45'),
+        ('Body', 'cord'): dict(kind='cord', colour='b3905a'),
+        ('Body', 'ink'): dict(kind='cord', colour='7a3328'),
+        ('Legs', 'brown'): dict(kind='wool', colour='46362b', thread='6d5a4a', flecks=('6a584a', '2b211b'), share=.55),
+        ('Legs', 'belt'): dict(kind='wool', colour='352820'),
+        ('Legs', 'red'): dict(kind='cord', colour='9c2a22'),
+        ('Boots', 'brown'): dict(kind='softhide', colour='55402f'),
+        ('Boots', 'suede'): dict(kind='leather', colour='5f4735', thread='8a6a4a', edge='burnish'),
+        ('Boots', 'belt'): dict(kind='leather', colour='33251c'),
+        ('Boots', 'cord'): dict(kind='cord', colour='8a6a4a'),
+        ('Boots', 'gold'): dict(kind='metal', colour='9a7a40'),
+        ('Head', 'belt'): dict(kind='leather', colour='3a2a22', thread='a8845a'),
+        ('Head', 'gold'): dict(kind='metal', colour='c79a45'),
     },
     # A cream shirt under moss felt blanket-stitched in yellow-green, an olive
     # sash with yellowed tails, hazel wicker over the shoulders.
@@ -264,7 +278,7 @@ OUTFITS = {
         ('Body', 'quilt'): dict(kind='wool', colour='4d6230', flecks=('6c8438', '283619'), edge='whip', binding='c2ad48'),
         ('Body', 'wine'): dict(kind='cord', colour='c4b04a'),
         ('Body', 'cord'): dict(kind='wood', colour='8e8a45', edge='burnish'),
-        ('Body', 'ivory'): dict(kind='wood', colour='b9ac74', edge='burnish'),
+        ('Body', 'ivory'): dict(kind='wood', colour='c9bb86', edge='burnish'),
         ('Body', 'linen'): dict(kind='wood', colour='9cc27a'),
         ('Body', 'petal'): dict(kind='linen', colour='efe6cf'),
         ('Legs', 'brown'): dict(kind='wool', colour='5a4030', thread='7d6a55', flecks=('7a6756', '2c2420'), share=.55),
@@ -319,7 +333,7 @@ OUTFITS = {
         ('Body', 'wine'): dict(kind='satin', colour='8a9a4c', thread='d0ac48', edge='gilt', binding='d0ac48', band=7.,
                                ferns=dict(colour='d8b450', pitch=85., size=44., metal=.5)),
         ('Body', 'rose'): dict(kind='leaf', colour='5f8236', share=.7),
-        ('Body', 'rose', 'big'): dict(kind='wool', colour='526f2c', flecks=('6c8c3a', '3a5222'), edge=None, share=.5),
+        ('Body', 'rose', 'big'): dict(kind='wool', colour='33491f', flecks=('4c6c2c', '22341a'), edge=None, share=.5),
         ('Body', 'petal'): dict(kind='linen', colour='f6efd8'),
         ('Body', 'brown'): dict(kind='wood', colour='7a8a3c'),
         ('Body', 'red'): dict(kind='satin', colour='b84a3a', edge=None),
