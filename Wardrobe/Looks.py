@@ -87,7 +87,7 @@ NOBLE = {
 STARTERS = ('Ferryman', 'Murmur', 'Ranks', 'Coppicer', 'Watch')
 # Outfits cut to their own concept sheet. Nothing on their sheets comes from
 # the shared swatches: beads, stitches and caps take each item's own colours.
-OWN = ('Coppicer', 'FirstCall', 'Hedgewalker', 'LivingCourt', 'MayRevel', 'ThornGuard', 'Turnkey', 'Whisper',)
+OWN = ('Coppicer', 'FirstCall', 'Hedgewalker', 'LivingCourt', 'MayRevel', 'ThornGuard', 'Turnkey', 'WarCry', 'Whisper',)
 BROWN_WOOL = dict(kind='wool', colour='4a3b31', thread='7d6a55', flecks=('7a6756', '2c2420'))
 
 # Per outfit: (item, swatch) or (item, swatch, 'big') -> changes.
@@ -283,15 +283,29 @@ OUTFITS = {
         ('Legs', 'belt'): dict(colour='342629'),
         ('Boots', 'belt'): dict(colour='3a2b27'),
     },
-    # Dark bronze plate edged in gold, crimson brocade pennants and skirt.
+    # Dark bronze lames edged in gilt over a red arming coat, crimson brocade
+    # banners and kilt trimmed with gold galloon, dark strap leather, cream
+    # linen sleeves, bronze greaves and a red horsehair crest.
     'WarCry': {
-        ('*', 'quilt'): dict(colour='4b4036'),
-        ('*', 'red'): dict(kind='brocade', colour='7e3226', figure='62231a', edge='gilt', binding=GOLD, band=6.),
-        ('Head', 'red'): dict(kind='wool', colour='82281f', edge=None),
-        ('Head', 'wine'): dict(kind='wool', colour='6d1917', edge=None),
-        ('*', 'belt'): dict(colour='3a2a24'),
-        ('Body', 'ivory'): dict(kind='homespun', colour='cdbb98', edge='raw'),
-        ('Legs', 'brown'): BROWN_WOOL,
+        ('Body', 'ink'): dict(kind='metal', colour='4b4036'),
+        ('Body', 'gold'): dict(kind='metal', colour='c9a24c'),
+        ('Body', 'wine'): dict(kind='velvet', colour='7a2a22', thread='c9a24c'),
+        ('Body', 'red'): dict(kind='brocade', colour='7e3226', figure='62231a', repeat=44., edge='raw'),
+        ('Body', 'cord'): dict(kind='satin', colour='c2a050', edge=None),
+        ('Body', 'linen'): dict(kind='homespun', colour='cdbb98', thread='a08a66', edge='raw'),
+        ('Body', 'brown'): dict(kind='leather', colour='3f2e26', thread='8a6a4a'),
+        ('Body', 'belt'): dict(kind='leather', colour='3a2a24', thread='8a6a4a'),
+        ('Body', 'petal'): dict(kind='cord', colour='9c2a22'),
+        ('Legs', 'brown'): dict(kind='wool', colour='4a3b31', thread='7d6a55', flecks=('7a6756', '2c2420'), share=.55),
+        ('Legs', 'belt'): dict(kind='wool', colour='382b23'),
+        ('Boots', 'brown'): dict(kind='softhide', colour='4a372b'),
+        ('Boots', 'belt'): dict(kind='leather', colour='33251d'),
+        ('Boots', 'suede'): dict(kind='metal', colour='a88a4a'),
+        ('Boots', 'gold'): dict(kind='metal', colour='c9a24c'),
+        ('Boots', 'cord'): dict(kind='cord', colour='8a6a4a'),
+        ('Head', 'ink'): dict(kind='metal', colour='5a4a38'),
+        ('Head', 'gold'): dict(kind='metal', colour='c9a24c'),
+        ('Head', 'red'): dict(kind='wool', colour='82281f', flecks=('a03a2c', '5a1713'), edge=None),
     },
     # Cherry bark wound on the slant with pale sapwood and resin, plates of
     # olive and pale wood, a green tabard worked in gold, a cloak of oak leaves.
