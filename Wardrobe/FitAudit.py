@@ -11,6 +11,13 @@ def check_seams(file,level=0):
     title,code=file.stem[3:].split('_',1)
     if title in collection:info=json.loads((cache/'patterns'/(file.stem+'.json')).read_text())
     else:info=json.loads((cache/(code+'.json')).read_text())[next(k for k in paths if paths[k]==title)]
+    if 'open' in info:
+        # No band stands round an open neck. Look for hidden skin in the opening instead.
+        from CheckNeck import inspect
+        report=inspect(file,level,info['open'])
+        # The two farthest copies are a few pixels tall: a stray vertex there is under one pixel.
+        assert report['exposed']<=(0,0,0,2,2)[level],report
+        return report
     b=Rig(file,(0,2,4,6,7)[level])
     if not level:
         start,n,m=info['band']

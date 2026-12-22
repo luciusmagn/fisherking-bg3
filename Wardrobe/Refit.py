@@ -25,14 +25,16 @@ def build(job):
         g=Traveller(b,title,code)
     else:g=Robe(b,title,code)
     g.decorate()
-    assert len(g.neck_rows)==1
+    assert len(g.neck_rows)==(0 if hasattr(g,'open_neck') else 1)
     result=g.save()
     if hasattr(g,'tucked'):
         from CheckSash import inspect
         result['waist']=inspect(g)
         if '--draft' in sys.argv:print(result['waist'],flush=True)
-    start,n,m=g.neck_rows[0]
-    result['band']=[start,n,m]
+    if hasattr(g,'open_neck'):result['open']=g.open_neck
+    else:
+        start,n,m=g.neck_rows[0]
+        result['band']=[start,n,m]
     if '--draft' not in sys.argv:
         export(g)
         temp=cache/'game'/(g.name+'.glb')
