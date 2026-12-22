@@ -372,6 +372,8 @@ def dress(field, spec, title, panel):
     elif kind == 'wicker':
         Fabric.wicker(f, p, spec.get('tones', (spec['colour'],)), spec.get('gap', '20150d'))
         return p
+    elif kind == 'plait':
+        Fabric.plait(f, p, spec.get('tones', (spec['colour'],)), spec.get('gap', '2a2612'))
     elif kind == 'foliage':
         Fabric.foliage(f, p, spec.get('tones', (spec['colour'],)), gap=spec.get('gap', '1f2a12'))
         return p

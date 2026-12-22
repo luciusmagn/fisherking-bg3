@@ -294,6 +294,28 @@ def wicker(f, p, tones, gap='20150d', rod=10.5, stake=31.):
     p.rough[:] = .62 + .10 * np.abs(grain) + .2 * (1 - edge)
 
 
+def plait(f, p, tones, gap='2a2612', strand=11.):
+    """Flat rushes plaited on the slant, each passing over two and under two."""
+    shades = [rgb(c) for c in tones]
+    a, b = (f.su + f.sv * 1.25) / strand, (f.su - f.sv * 1.25) / strand
+    ia, ib = np.floor(a), np.floor(b)
+    over = np.mod(ia + ib, 4) < 2                              # which family lies on top here
+    across = np.where(over, a - ia, b - ib) - .5
+    along = np.where(over, b, a)
+    lane = np.where(over, ia, ib + 37)
+    pick = np.mod(np.abs(np.sin(lane * 12.9898) * 43758.5453), 1.)
+    tone = np.stack(shades)[np.minimum((pick * len(shades)).astype(int), len(shades) - 1)]
+    edge = 1 - np.clip(np.abs(across) / .5, 0, 1) ** 4
+    fibre = f.noise((.6, 9.))
+    p.colour[:] = tone
+    p.tone *= (.62 + .38 * edge) * (1 + .09 * np.cos(2 * np.pi * across * 3) + .06 * fibre + .08 * (pick - .5))
+    p.blend(rgb(gap), np.clip(1.1 - 3.5 * edge, 0, 1))
+    dive = .5 + .5 * np.cos(np.pi * (along - np.floor(along)) * 2)
+    p.height += edge * (.9 + .5 * dive) + .06 * fibre
+    p.shade *= .45 + .55 * np.clip(edge * 1.5, 0, 1)
+    p.rough[:] = .66 + .08 * np.abs(fibre)
+
+
 def vine(f, p, edge, colour, reach=17., swing=5.5, step=74., curl=8.5):
     """A fern worked along an edge in satin stitch: a wavy stem, a fiddlehead every hand's breadth, leaflets between.
 
@@ -400,47 +422,57 @@ def foliage(f, p, tones, vein='b9b05a', gap='1f2a12', long=46., wide=30.):
 
 
 def ferns(f, p, colour, pitch=170., size=62., metal=0., seed=0):
-    """Fern scrolls worked here and there over a cloth: a curved stem, a fiddlehead and a few leaflets each."""
+    """Ferns climbing the cloth in rows: a waving stem, a fiddlehead at every bend, leaflets between.
+
+    pitch is the distance between stems and size the breadth of a fiddlehead,
+    both in mm. The stems follow the length of the cloth as it is worn."""
     from PIL import Image, ImageDraw
     if not f.inside.any():
         return
     fine = 2
+    # A panel packed sideways has its length across the sheet.
+    sideways = bool(abs(float(f.x[1, 0] - f.x[0, 0])) > abs(float(f.x[0, 1] - f.x[0, 0])))
+    high, wide = (f.shape[1], f.shape[0]) if sideways else f.shape
     canvas = Image.new('L', (f.shape[1] * fine, f.shape[0] * fine), 0)
     draw = ImageDraw.Draw(canvas)
-    step = pitch / f.mm
     rng = np.random.default_rng(seed + int(f.inside.sum()) % 9973)
-    count = 0
-    for row in range(int(f.shape[0] / step) + 2):
-        for col in range(int(f.shape[1] / step) + 2):
-            cx = (col + .5 * (row % 2) + rng.uniform(.25, .75) - .5) * step
-            cy = (row + rng.uniform(.25, .75) - .25) * step
-            if not (0 <= int(cy) < f.shape[0] and 0 <= int(cx) < f.shape[1]) or not f.inside[int(cy), int(cx)]:
-                continue
-            mirror = 1 if (row + col) % 2 else -1
-            lean = rng.uniform(-.45, .45)
-            big = size * rng.uniform(.8, 1.15) / f.mm
-            ca, sa = np.cos(lean), np.sin(lean)
 
-            def place(x, y):
-                x = x * mirror
-                return ((cx + (x * ca - y * sa) * big + .5) * fine, (cy - (x * sa + y * ca) * big + .5) * fine)
-            t = np.linspace(0, 1, 26)
-            stem = [place(.16 * np.sin(2.4 * v) - .05, -.5 + .78 * v) for v in t]
-            draw.line(stem, fill=255, width=max(1, int(round(1.9 / f.mm * fine))), joint='curve')
-            turn = np.linspace(0, 2.4 * 2 * np.pi, 44)
-            reach = .21 * (1 - turn / turn[-1] * .86)
-            ex, ey = .16 * np.sin(2.4) - .05, .28
-            draw.line([place(ex + .21 + reach * np.cos(a + np.pi), ey + reach * np.sin(a + np.pi) * .95 + .0) for a, reach in zip(turn, reach)],
-                      fill=255, width=max(1, int(round(1.7 / f.mm * fine))), joint='curve')
-            for k in range(5):
-                v = .12 + .14 * k
-                sx, sy = .16 * np.sin(2.4 * v) - .05, -.5 + .78 * v
-                for way in (-1, 1):
-                    draw.line([place(sx, sy), place(sx + way * .13, sy + .09)], fill=255, width=max(1, int(round(1.6 / f.mm * fine))))
-            count += 1
-    if not count:
-        return
+    def place(across, up):
+        # across and up are in texels of the cloth as worn; up counts from the hem.
+        across, up = np.asarray(across, float), np.asarray(up, float)
+        if sideways:
+            cols, rows = high - up, across
+        else:
+            cols, rows = across, high - up
+        return [((c + .5) * fine, (r + .5) * fine) for c, r in zip(cols, rows)]
+
+    def stroke(across, up, thick):
+        draw.line(place(across, up), fill=255, width=max(1, int(round(thick / f.mm * fine))), joint='curve')
+    step, wave, swing, curl = pitch / f.mm, pitch * 1.55 / f.mm, pitch * .14 / f.mm, size * .5 / f.mm
+    thick = max(1.5, size / 30.)
+    count = int(wide / step) + 2
+    offset = (wide - (count - 1) * step) / 2
+    for k in range(count):
+        middle = offset + k * step
+        phase = rng.uniform(0, 2 * np.pi)
+        up = np.arange(-wave, high + wave, 2.)
+        stroke(middle + swing * np.sin(2 * np.pi * up / wave + phase), up, thick)
+        for j in range(int((high + 2 * wave) / (wave / 2)) + 1):
+            # A fiddlehead stands off each outward bend, first to one side and then the other.
+            at = -wave + (j + .5) * wave / 2 - phase / (2 * np.pi) * wave
+            way = 1 if np.sin(2 * np.pi * at / wave + phase) > 0 else -1
+            root = middle + swing * np.sin(2 * np.pi * at / wave + phase)
+            turn = np.linspace(0, 2.5 * 2 * np.pi, 56)
+            reach = curl * (1 - turn / turn[-1] * .86)
+            stroke(root + way * (curl * 1.05 - reach * np.cos(turn)), at + curl * .25 + reach * np.sin(turn), thick * .9)
+            for leaf in range(4):
+                spot = at + wave * (.14 + .07 * leaf)
+                base = middle + swing * np.sin(2 * np.pi * spot / wave + phase)
+                for side in (-1, 1):
+                    stroke([base, base + side * curl * .55], [spot, spot + curl * .35], thick * .8)
     work = np.asarray(canvas.resize((f.shape[1], f.shape[0]), Image.BOX), np.float32) / 255 * f.inside
+    if not work.any():
+        return
     ply = .5 + .5 * np.cos(2 * np.pi * (f.x + f.y) / 1.3)
     p.shade *= 1 - .20 * np.clip(gaussian_filter(work, 1.6 / f.mm) - work, 0, 1)
     p.height += .32 * work * (.8 + .2 * ply)
