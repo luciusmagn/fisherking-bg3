@@ -46,6 +46,7 @@ unknown=set(re.findall('using "([^"]+)"',raw))-keys
 assert not unknown,unknown
 gear=set(re.findall('add equipment entry "([^"]+)"',load(src/'Stats/Generated/Equipment.txt')))
 from Wardrobe.items import outfits,accessories,slots,benefits,skills
+from Wardrobe import Masks
 clothes=load(src/'Stats/Generated/Data/FK_StarterArmour.txt')
 armours=set(re.findall(r'new entry "(ARM_FK_\w+)"',clothes))
 from Wardrobe.Heirlooms import records,sites,treasure
@@ -203,7 +204,9 @@ for node in bank.findall('.//node[@id="Resource"]'):
     kind=next((k for k in slots if stem.split('_')[1].endswith(k)),None)
     if kind:
         assert node.find("attribute[@id='Slot']").get('value')==slots[kind][0]
-        assert {o.get('value') for o in node.findall(".//node[@id='VertexColorMaskSlots']/attribute")}==set(slots[kind][1])
+        # Shoes that end at the ankle hide only the feet. Wardrobe/Masks.py lists them.
+        hidden=Masks.boots(stem.split('_')[1][:-len(kind)]) if kind=='Boots' else slots[kind][1]
+        assert {o.get('value') for o in node.findall(".//node[@id='VertexColorMaskSlots']/attribute")}==set(hidden)
         assert (node.find("attribute[@id='SupportsVertexColorMask']").get('value')=='True')==(kind=='Legs')
         if stem.startswith('FK_TatteredNobleHead_'):
             assert node.find(".//node[@id='Tags']/attribute").get('value')=='Hide Ears'
